@@ -1,0 +1,63 @@
+{
+ "pid": "467321",
+ "note": "counts from the Bepro event annotations shipped with the dataset; nothing here is model-inferred",
+ "passes": {
+  "attempted": {
+   "v": 5,
+   "u": "count",
+   "p": "measured"
+  },
+  "completed": {
+   "v": 5,
+   "u": "count",
+   "p": "measured"
+  },
+  "pct": {
+   "v": 100.0,
+   "u": "%",
+   "p": "measured"
+  },
+  "forward": {
+   "v": 1,
+   "u": "count",
+   "p": "measured"
+  },
+  "backward": {
+   "v": 2,
+   "u": "count",
+   "p": "measured"
+  },
+  "long": {
+   "v": 0,
+   "u": "count",
+   "p": "measured"
+  },
+  "medium": {
+   "v": 3,
+   "u": "count",
+   "p": "measured"
+  },
+  "short": {
+   "v": 2,
+   "u": "count",
+   "p": "measured"
+  }
+ },
+ "receives": {
+  "v": 8,
+  "u": "count",
+  "p": "measured"
+ },
+ "intercepts": {
+  "v": 1,
+  "u": "count",
+  "p": "measured"
+ },
+ "other": {
+  "sidewaysPassSucceeded": 2,
+  "changeIn": 1,
+  "dribbleToSpace": 1,
+  "pause": 1,
+  "tackleFailed": 1
+ }
+}

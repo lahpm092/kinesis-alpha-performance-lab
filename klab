@@ -1,0 +1,28 @@
+#!/bin/bash
+# KINESIS Alpha Performance Lab entry point.
+#   ./klab serve            open the UI (read-only, needs only python3)
+#   ./klab build            re-run the artifact pipeline (needs the ML venv)
+#   ./klab selftest         run the no-network self checks
+cd "$(dirname "$0")"
+
+pick_python() {
+  for cand in "$KLAB_PYTHON" ./.venv/bin/python "../PerformanceLabVideo/.venv/bin/python" python3; do
+    [ -n "$cand" ] && command -v "$cand" >/dev/null 2>&1 && { echo "$cand"; return; }
+  done
+  echo python3
+}
+PY="$(pick_python)"
+
+case "${1:-serve}" in
+  serve) shift; exec python3 -m lab.server "$@" ;;
+  build) shift
+    for s in build_roster build_events build_kinematics build_profiles build_finance build_training; do
+      echo "== $s"; "$PY" "pipeline/$s.py" || exit 1
+    done ;;
+  media) shift
+    for s in build_scenes build_portraits build_biomech build_profiles build_finance build_training; do
+      echo "== $s"; "$PY" "pipeline/$s.py" $@ || exit 1
+    done ;;
+  selftest) shift; exec "$PY" tests/selftest.py "$@" ;;
+  *) echo "usage: ./klab [serve|build|media|selftest]"; exit 2 ;;
+esac

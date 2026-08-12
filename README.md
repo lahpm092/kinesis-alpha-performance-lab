@@ -1,0 +1,91 @@
+# KINESIS ALPHA · Performance Lab
+
+Match video in — measured players, a priced book, and a personalised training
+block out. This repo is the **performance-lab half of KINESIS ALPHA**, split
+out so it can be developed on its own; the match simulator lives in
+[kinesis-alpha](https://github.com/lahpm092/kinesis-alpha) and the two rejoin
+later.
+
+It ships **fully processed**: one complete SoccerTrack v2 match (University of
+Tsukuba B v C1, both halves) already run through the whole chain, so the first
+thing you see is the finished product — 45 real players with full-match
+kinematics, technical events, public records, segmentation portraits,
+skeleton biomechanics, an asset ranking, and a pre-generated HPX training
+block each.
+
+## See it (no dependencies beyond python3)
+
+```bash
+git clone https://github.com/lahpm092/kinesis-alpha-performance-lab
+cd kinesis-alpha-performance-lab
+./klab serve          # opens http://127.0.0.1:8340
+```
+
+Five views:
+
+| view | what it is |
+|---|---|
+| **The match** | teams, mean-position pitch, the numbers of the night, and what this tracker cannot see |
+| **The squad** | 45 player cards — portraits are SAM 3 cutouts of the footage itself |
+| a profile | speed / volume / COD / space / technical panels, heatmap, sparkline, skeleton strips, public record with source URLs, price, priorities — and the ledger of absences |
+| **The book** | every player priced as a developable asset; the assumptions are sliders and the book reprices live |
+| **The lab** | a 12-week block per player from cited protocols; instruments the lab lacks show **blocked, with the price** — the plan doubles as the capital case |
+
+## The honesty law
+
+Every number is `{v, u, p}` — value, unit, provenance (`measured` /
+`derived` / `modelled`). A metric the footage cannot support is **null with
+the reason**, never estimated, never silently dropped. Values outside human
+plausibility are withheld with the raw figure kept under `rejected`. This
+match's tracker quantises position to ~1 m at 25 fps, so the entire
+peak-acceleration family is withheld — its measured noise floor (3.7 m/s² RMS
+at standstill) exceeds the effort thresholds themselves. The UI shows that
+reasoning on every profile; `tests/selftest.py` (3,800+ checks) enforces it.
+
+Identity: names come only from the dataset's Bepro team sheet, bodies are
+matched by projected-trajectory verification (median error and detector
+agreement shown per profile), public-record facts each carry a source URL, and
+there is **no face recognition anywhere**.
+
+## Rebuild it yourself
+
+The store is committed, so this is optional. You need a Python env with
+`numpy scipy torch torchvision opencv-python rtmlib onnxruntime transformers`
+(see `requirements.txt`), ffmpeg, and the SoccerTrack v2 match files
+(`scripts/fetch_footage.sh` streams the panoramas through a local range proxy;
+the tracker/event files come with the dataset).
+
+```bash
+./klab build     # roster → events → kinematics → profiles → finance → training
+./klab media     # scenes (streamed crops) → SAM 3 portraits → RTMPose biomech
+./klab selftest
+```
+
+`docs/STORE.md` is the artifact contract; `pipeline/*.py` are one stage each
+and restartable.
+
+## Data & attribution
+
+- **SoccerTrack v2** (Bepro), match 117092 — panoramas, tracker positions,
+  team sheet and event log. **CC BY 4.0.**
+- Players are real students of the University of Tsukuba football club
+  (筑波大学蹴球部). Public-record panels cite archived official rosters and
+  club pages; two ambiguous identities are recorded as *not found* rather
+  than guessed.
+- Training protocols and equipment: the HPX Performance Lab menu
+  (`lab/knowledge/`), every protocol with its citation.
+- No raw video ships in this repo. Portraits and skeleton strips are derived
+  artifacts of the CC BY footage, attributed above.
+
+## Repo layout
+
+```
+klab                 entry point: serve / build / media / selftest
+web/                 the UI — no build step, vanilla ES modules
+lab/                 schema (the metric catalogue), finance, training, server
+lab/knowledge/       HPX equipment menu + cited protocol library
+pipeline/            one file per stage, restartable, artifact-in/artifact-out
+store/               the processed match (what the UI reads)
+docs/STORE.md        the artifact contract
+tests/selftest.py    the contract, enforced
+```

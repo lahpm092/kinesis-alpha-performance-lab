@@ -1,0 +1,362 @@
+{
+ "467236": {
+  "minutes": 21.0,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 8,
+  "name": "Ryusei Fukuda"
+ },
+ "467238": {
+  "minutes": 44.9,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 37,
+  "name": "Kenshin Tozuka"
+ },
+ "467239": {
+  "minutes": 45.0,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 18,
+  "name": "Yuta Inagaki"
+ },
+ "467240": {
+  "minutes": 21.0,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 8,
+  "name": "Takuya Kumaki"
+ },
+ "467241": {
+  "minutes": 44.9,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 30,
+  "name": "Kazuma Matsumoto"
+ },
+ "467244": {
+  "minutes": 45.0,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 18,
+  "name": "Yuki Oishi"
+ },
+ "467246": {
+  "minutes": 45.0,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 30,
+  "name": "Yu Nagaoka"
+ },
+ "467247": {
+  "minutes": 68.9,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 4,
+  "name": "Ryusei Sato"
+ },
+ "467248": {
+  "minutes": 69.0,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 17,
+  "name": "Kaisei Ueda"
+ },
+ "467249": {
+  "minutes": 69.0,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 38,
+  "name": "Ryoto Ashimura"
+ },
+ "467250": {
+  "minutes": 44.9,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 30,
+  "name": "Yuto Yanagisawa"
+ },
+ "467251": {
+  "minutes": 44.9,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 19,
+  "name": "Ryo Ito"
+ },
+ "467252": {
+  "minutes": 45.0,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 29,
+  "name": "Morito Miura"
+ },
+ "467255": {
+  "minutes": 21.0,
+  "published": 14,
+  "null": 14,
+  "rejected": 0,
+  "runs": 13,
+  "name": "Reo Munemasa"
+ },
+ "467256": {
+  "minutes": 69.0,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 20,
+  "name": "Tsubasa Tanaka"
+ },
+ "467257": {
+  "minutes": 45.0,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 18,
+  "name": "Takaki Nagano"
+ },
+ "467258": {
+  "minutes": 69.0,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 22,
+  "name": "Ren Sasaki"
+ },
+ "467259": {
+  "minutes": 44.9,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 29,
+  "name": "Shunsuke Matsumura"
+ },
+ "467260": {
+  "minutes": 45.0,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 20,
+  "name": "Sota Miyazawa"
+ },
+ "467261": {
+  "minutes": 21.0,
+  "published": 14,
+  "null": 14,
+  "rejected": 1,
+  "runs": 11,
+  "name": "Toshiaki Baba"
+ },
+ "467262": {
+  "minutes": 44.9,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 19,
+  "name": "Sota Tsuda"
+ },
+ "467318": {
+  "minutes": 28.9,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 20,
+  "name": "Ryosei Kobayashi"
+ },
+ "467319": {
+  "minutes": 37.4,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 26,
+  "name": "Haruka Suzuki"
+ },
+ "467324": {
+  "minutes": 61.0,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 45,
+  "name": "Yuto Ajiki"
+ },
+ "467327": {
+  "minutes": 61.0,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 34,
+  "name": "Yuta Komatsu"
+ },
+ "467330": {
+  "minutes": 28.9,
+  "published": 14,
+  "null": 14,
+  "rejected": 1,
+  "runs": 8,
+  "name": "Ryoma Goto"
+ },
+ "467331": {
+  "minutes": 45.0,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 30,
+  "name": "Gakuto Tsumura"
+ },
+ "467335": {
+  "minutes": 44.9,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 1,
+  "name": "Masaki Yuasa"
+ },
+ "467337": {
+  "minutes": 45.0,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 24,
+  "name": "Kohei Matsumura"
+ },
+ "467338": {
+  "minutes": 28.9,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 12,
+  "name": "Jumpei Onishi"
+ },
+ "467343": {
+  "minutes": 44.9,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 17,
+  "name": "Taiki Nishimura"
+ },
+ "467347": {
+  "minutes": 28.9,
+  "published": 14,
+  "null": 14,
+  "rejected": 0,
+  "runs": 26,
+  "name": "Yuso Miyabayashi"
+ },
+ "467348": {
+  "minutes": 44.9,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 22,
+  "name": "Shun Urabe"
+ },
+ "467349": {
+  "minutes": 45.0,
+  "published": 14,
+  "null": 14,
+  "rejected": 0,
+  "runs": 1,
+  "name": "Takumi Uneyama"
+ },
+ "467350": {
+  "minutes": 30.1,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 21,
+  "name": "Shunei Kobayashi"
+ },
+ "467351": {
+  "minutes": 61.0,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 32,
+  "name": "Yudai Yamada"
+ },
+ "467353": {
+  "minutes": 46.9,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 20,
+  "name": "Shota Mitsui"
+ },
+ "467357": {
+  "minutes": 28.9,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 11,
+  "name": "Yudai Morita"
+ },
+ "467367": {
+  "minutes": 61.0,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 23,
+  "name": "Kyosuke Kimoto"
+ },
+ "467369": {
+  "minutes": 36.4,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 10,
+  "name": "Ryoya Ogawa"
+ },
+ "467372": {
+  "minutes": 60.9,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 19,
+  "name": "Kensuke Sano"
+ },
+ "467449": {
+  "minutes": 21.1,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 0,
+  "name": "Unknown"
+ },
+ "467468": {
+  "minutes": 45.0,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 27,
+  "name": "Unknown"
+ },
+ "467469": {
+  "minutes": 45.0,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 6,
+  "name": "Unknown"
+ },
+ "467470": {
+  "minutes": 28.9,
+  "published": 15,
+  "null": 13,
+  "rejected": 0,
+  "runs": 14,
+  "name": "Unknown"
+ }
+}

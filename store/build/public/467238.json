@@ -1,0 +1,38 @@
+{
+ "pid": "467238",
+ "query": "戸塚絢心 筑波大学 蹴球部 サッカー",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20250516144445/https://www.tsukubashukyu.com/player/detail/id/25316",
+   "title": "戸塚 絢心 | 筑波大学蹴球部 official player profile (Wayback snapshot)"
+  },
+  {
+   "kind": "profile",
+   "url": "https://web.gekisaka.jp/player/?70612-70612-jp",
+   "title": "戸塚絢心 | ゲキサカ 選手プロフィール"
+  },
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (official club roster, Wayback snapshot 2023-12-07)"
+  },
+  {
+   "kind": "other",
+   "url": "https://football.matsusakaaaano.com/dfb-tsukuba2024/",
+   "title": "筑波大学サッカー部2024メンバー一覧 出身校や前所属チームまとめ (fan-compiled)"
+  }
+ ],
+ "facts": {
+  "birth_date": "2004-07-17",
+  "height_cm": 185,
+  "weight_kg": 79,
+  "hometown": null,
+  "previous_team": "FC町田ゼルビアユース (FC Machida Zelvia youth), while attending 都立国立高校 (Tokyo Metropolitan Kunitachi HS)",
+  "career_note": "Team history: 青梅4SC → AZ86東京青梅 → FC町田ゼルビアユース. Studies in 理工学群 数学類 (Mathematics). 1st year in 2023, FW; registered in Tsukuba's Kanto League squad through 2026 (4th year)."
+ },
+ "summary": "Kenshin Tozuka is a forward (185cm/79kg, b. 2004-07-17) who joined Tsukuba in 2023 from FC Machida Zelvia's youth team while attending Kunitachi HS, and is a mathematics student. He remained on Tsukuba's registered league squad as a 4th year in 2026.",
+ "note": "Dataset position CF matches club FW. Height/weight/birth date from gekisaka profile; school/team history from the archived official club profile.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

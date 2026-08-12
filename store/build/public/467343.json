@@ -1,0 +1,33 @@
+{
+ "pid": "467343",
+ "query": "西村大希 筑波大学 蹴球部 サッカー",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20250517163009/https://www.tsukubashukyu.com/player/detail/id/22352",
+   "title": "西村太希 ニシムラ タイキ - 筑波大学蹴球部 official player profile (archived)"
+  },
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20230604200735/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (official club roster, archived 2023-06-04)"
+  },
+  {
+   "kind": "other",
+   "url": "https://football.matsusakaaaano.com/dfb-tsukuba2023/",
+   "title": "筑波大学サッカー部2023メンバー一覧 出身校や前所属チームまとめ (fan-compiled from official club HP)"
+  }
+ ],
+ "facts": {
+  "birth_date": null,
+  "height_cm": null,
+  "weight_kg": null,
+  "hometown": null,
+  "previous_team": "修道高校 (Shudo HS, Hiroshima); earlier 井口台FC, 修道中学校",
+  "career_note": "MF; 2nd-year in 2023, 3rd-year as of the May 2025 profile snapshot. Enrolled in 理工学群 工学システム学類 (Engineering Systems); club treasurer bureau (会計局) off the pitch."
+ },
+ "summary": "Taiki Nishimura is a midfielder from Shudo HS in Hiroshima, on the Tsukuba rosters 2023-2025, studying engineering systems. No birth date or physique data is published.",
+ "note": "The club site itself uses two spellings: 西村 大希 on roster listings and 西村 太希 on his profile page; the kana ニシムラ タイキ is identical in both, so this is one person with a site-level spelling variance.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

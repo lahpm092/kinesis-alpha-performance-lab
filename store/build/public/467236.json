@@ -1,0 +1,28 @@
+{
+ "pid": "467236",
+ "query": "福田龍星 筑波大学 蹴球部 サッカー",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (official club roster, Wayback snapshot 2023-12-07)"
+  },
+  {
+   "kind": "other",
+   "url": "https://football.matsusakaaaano.com/dfb-tsukuba2023/",
+   "title": "筑波大学サッカー部2023メンバー一覧 出身校や前所属チームまとめ (fan-compiled)"
+  }
+ ],
+ "facts": {
+  "birth_date": null,
+  "height_cm": null,
+  "weight_kg": null,
+  "hometown": null,
+  "previous_team": "金沢桜丘高校 (Kanazawa Sakuragaoka High School)",
+  "career_note": "Listed as 4th-year MF (フクダ リュウセイ) on the official Tsukuba club roster in Dec 2023; graduated March 2024. Not on 2024/2025 rosters."
+ },
+ "summary": "Ryusei Fukuda was a 4th-year midfielder in the University of Tsukuba football club's 2023 squad, having come from Kanazawa Sakuragaoka High School. No further public record (no pro signing news, no stats pages) was found.",
+ "note": "Exact kanji+reading match on the official roster. Dataset lists him as LB; club roster position is the broader 'MF'. His official detail page (id 16096) was never archived, so birth date/height/weight are unavailable.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

@@ -1,0 +1,5269 @@
+{
+  "assumptions": {
+    "league_base_eur": 150000.0,
+    "peak_age": 26.5,
+    "age_spread": 5.0,
+    "youth_premium": 1.35,
+    "contract_years": 3.0,
+    "discount_rate": 0.1,
+    "wage_ratio": 0.22,
+    "squad_size": 25,
+    "capex_life_years": 5.0,
+    "physical_elasticity": 1.6,
+    "injury_cost_per_match_eur": 0.0
+  },
+  "n_players": 45,
+  "n_priced": 45,
+  "book_eur": 6018540,
+  "unpriced": [],
+  "players": [
+    {
+      "player": "467350",
+      "value_eur": 273007,
+      "provenance": "modelled",
+      "index": {
+        "index": 64.1,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 11.6,
+            "weight": 0.2,
+            "value": 7.1952
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0989
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 22.319
+          },
+          "hsr_p90": {
+            "score": 86.4,
+            "weight": 0.1,
+            "value": 1353.8343
+          },
+          "sprint_p90": {
+            "score": 50.4,
+            "weight": 0.05,
+            "value": 310.6425
+          }
+        }
+      },
+      "risk": {
+        "risk": 37.6,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 62.4,
+            "weight": 0.35,
+            "value": 9.5281
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 1.35,
+          "note": "CF (forward)"
+        },
+        "physical": {
+          "factor": 1.488,
+          "note": "index 64.1 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.906,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 76945,
+      "wage_eur_pa": 60062,
+      "coverage": 0.6,
+      "confidence": "medium",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Shunei Kobayashi",
+      "photo": null,
+      "portrait": null,
+      "minutes": 30.11
+    },
+    {
+      "player": "467347",
+      "value_eur": 248338,
+      "provenance": "modelled",
+      "index": {
+        "index": 59.6,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 5.9,
+            "weight": 0.2,
+            "value": 7.0574
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.187
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 17.3788
+          },
+          "hsr_p90": {
+            "score": 79.2,
+            "weight": 0.1,
+            "value": 1261.1631
+          },
+          "sprint_p90": {
+            "score": 33.2,
+            "weight": 0.05,
+            "value": 219.7993
+          }
+        }
+      },
+      "risk": {
+        "risk": null,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": null,
+            "why": "1 left / 5 right turns; 3 each needed"
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        },
+        "why": "no asymmetry or braking term was measurable"
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 1.25,
+          "note": "LW (winger)"
+        },
+        "physical": {
+          "factor": 1.324,
+          "note": "index 59.6 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 1.0,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 69992,
+      "wage_eur_pa": 54634,
+      "coverage": 0.6,
+      "confidence": "low",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Yuso Miyabayashi",
+      "photo": null,
+      "portrait": null,
+      "minutes": 28.9
+    },
+    {
+      "player": "467337",
+      "value_eur": 226564,
+      "provenance": "modelled",
+      "index": {
+        "index": 64.2,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 19.7,
+            "weight": 0.2,
+            "value": 7.3933
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0772
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 22.1791
+          },
+          "hsr_p90": {
+            "score": 70.1,
+            "weight": 0.1,
+            "value": 1144.3829
+          },
+          "sprint_p90": {
+            "score": 51.3,
+            "weight": 0.05,
+            "value": 315.179
+          }
+        }
+      },
+      "risk": {
+        "risk": 100.0,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 29.136
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 1.35,
+          "note": "CF (forward)"
+        },
+        "physical": {
+          "factor": 1.492,
+          "note": "index 64.2 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.75,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 63855,
+      "wage_eur_pa": 49844,
+      "coverage": 0.6,
+      "confidence": "medium",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Kohei Matsumura",
+      "photo": null,
+      "portrait": null,
+      "minutes": 45.05
+    },
+    {
+      "player": "467250",
+      "value_eur": 225905,
+      "provenance": "modelled",
+      "index": {
+        "index": 57.2,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 2.1,
+            "weight": 0.2,
+            "value": 6.9649
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0548
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 15.9855
+          },
+          "hsr_p90": {
+            "score": 75.8,
+            "weight": 0.1,
+            "value": 1217.5293
+          },
+          "sprint_p90": {
+            "score": 26.9,
+            "weight": 0.05,
+            "value": 186.2345
+          }
+        }
+      },
+      "risk": {
+        "risk": 11.4,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 88.6,
+            "weight": 0.35,
+            "value": 4.279
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 1.25,
+          "note": "LW (winger)"
+        },
+        "physical": {
+          "factor": 1.24,
+          "note": "index 57.2 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.972,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 63670,
+      "wage_eur_pa": 49699,
+      "coverage": 0.6,
+      "confidence": "medium",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Yuto Yanagisawa",
+      "photo": null,
+      "portrait": null,
+      "minutes": 44.92
+    },
+    {
+      "player": "467238",
+      "value_eur": 219268,
+      "provenance": "modelled",
+      "index": {
+        "index": 62.9,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 14.1,
+            "weight": 0.2,
+            "value": 7.2561
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0468
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 13.9883
+          },
+          "hsr_p90": {
+            "score": 78.2,
+            "weight": 0.1,
+            "value": 1248.0511
+          },
+          "sprint_p90": {
+            "score": 41.9,
+            "weight": 0.05,
+            "value": 265.888
+          }
+        }
+      },
+      "risk": {
+        "risk": 100.0,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 36.0966
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 1.35,
+          "note": "CF (forward)"
+        },
+        "physical": {
+          "factor": 1.444,
+          "note": "index 62.9 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.75,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 61799,
+      "wage_eur_pa": 48239,
+      "coverage": 0.6,
+      "confidence": "medium",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Kenshin Tozuka",
+      "photo": null,
+      "portrait": null,
+      "minutes": 44.92
+    },
+    {
+      "player": "467318",
+      "value_eur": 192796,
+      "provenance": "modelled",
+      "index": {
+        "index": 60.9,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 9.2,
+            "weight": 0.2,
+            "value": 7.1385
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.121
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 19.0279
+          },
+          "hsr_p90": {
+            "score": 76.2,
+            "weight": 0.1,
+            "value": 1222.7117
+          },
+          "sprint_p90": {
+            "score": 41.2,
+            "weight": 0.05,
+            "value": 262.3163
+          }
+        }
+      },
+      "risk": {
+        "risk": 100.0,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 27.009
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 1.25,
+          "note": "RW (winger)"
+        },
+        "physical": {
+          "factor": 1.371,
+          "note": "index 60.9 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.75,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 54338,
+      "wage_eur_pa": 42415,
+      "coverage": 0.6,
+      "confidence": "low",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Ryosei Kobayashi",
+      "photo": null,
+      "portrait": null,
+      "minutes": 28.92
+    },
+    {
+      "player": "467259",
+      "value_eur": 175299,
+      "provenance": "modelled",
+      "index": {
+        "index": 52.5,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.574
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0437
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 11.0298
+          },
+          "hsr_p90": {
+            "score": 63.5,
+            "weight": 0.1,
+            "value": 1059.7775
+          },
+          "sprint_p90": {
+            "score": 2.4,
+            "weight": 0.05,
+            "value": 56.7721
+          }
+        }
+      },
+      "risk": {
+        "risk": 39.7,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 60.3,
+            "weight": 0.35,
+            "value": 9.9432
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 1.2,
+          "note": "CAM (attacking midfielder)"
+        },
+        "physical": {
+          "factor": 1.081,
+          "note": "index 52.5 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.901,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 49407,
+      "wage_eur_pa": 38566,
+      "coverage": 0.6,
+      "confidence": "medium",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Shunsuke Matsumura",
+      "photo": null,
+      "portrait": null,
+      "minutes": 44.92
+    },
+    {
+      "player": "467327",
+      "value_eur": 162081,
+      "provenance": "modelled",
+      "index": {
+        "index": 51.5,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.637
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.1329
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 19.6976
+          },
+          "hsr_p90": {
+            "score": 55.7,
+            "weight": 0.1,
+            "value": 959.5941
+          },
+          "sprint_p90": {
+            "score": 6.3,
+            "weight": 0.05,
+            "value": 77.6323
+          }
+        }
+      },
+      "risk": {
+        "risk": 70.2,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 29.8,
+            "weight": 0.35,
+            "value": 16.0393
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 1.25,
+          "note": "LW (winger)"
+        },
+        "physical": {
+          "factor": 1.048,
+          "note": "index 51.5 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.825,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 45681,
+      "wage_eur_pa": 35658,
+      "coverage": 0.6,
+      "confidence": "high",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Yuta Komatsu",
+      "photo": null,
+      "portrait": null,
+      "minutes": 61.0
+    },
+    {
+      "player": "467246",
+      "value_eur": 161890,
+      "provenance": "modelled",
+      "index": {
+        "index": 54.6,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.8151
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.1156
+          },
+          "cod_speed_loss": {
+            "score": 95.0,
+            "weight": 0.1,
+            "value": 28.2218
+          },
+          "hsr_p90": {
+            "score": 72.0,
+            "weight": 0.1,
+            "value": 1168.6689
+          },
+          "sprint_p90": {
+            "score": 20.7,
+            "weight": 0.05,
+            "value": 153.6133
+          }
+        }
+      },
+      "risk": {
+        "risk": 100.0,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 32.9946
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 1.25,
+          "note": "RW (winger)"
+        },
+        "physical": {
+          "factor": 1.151,
+          "note": "index 54.6 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.75,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 45627,
+      "wage_eur_pa": 35616,
+      "coverage": 0.6,
+      "confidence": "medium",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Yu Nagaoka",
+      "photo": null,
+      "portrait": null,
+      "minutes": 45.05
+    },
+    {
+      "player": "467331",
+      "value_eur": 159025,
+      "provenance": "modelled",
+      "index": {
+        "index": 66.3,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 22.4,
+            "weight": 0.2,
+            "value": 7.4577
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0829
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 19.7722
+          },
+          "hsr_p90": {
+            "score": 73.4,
+            "weight": 0.1,
+            "value": 1186.3849
+          },
+          "sprint_p90": {
+            "score": 59.4,
+            "weight": 0.05,
+            "value": 358.1651
+          }
+        }
+      },
+      "risk": {
+        "risk": 100.0,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 40.1978
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 0.9,
+          "note": "LB (full-back)"
+        },
+        "physical": {
+          "factor": 1.571,
+          "note": "index 66.3 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.75,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 44820,
+      "wage_eur_pa": 34985,
+      "coverage": 0.6,
+      "confidence": "medium",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Gakuto Tsumura",
+      "photo": null,
+      "portrait": null,
+      "minutes": 45.05
+    },
+    {
+      "player": "467261",
+      "value_eur": 157265,
+      "provenance": "modelled",
+      "index": {
+        "index": 51.5,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.5683
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0462
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 10.5204
+          },
+          "hsr_p90": {
+            "score": 54.9,
+            "weight": 0.1,
+            "value": 948.4407
+          },
+          "sprint_p90": {
+            "score": 7.9,
+            "weight": 0.05,
+            "value": 85.9055
+          }
+        }
+      },
+      "risk": {
+        "risk": null,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": null,
+            "why": "withheld: 106.971 % is outside the plausible range 0 to 100, which points at the calibration rather than the player"
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        },
+        "why": "no asymmetry or braking term was measurable"
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 1.0,
+          "note": "CM (midfielder)"
+        },
+        "physical": {
+          "factor": 1.048,
+          "note": "index 51.5 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 1.0,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 44324,
+      "wage_eur_pa": 34598,
+      "coverage": 0.6,
+      "confidence": "low",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Toshiaki Baba",
+      "photo": null,
+      "portrait": null,
+      "minutes": 20.95
+    },
+    {
+      "player": "467257",
+      "value_eur": 154515,
+      "provenance": "modelled",
+      "index": {
+        "index": 47.8,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.3944
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0868
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 24.0663
+          },
+          "hsr_p90": {
+            "score": 33.2,
+            "weight": 0.1,
+            "value": 670.1055
+          },
+          "sprint_p90": {
+            "score": 7.1,
+            "weight": 0.05,
+            "value": 81.7243
+          }
+        }
+      },
+      "risk": {
+        "risk": 72.0,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 28.0,
+            "weight": 0.35,
+            "value": 16.404
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 1.35,
+          "note": "CF (forward)"
+        },
+        "physical": {
+          "factor": 0.931,
+          "note": "index 47.8 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.82,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 43549,
+      "wage_eur_pa": 33993,
+      "coverage": 0.6,
+      "confidence": "medium",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Takaki Nagano",
+      "photo": null,
+      "portrait": null,
+      "minutes": 45.05
+    },
+    {
+      "player": "467255",
+      "value_eur": 153858,
+      "provenance": "modelled",
+      "index": {
+        "index": 50.8,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.4457
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0185
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 13.9416
+          },
+          "hsr_p90": {
+            "score": 54.8,
+            "weight": 0.1,
+            "value": 947.4825
+          },
+          "sprint_p90": {
+            "score": 0.0,
+            "weight": 0.05,
+            "value": 31.6301
+          }
+        }
+      },
+      "risk": {
+        "risk": null,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": null,
+            "why": "7 left / 2 right turns; 3 each needed"
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        },
+        "why": "no asymmetry or braking term was measurable"
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 1.0,
+          "note": "CM (midfielder)"
+        },
+        "physical": {
+          "factor": 1.026,
+          "note": "index 50.8 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 1.0,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 43364,
+      "wage_eur_pa": 33849,
+      "coverage": 0.6,
+      "confidence": "low",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Reo Munemasa",
+      "photo": null,
+      "portrait": null,
+      "minutes": 20.95
+    },
+    {
+      "player": "467262",
+      "value_eur": 151539,
+      "provenance": "modelled",
+      "index": {
+        "index": 51.0,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.539
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.1023
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 25.0781
+          },
+          "hsr_p90": {
+            "score": 55.2,
+            "weight": 0.1,
+            "value": 952.105
+          },
+          "sprint_p90": {
+            "score": 2.0,
+            "weight": 0.05,
+            "value": 54.943
+          }
+        }
+      },
+      "risk": {
+        "risk": 86.8,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 13.2,
+            "weight": 0.35,
+            "value": 19.3657
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 1.25,
+          "note": "RW (winger)"
+        },
+        "physical": {
+          "factor": 1.032,
+          "note": "index 51.0 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.783,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 42710,
+      "wage_eur_pa": 33338,
+      "coverage": 0.6,
+      "confidence": "medium",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Sota Tsuda",
+      "photo": null,
+      "portrait": null,
+      "minutes": 44.92
+    },
+    {
+      "player": "467468",
+      "value_eur": 151335,
+      "provenance": "modelled",
+      "index": {
+        "index": 53.7,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.4,
+            "weight": 0.2,
+            "value": 6.9245
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0719
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 18.6476
+          },
+          "hsr_p90": {
+            "score": 58.2,
+            "weight": 0.1,
+            "value": 991.2661
+          },
+          "sprint_p90": {
+            "score": 25.9,
+            "weight": 0.05,
+            "value": 181.4291
+          }
+        }
+      },
+      "risk": {
+        "risk": 100.0,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 32.233
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 1.2,
+          "note": "CAM (attacking midfielder)"
+        },
+        "physical": {
+          "factor": 1.121,
+          "note": "index 53.7 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.75,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 42653,
+      "wage_eur_pa": 33294,
+      "coverage": 0.6,
+      "confidence": "medium",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "B #40",
+      "photo": null,
+      "portrait": null,
+      "minutes": 45.05
+    },
+    {
+      "player": "467319",
+      "value_eur": 141375,
+      "provenance": "modelled",
+      "index": {
+        "index": 61.6,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 6.5,
+            "weight": 0.2,
+            "value": 7.0729
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0817
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 23.7251
+          },
+          "hsr_p90": {
+            "score": 89.8,
+            "weight": 0.1,
+            "value": 1397.4024
+          },
+          "sprint_p90": {
+            "score": 33.5,
+            "weight": 0.05,
+            "value": 221.3892
+          }
+        }
+      },
+      "risk": {
+        "risk": 100.0,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 24.3362
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 0.9,
+          "note": "RB (full-back)"
+        },
+        "physical": {
+          "factor": 1.396,
+          "note": "index 61.6 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.75,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 39846,
+      "wage_eur_pa": 31102,
+      "coverage": 0.6,
+      "confidence": "medium",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Haruka Suzuki",
+      "photo": null,
+      "portrait": null,
+      "minutes": 37.37
+    },
+    {
+      "player": "467351",
+      "value_eur": 139346,
+      "provenance": "modelled",
+      "index": {
+        "index": 51.0,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.5015
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0766
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 19.5736
+          },
+          "hsr_p90": {
+            "score": 53.0,
+            "weight": 0.1,
+            "value": 923.8679
+          },
+          "sprint_p90": {
+            "score": 5.7,
+            "weight": 0.05,
+            "value": 74.407
+          }
+        }
+      },
+      "risk": {
+        "risk": 100.0,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 47.3569
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 1.2,
+          "note": "CAM (attacking midfielder)"
+        },
+        "physical": {
+          "factor": 1.032,
+          "note": "index 51.0 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.75,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 39274,
+      "wage_eur_pa": 30656,
+      "coverage": 0.6,
+      "confidence": "high",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Yudai Yamada",
+      "photo": null,
+      "portrait": null,
+      "minutes": 60.99
+    },
+    {
+      "player": "467241",
+      "value_eur": 136631,
+      "provenance": "modelled",
+      "index": {
+        "index": 60.3,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 5.5,
+            "weight": 0.2,
+            "value": 7.0468
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0602
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 18.5465
+          },
+          "hsr_p90": {
+            "score": 84.4,
+            "weight": 0.1,
+            "value": 1327.6422
+          },
+          "sprint_p90": {
+            "score": 33.1,
+            "weight": 0.05,
+            "value": 218.9859
+          }
+        }
+      },
+      "risk": {
+        "risk": 100.0,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 35.1141
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 0.9,
+          "note": "LB (full-back)"
+        },
+        "physical": {
+          "factor": 1.349,
+          "note": "index 60.3 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.75,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 38509,
+      "wage_eur_pa": 30059,
+      "coverage": 0.6,
+      "confidence": "medium",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Kazuma Matsumoto",
+      "photo": null,
+      "portrait": null,
+      "minutes": 44.92
+    },
+    {
+      "player": "467343",
+      "value_eur": 135708,
+      "provenance": "modelled",
+      "index": {
+        "index": 48.9,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.5529
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0937
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 19.5326
+          },
+          "hsr_p90": {
+            "score": 40.6,
+            "weight": 0.1,
+            "value": 764.5498
+          },
+          "sprint_p90": {
+            "score": 6.2,
+            "weight": 0.05,
+            "value": 76.9698
+          }
+        }
+      },
+      "risk": {
+        "risk": 100.0,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 61.0967
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 1.25,
+          "note": "RW (winger)"
+        },
+        "physical": {
+          "factor": 0.965,
+          "note": "index 48.9 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.75,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 38248,
+      "wage_eur_pa": 29856,
+      "coverage": 0.6,
+      "confidence": "medium",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Taiki Nishimura",
+      "photo": null,
+      "portrait": null,
+      "minutes": 44.92
+    },
+    {
+      "player": "467324",
+      "value_eur": 134823,
+      "provenance": "modelled",
+      "index": {
+        "index": 59.8,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 3.3,
+            "weight": 0.2,
+            "value": 6.9937
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0792
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 19.6636
+          },
+          "hsr_p90": {
+            "score": 87.1,
+            "weight": 0.1,
+            "value": 1362.4132
+          },
+          "sprint_p90": {
+            "score": 29.8,
+            "weight": 0.05,
+            "value": 201.9654
+          }
+        }
+      },
+      "risk": {
+        "risk": 100.0,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 36.31
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 0.9,
+          "note": "LB (full-back)"
+        },
+        "physical": {
+          "factor": 1.332,
+          "note": "index 59.8 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.75,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 37999,
+      "wage_eur_pa": 29661,
+      "coverage": 0.6,
+      "confidence": "high",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Yuto Ajiki",
+      "photo": null,
+      "portrait": null,
+      "minutes": 61.0
+    },
+    {
+      "player": "467244",
+      "value_eur": 132737,
+      "provenance": "modelled",
+      "index": {
+        "index": 49.3,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.6661
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.1049
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 22.8877
+          },
+          "hsr_p90": {
+            "score": 39.4,
+            "weight": 0.1,
+            "value": 749.6974
+          },
+          "sprint_p90": {
+            "score": 12.8,
+            "weight": 0.05,
+            "value": 111.778
+          }
+        }
+      },
+      "risk": {
+        "risk": 98.3,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 1.7,
+            "weight": 0.35,
+            "value": 21.666
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 1.2,
+          "note": "CAM (attacking midfielder)"
+        },
+        "physical": {
+          "factor": 0.978,
+          "note": "index 49.3 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.754,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 37411,
+      "wage_eur_pa": 29202,
+      "coverage": 0.6,
+      "confidence": "medium",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Yuki Oishi",
+      "photo": null,
+      "portrait": null,
+      "minutes": 45.05
+    },
+    {
+      "player": "467251",
+      "value_eur": 123526,
+      "provenance": "modelled",
+      "index": {
+        "index": 47.3,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.2866
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0782
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 20.8741
+          },
+          "hsr_p90": {
+            "score": 33.7,
+            "weight": 0.1,
+            "value": 676.7849
+          },
+          "sprint_p90": {
+            "score": 0.0,
+            "weight": 0.05,
+            "value": 29.4253
+          }
+        }
+      },
+      "risk": {
+        "risk": 0.0,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 100.0,
+            "weight": 0.35,
+            "value": 0.3685
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 0.9,
+          "note": "RB (full-back)"
+        },
+        "physical": {
+          "factor": 0.915,
+          "note": "index 47.3 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 1.0,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 34815,
+      "wage_eur_pa": 27176,
+      "coverage": 0.6,
+      "confidence": "medium",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Ryo Ito",
+      "photo": null,
+      "portrait": null,
+      "minutes": 44.92
+    },
+    {
+      "player": "467239",
+      "value_eur": 123490,
+      "provenance": "modelled",
+      "index": {
+        "index": 46.1,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.2838
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.1547
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 14.9771
+          },
+          "hsr_p90": {
+            "score": 25.4,
+            "weight": 0.1,
+            "value": 569.6283
+          },
+          "sprint_p90": {
+            "score": 2.3,
+            "weight": 0.05,
+            "value": 56.6137
+          }
+        }
+      },
+      "risk": {
+        "risk": 100.0,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 26.8974
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 1.25,
+          "note": "LW (winger)"
+        },
+        "physical": {
+          "factor": 0.878,
+          "note": "index 46.1 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.75,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 34805,
+      "wage_eur_pa": 27168,
+      "coverage": 0.6,
+      "confidence": "medium",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Yuta Inagaki",
+      "photo": null,
+      "portrait": null,
+      "minutes": 45.05
+    },
+    {
+      "player": "467252",
+      "value_eur": 123467,
+      "provenance": "modelled",
+      "index": {
+        "index": 56.6,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 7.8,
+            "weight": 0.2,
+            "value": 7.1036
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0677
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 13.0635
+          },
+          "hsr_p90": {
+            "score": 56.9,
+            "weight": 0.1,
+            "value": 974.0267
+          },
+          "sprint_p90": {
+            "score": 33.7,
+            "weight": 0.05,
+            "value": 222.3475
+          }
+        }
+      },
+      "risk": {
+        "risk": 100.0,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 71.8815
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 0.9,
+          "note": "RB (full-back)"
+        },
+        "physical": {
+          "factor": 1.219,
+          "note": "index 56.6 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.75,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 34798,
+      "wage_eur_pa": 27163,
+      "coverage": 0.6,
+      "confidence": "medium",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Morito Miura",
+      "photo": null,
+      "portrait": null,
+      "minutes": 45.05
+    },
+    {
+      "player": "467338",
+      "value_eur": 121264,
+      "provenance": "modelled",
+      "index": {
+        "index": 52.4,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 3.2,
+            "weight": 0.2,
+            "value": 6.991
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0699
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 12.3998
+          },
+          "hsr_p90": {
+            "score": 43.3,
+            "weight": 0.1,
+            "value": 799.6404
+          },
+          "sprint_p90": {
+            "score": 29.5,
+            "weight": 0.05,
+            "value": 199.9515
+          }
+        }
+      },
+      "risk": {
+        "risk": 100.0,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 44.0124
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 1.0,
+          "note": "CM (midfielder)"
+        },
+        "physical": {
+          "factor": 1.078,
+          "note": "index 52.4 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.75,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 34177,
+      "wage_eur_pa": 26678,
+      "coverage": 0.6,
+      "confidence": "low",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Jumpei Onishi",
+      "photo": null,
+      "portrait": null,
+      "minutes": 28.86
+    },
+    {
+      "player": "467249",
+      "value_eur": 119418,
+      "provenance": "modelled",
+      "index": {
+        "index": 51.9,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.5769
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.1124
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 22.9641
+          },
+          "hsr_p90": {
+            "score": 58.2,
+            "weight": 0.1,
+            "value": 991.6171
+          },
+          "sprint_p90": {
+            "score": 5.9,
+            "weight": 0.05,
+            "value": 75.4417
+          }
+        }
+      },
+      "risk": {
+        "risk": 100.0,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 33.4202
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 1.0,
+          "note": "CM (midfielder)"
+        },
+        "physical": {
+          "factor": 1.061,
+          "note": "index 51.9 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.75,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 33657,
+      "wage_eur_pa": 26272,
+      "coverage": 0.6,
+      "confidence": "high",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Ryoto Ashimura",
+      "photo": null,
+      "portrait": null,
+      "minutes": 68.95
+    },
+    {
+      "player": "467369",
+      "value_eur": 117454,
+      "provenance": "modelled",
+      "index": {
+        "index": 47.5,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.6594
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.1353
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 19.2457
+          },
+          "hsr_p90": {
+            "score": 30.4,
+            "weight": 0.1,
+            "value": 633.3564
+          },
+          "sprint_p90": {
+            "score": 8.8,
+            "weight": 0.05,
+            "value": 90.7214
+          }
+        }
+      },
+      "risk": {
+        "risk": 0.0,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 100.0,
+            "weight": 0.35,
+            "value": 1.6232
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 0.85,
+          "note": "CB (centre-back)"
+        },
+        "physical": {
+          "factor": 0.921,
+          "note": "index 47.5 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 1.0,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 33104,
+      "wage_eur_pa": 25840,
+      "coverage": 0.6,
+      "confidence": "medium",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Ryoya Ogawa",
+      "photo": null,
+      "portrait": null,
+      "minutes": 36.4
+    },
+    {
+      "player": "467260",
+      "value_eur": 109731,
+      "provenance": "modelled",
+      "index": {
+        "index": 47.5,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.4379
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.1045
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 16.3147
+          },
+          "hsr_p90": {
+            "score": 32.8,
+            "weight": 0.1,
+            "value": 665.2105
+          },
+          "sprint_p90": {
+            "score": 4.2,
+            "weight": 0.05,
+            "value": 66.746
+          }
+        }
+      },
+      "risk": {
+        "risk": 26.3,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 73.7,
+            "weight": 0.35,
+            "value": 7.2649
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 0.85,
+          "note": "CB (centre-back)"
+        },
+        "physical": {
+          "factor": 0.921,
+          "note": "index 47.5 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.934,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 30927,
+      "wage_eur_pa": 24141,
+      "coverage": 0.6,
+      "confidence": "medium",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Sota Miyazawa",
+      "photo": null,
+      "portrait": null,
+      "minutes": 45.05
+    },
+    {
+      "player": "467330",
+      "value_eur": 108872,
+      "provenance": "modelled",
+      "index": {
+        "index": 45.3,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.2527
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.1171
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 8.1614
+          },
+          "hsr_p90": {
+            "score": 19.9,
+            "weight": 0.1,
+            "value": 499.1079
+          },
+          "sprint_p90": {
+            "score": 3.6,
+            "weight": 0.05,
+            "value": 63.1491
+          }
+        }
+      },
+      "risk": {
+        "risk": null,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": null,
+            "why": "withheld: 156.797 % is outside the plausible range 0 to 100, which points at the calibration rather than the player"
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        },
+        "why": "no asymmetry or braking term was measurable"
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 0.85,
+          "note": "CB (centre-back)"
+        },
+        "physical": {
+          "factor": 0.854,
+          "note": "index 45.3 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 1.0,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 30685,
+      "wage_eur_pa": 23952,
+      "coverage": 0.6,
+      "confidence": "low",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Ryoma Goto",
+      "photo": null,
+      "portrait": null,
+      "minutes": 28.88
+    },
+    {
+      "player": "467357",
+      "value_eur": 105036,
+      "provenance": "modelled",
+      "index": {
+        "index": 47.9,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.5685
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0689
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 22.8747
+          },
+          "hsr_p90": {
+            "score": 36.6,
+            "weight": 0.1,
+            "value": 713.1456
+          },
+          "sprint_p90": {
+            "score": 1.9,
+            "weight": 0.05,
+            "value": 54.0786
+          }
+        }
+      },
+      "risk": {
+        "risk": 100.0,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 36.3654
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 1.0,
+          "note": "CM (midfielder)"
+        },
+        "physical": {
+          "factor": 0.934,
+          "note": "index 47.9 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.75,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 29604,
+      "wage_eur_pa": 23108,
+      "coverage": 0.6,
+      "confidence": "low",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Yudai Morita",
+      "photo": null,
+      "portrait": null,
+      "minutes": 28.86
+    },
+    {
+      "player": "467258",
+      "value_eur": 103985,
+      "provenance": "modelled",
+      "index": {
+        "index": 47.6,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.2981
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0834
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 18.3862
+          },
+          "hsr_p90": {
+            "score": 34.9,
+            "weight": 0.1,
+            "value": 690.9507
+          },
+          "sprint_p90": {
+            "score": 2.1,
+            "weight": 0.05,
+            "value": 55.3252
+          }
+        }
+      },
+      "risk": {
+        "risk": 100.0,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 48.9249
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 1.0,
+          "note": "CM (midfielder)"
+        },
+        "physical": {
+          "factor": 0.924,
+          "note": "index 47.6 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.75,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 29308,
+      "wage_eur_pa": 22877,
+      "coverage": 0.6,
+      "confidence": "high",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Ren Sasaki",
+      "photo": null,
+      "portrait": null,
+      "minutes": 68.95
+    },
+    {
+      "player": "467372",
+      "value_eur": 103636,
+      "provenance": "modelled",
+      "index": {
+        "index": 47.5,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.3978
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0903
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 17.4554
+          },
+          "hsr_p90": {
+            "score": 33.8,
+            "weight": 0.1,
+            "value": 677.9502
+          },
+          "sprint_p90": {
+            "score": 2.6,
+            "weight": 0.05,
+            "value": 58.1279
+          }
+        }
+      },
+      "risk": {
+        "risk": 100.0,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 52.62
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 1.0,
+          "note": "CM (midfielder)"
+        },
+        "physical": {
+          "factor": 0.921,
+          "note": "index 47.5 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.75,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 29209,
+      "wage_eur_pa": 22800,
+      "coverage": 0.6,
+      "confidence": "high",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Kensuke Sano",
+      "photo": null,
+      "portrait": null,
+      "minutes": 60.88
+    },
+    {
+      "player": "467470",
+      "value_eur": 103201,
+      "provenance": "modelled",
+      "index": {
+        "index": 50.6,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.6044
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.068
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 12.4508
+          },
+          "hsr_p90": {
+            "score": 47.0,
+            "weight": 0.1,
+            "value": 847.3009
+          },
+          "sprint_p90": {
+            "score": 12.7,
+            "weight": 0.05,
+            "value": 111.4613
+          }
+        }
+      },
+      "risk": {
+        "risk": 100.0,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 92.3301
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 0.9,
+          "note": "RB (full-back)"
+        },
+        "physical": {
+          "factor": 1.019,
+          "note": "index 50.6 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.75,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 29086,
+      "wage_eur_pa": 22704,
+      "coverage": 0.6,
+      "confidence": "low",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "B #20",
+      "photo": null,
+      "portrait": null,
+      "minutes": 28.94
+    },
+    {
+      "player": "467240",
+      "value_eur": 103074,
+      "provenance": "modelled",
+      "index": {
+        "index": 52.4,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.7581
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0937
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 22.1665
+          },
+          "hsr_p90": {
+            "score": 55.6,
+            "weight": 0.1,
+            "value": 957.5957
+          },
+          "sprint_p90": {
+            "score": 17.8,
+            "weight": 0.05,
+            "value": 138.5474
+          }
+        }
+      },
+      "risk": {
+        "risk": 100.0,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 56.3703
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 0.85,
+          "note": "CB (centre-back)"
+        },
+        "physical": {
+          "factor": 1.078,
+          "note": "index 52.4 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.75,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 29051,
+      "wage_eur_pa": 22676,
+      "coverage": 0.6,
+      "confidence": "low",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Takuya Kumaki",
+      "photo": null,
+      "portrait": null,
+      "minutes": 20.97
+    },
+    {
+      "player": "467348",
+      "value_eur": 99634,
+      "provenance": "modelled",
+      "index": {
+        "index": 51.3,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.7708
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.1029
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 19.7905
+          },
+          "hsr_p90": {
+            "score": 49.4,
+            "weight": 0.1,
+            "value": 877.7509
+          },
+          "sprint_p90": {
+            "score": 16.8,
+            "weight": 0.05,
+            "value": 132.8997
+          }
+        }
+      },
+      "risk": {
+        "risk": 100.0,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 37.7438
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 0.85,
+          "note": "CB (centre-back)"
+        },
+        "physical": {
+          "factor": 1.042,
+          "note": "index 51.3 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.75,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 28081,
+      "wage_eur_pa": 21919,
+      "coverage": 0.6,
+      "confidence": "medium",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Shun Urabe",
+      "photo": null,
+      "portrait": null,
+      "minutes": 44.92
+    },
+    {
+      "player": "467353",
+      "value_eur": 98394,
+      "provenance": "modelled",
+      "index": {
+        "index": 50.9,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.6764
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0787
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 16.2574
+          },
+          "hsr_p90": {
+            "score": 48.2,
+            "weight": 0.1,
+            "value": 862.0493
+          },
+          "sprint_p90": {
+            "score": 14.4,
+            "weight": 0.05,
+            "value": 120.6249
+          }
+        }
+      },
+      "risk": {
+        "risk": 100.0,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 59.9177
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 0.85,
+          "note": "CB (centre-back)"
+        },
+        "physical": {
+          "factor": 1.029,
+          "note": "index 50.9 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.75,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 27732,
+      "wage_eur_pa": 21647,
+      "coverage": 0.6,
+      "confidence": "medium",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Shota Mitsui",
+      "photo": null,
+      "portrait": null,
+      "minutes": 46.92
+    },
+    {
+      "player": "467367",
+      "value_eur": 97765,
+      "provenance": "modelled",
+      "index": {
+        "index": 45.8,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.1675
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0912
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 18.8627
+          },
+          "hsr_p90": {
+            "score": 24.9,
+            "weight": 0.1,
+            "value": 562.3882
+          },
+          "sprint_p90": {
+            "score": 0.1,
+            "weight": 0.05,
+            "value": 44.6177
+          }
+        }
+      },
+      "risk": {
+        "risk": 100.0,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 29.882
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 1.0,
+          "note": "CM (midfielder)"
+        },
+        "physical": {
+          "factor": 0.869,
+          "note": "index 45.8 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.75,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 27555,
+      "wage_eur_pa": 21508,
+      "coverage": 0.6,
+      "confidence": "high",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Kyosuke Kimoto",
+      "photo": null,
+      "portrait": null,
+      "minutes": 61.0
+    },
+    {
+      "player": "467236",
+      "value_eur": 94532,
+      "provenance": "modelled",
+      "index": {
+        "index": 47.9,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.3692
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.1059
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 12.2666
+          },
+          "hsr_p90": {
+            "score": 37.5,
+            "weight": 0.1,
+            "value": 724.5757
+          },
+          "sprint_p90": {
+            "score": 0.0,
+            "weight": 0.05,
+            "value": 33.7608
+          }
+        }
+      },
+      "risk": {
+        "risk": 100.0,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 91.2144
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 0.9,
+          "note": "LB (full-back)"
+        },
+        "physical": {
+          "factor": 0.934,
+          "note": "index 47.9 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.75,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 26643,
+      "wage_eur_pa": 20797,
+      "coverage": 0.6,
+      "confidence": "low",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Ryusei Fukuda",
+      "photo": null,
+      "portrait": null,
+      "minutes": 20.99
+    },
+    {
+      "player": "467256",
+      "value_eur": 92753,
+      "provenance": "modelled",
+      "index": {
+        "index": 45.6,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.2793
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0917
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 21.0362
+          },
+          "hsr_p90": {
+            "score": 23.7,
+            "weight": 0.1,
+            "value": 547.1058
+          },
+          "sprint_p90": {
+            "score": 0.0,
+            "weight": 0.05,
+            "value": 38.5213
+          }
+        }
+      },
+      "risk": {
+        "risk": 62.8,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 37.2,
+            "weight": 0.35,
+            "value": 14.5509
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 0.85,
+          "note": "CB (centre-back)"
+        },
+        "physical": {
+          "factor": 0.863,
+          "note": "index 45.6 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.843,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 26142,
+      "wage_eur_pa": 20406,
+      "coverage": 0.6,
+      "confidence": "high",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Tsubasa Tanaka",
+      "photo": null,
+      "portrait": null,
+      "minutes": 68.95
+    },
+    {
+      "player": "467469",
+      "value_eur": 86000,
+      "provenance": "modelled",
+      "index": {
+        "index": 43.2,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.0071
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0834
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 22.2466
+          },
+          "hsr_p90": {
+            "score": 8.1,
+            "weight": 0.1,
+            "value": 347.208
+          },
+          "sprint_p90": {
+            "score": 2.3,
+            "weight": 0.05,
+            "value": 56.3681
+          }
+        }
+      },
+      "risk": {
+        "risk": 59.1,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 40.9,
+            "weight": 0.35,
+            "value": 13.8203
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 0.85,
+          "note": "CB (centre-back)"
+        },
+        "physical": {
+          "factor": 0.791,
+          "note": "index 43.2 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.852,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 24239,
+      "wage_eur_pa": 18920,
+      "coverage": 0.6,
+      "confidence": "medium",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "B #46",
+      "photo": null,
+      "portrait": null,
+      "minutes": 45.05
+    },
+    {
+      "player": "467248",
+      "value_eur": 80790,
+      "provenance": "modelled",
+      "index": {
+        "index": 45.0,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.1716
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0649
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 22.3966
+          },
+          "hsr_p90": {
+            "score": 17.1,
+            "weight": 0.1,
+            "value": 462.4281
+          },
+          "sprint_p90": {
+            "score": 5.8,
+            "weight": 0.05,
+            "value": 75.1097
+          }
+        }
+      },
+      "risk": {
+        "risk": 100.0,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 24.7972
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 0.85,
+          "note": "CB (centre-back)"
+        },
+        "physical": {
+          "factor": 0.845,
+          "note": "index 45.0 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.75,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 22770,
+      "wage_eur_pa": 17774,
+      "coverage": 0.6,
+      "confidence": "high",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Kaisei Ueda",
+      "photo": null,
+      "portrait": null,
+      "minutes": 68.95
+    },
+    {
+      "player": "467349",
+      "value_eur": 78534,
+      "provenance": "modelled",
+      "index": {
+        "index": 41.7,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 4.7492
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0713
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 12.8079
+          },
+          "hsr_p90": {
+            "score": 0.0,
+            "weight": 0.1,
+            "value": 58.6898
+          },
+          "sprint_p90": {
+            "score": 0.0,
+            "weight": 0.05,
+            "value": 2.2805
+          }
+        }
+      },
+      "risk": {
+        "risk": null,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": null,
+            "why": "3 left / 1 right turns; 3 each needed"
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        },
+        "why": "no asymmetry or braking term was measurable"
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 0.7,
+          "note": "GK (goalkeeper)"
+        },
+        "physical": {
+          "factor": 0.748,
+          "note": "index 41.7 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 1.0,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 22134,
+      "wage_eur_pa": 17277,
+      "coverage": 0.6,
+      "confidence": "medium",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Takumi Uneyama",
+      "photo": null,
+      "portrait": null,
+      "minutes": 45.05
+    },
+    {
+      "player": "467247",
+      "value_eur": 69168,
+      "provenance": "modelled",
+      "index": {
+        "index": 41.7,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 5.1432
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0995
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 24.6891
+          },
+          "hsr_p90": {
+            "score": 0.0,
+            "weight": 0.1,
+            "value": 95.3564
+          },
+          "sprint_p90": {
+            "score": 0.0,
+            "weight": 0.05,
+            "value": 3.7235
+          }
+        }
+      },
+      "risk": {
+        "risk": 47.7,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 52.3,
+            "weight": 0.35,
+            "value": 11.5446
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 0.7,
+          "note": "GK (goalkeeper)"
+        },
+        "physical": {
+          "factor": 0.748,
+          "note": "index 41.7 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.881,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 19495,
+      "wage_eur_pa": 15217,
+      "coverage": 0.6,
+      "confidence": "high",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Ryusei Sato",
+      "photo": null,
+      "portrait": null,
+      "minutes": 68.89
+    },
+    {
+      "player": "467449",
+      "value_eur": 62611,
+      "provenance": "modelled",
+      "index": {
+        "index": 41.7,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 4.8092
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.2242
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 20.6966
+          },
+          "hsr_p90": {
+            "score": 0.0,
+            "weight": 0.1,
+            "value": 46.2446
+          },
+          "sprint_p90": {
+            "score": 0.0,
+            "weight": 0.05,
+            "value": 0.0
+          }
+        }
+      },
+      "risk": {
+        "risk": 81.1,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 18.9,
+            "weight": 0.35,
+            "value": 18.2192
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 0.7,
+          "note": "GK (goalkeeper)"
+        },
+        "physical": {
+          "factor": 0.748,
+          "note": "index 41.7 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.797,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 17646,
+      "wage_eur_pa": 13774,
+      "coverage": 0.6,
+      "confidence": "low",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "C1 #31",
+      "photo": null,
+      "portrait": null,
+      "minutes": 21.06
+    },
+    {
+      "player": "467335",
+      "value_eur": 58900,
+      "provenance": "modelled",
+      "index": {
+        "index": 41.7,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 4.8964
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.1079
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 21.7489
+          },
+          "hsr_p90": {
+            "score": 0.0,
+            "weight": 0.1,
+            "value": 78.0663
+          },
+          "sprint_p90": {
+            "score": 0.0,
+            "weight": 0.05,
+            "value": 7.7745
+          }
+        }
+      },
+      "risk": {
+        "risk": 100.0,
+        "coverage": 0.35,
+        "parts": {
+          "gait_asymmetry": {
+            "score": null,
+            "why": "no trajectory-verified pose window for this player yet"
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 23.538
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 0.7,
+          "note": "GK (goalkeeper)"
+        },
+        "physical": {
+          "factor": 0.748,
+          "note": "index 41.7 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.75,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 16601,
+      "wage_eur_pa": 12958,
+      "coverage": 0.6,
+      "confidence": "medium",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Masaki Yuasa",
+      "photo": null,
+      "portrait": null,
+      "minutes": 44.92
+    }
+  ],
+  "lab_capex": {
+    "n_items": 39,
+    "capex_usd": 769000,
+    "subscription_usd_pa": 203000,
+    "annualised_usd": 356800,
+    "import_and_vat_note": "add roughly 20-30 percent for import duty and VAT in Mexico",
+    "items": [
+      {
+        "id": "theia3d",
+        "name": "Markerless mocap (Theia3D / KinaTrax)",
+        "priority": "differentiator",
+        "cost_usd": [
+          40000,
+          80000
+        ],
+        "subscription": false,
+        "owned": false
+      },
+      {
+        "id": "xsens",
+        "name": "Inertial suit (Xsens MVN)",
+        "priority": "core",
+        "cost_usd": [
+          15000,
+          25000
+        ],
+        "subscription": false,
+        "owned": false
+      },
+      {
+        "id": "highspeed_cam",
+        "name": "High-speed cameras (240-1000 fps)",
+        "priority": "core",
+        "cost_usd": [
+          10000,
+          20000
+        ],
+        "subscription": false,
+        "owned": false
+      },
+      {
+        "id": "video2d",
+        "name": "2D video analysis (Dartfish / Hudl)",
+        "priority": "core",
+        "cost_usd": [
+          1000,
+          5000
+        ],
+        "subscription": true,
+        "owned": false
+      },
+      {
+        "id": "vicon",
+        "name": "Marker-based optical (Vicon), lab only",
+        "priority": "advanced",
+        "cost_usd": [
+          80000,
+          150000
+        ],
+        "subscription": false,
+        "owned": false
+      },
+      {
+        "id": "vald_forcedecks",
+        "name": "VALD ForceDecks",
+        "priority": "core",
+        "cost_usd": [
+          40000,
+          70000
+        ],
+        "subscription": true,
+        "owned": false
+      },
+      {
+        "id": "vald_forceframe",
+        "name": "VALD ForceFrame",
+        "priority": "core",
+        "cost_usd": [
+          40000,
+          70000
+        ],
+        "subscription": true,
+        "owned": false
+      },
+      {
+        "id": "vald_nordbord",
+        "name": "VALD NordBord",
+        "priority": "core",
+        "cost_usd": [
+          40000,
+          70000
+        ],
+        "subscription": true,
+        "owned": false
+      },
+      {
+        "id": "vald_groinbar",
+        "name": "VALD GroinBar",
+        "priority": "core",
+        "cost_usd": [
+          40000,
+          70000
+        ],
+        "subscription": true,
+        "owned": false
+      },
+      {
+        "id": "vald_dynamo",
+        "name": "VALD DynaMo",
+        "priority": "core",
+        "cost_usd": [
+          40000,
+          70000
+        ],
+        "subscription": true,
+        "owned": false
+      },
+      {
+        "id": "gymaware",
+        "name": "Velocity-based training (GymAware)",
+        "priority": "core",
+        "cost_usd": [
+          6000,
+          12000
+        ],
+        "subscription": false,
+        "owned": false
+      },
+      {
+        "id": "kbox",
+        "name": "Flywheel eccentric (Exxentric kBox Pro)",
+        "priority": "differentiator",
+        "cost_usd": [
+          5000,
+          12000
+        ],
+        "subscription": false,
+        "owned": false
+      },
+      {
+        "id": "sprint1080",
+        "name": "Robotic resistance and sprint (1080 Sprint)",
+        "priority": "differentiator",
+        "cost_usd": [
+          25000,
+          35000
+        ],
+        "subscription": false,
+        "owned": false
+      },
+      {
+        "id": "biodex",
+        "name": "Isokinetic (Biodex / HUMAC), return to play",
+        "priority": "advanced",
+        "cost_usd": [
+          60000,
+          90000
+        ],
+        "subscription": false,
+        "owned": false
+      },
+      {
+        "id": "emg_delsys",
+        "name": "Surface EMG (Delsys Trigno)",
+        "priority": "advanced",
+        "cost_usd": [
+          25000,
+          50000
+        ],
+        "subscription": false,
+        "owned": false
+      },
+      {
+        "id": "freelap",
+        "name": "Timing gates (Freelap)",
+        "priority": "core",
+        "cost_usd": [
+          2000,
+          5000
+        ],
+        "subscription": false,
+        "owned": false
+      },
+      {
+        "id": "optojump",
+        "name": "Optojump (Microgate)",
+        "priority": "core",
+        "cost_usd": [
+          8000,
+          15000
+        ],
+        "subscription": false,
+        "owned": false
+      },
+      {
+        "id": "radar_stalker",
+        "name": "Speed radar (Stalker ATS)",
+        "priority": "differentiator",
+        "cost_usd": [
+          2000,
+          4000
+        ],
+        "subscription": false,
+        "owned": false
+      },
+      {
+        "id": "gps_catapult",
+        "name": "GPS/GNSS (Catapult / STATSports)",
+        "priority": "core",
+        "cost_usd": [
+          50000,
+          100000
+        ],
+        "subscription": true,
+        "owned": false
+      },
+      {
+        "id": "polar_team",
+        "name": "Team heart rate (Polar Team Pro)",
+        "priority": "core",
+        "cost_usd": [
+          8000,
+          15000
+        ],
+        "subscription": false,
+        "owned": false
+      },
+      {
+        "id": "kinexon",
+        "name": "Indoor local positioning (Kinexon)",
+        "priority": "differentiator",
+        "cost_usd": [
+          50000,
+          100000
+        ],
+        "subscription": false,
+        "owned": false
+      },
+      {
+        "id": "skillcorner",
+        "name": "Optical game tracking (SkillCorner / TrackMan)",
+        "priority": "differentiator",
+        "cost_usd": [
+          30000,
+          80000
+        ],
+        "subscription": true,
+        "owned": false
+      },
+      {
+        "id": "cosmed_k5",
+        "name": "Gas analyser (COSMED K5)",
+        "priority": "differentiator",
+        "cost_usd": [
+          40000,
+          60000
+        ],
+        "subscription": false,
+        "owned": false
+      },
+      {
+        "id": "lactate",
+        "name": "Lactate analyser (Lactate Scout)",
+        "priority": "core",
+        "cost_usd": [
+          500,
+          1000
+        ],
+        "subscription": false,
+        "owned": false
+      },
+      {
+        "id": "inbody",
+        "name": "Body composition (InBody 770)",
+        "priority": "differentiator",
+        "cost_usd": [
+          30000,
+          50000
+        ],
+        "subscription": false,
+        "owned": false
+      },
+      {
+        "id": "dexa",
+        "name": "DEXA, through the clinical network",
+        "priority": "advanced",
+        "cost_usd": [
+          60000,
+          120000
+        ],
+        "subscription": false,
+        "owned": false
+      },
+      {
+        "id": "refractometer",
+        "name": "Hydration refractometer",
+        "priority": "core",
+        "cost_usd": [
+          100,
+          500
+        ],
+        "subscription": false,
+        "owned": false
+      },
+      {
+        "id": "moxy",
+        "name": "Muscle oxygenation NIRS (Moxy)",
+        "priority": "advanced",
+        "cost_usd": [
+          2000,
+          6000
+        ],
+        "subscription": false,
+        "owned": false
+      },
+      {
+        "id": "polar_h10",
+        "name": "ECG chest strap (Polar H10)",
+        "priority": "core",
+        "cost_usd": [
+          2000,
+          4000
+        ],
+        "subscription": false,
+        "owned": false
+      },
+      {
+        "id": "kubios",
+        "name": "HRV and load software (Kubios / Firstbeat)",
+        "priority": "core",
+        "cost_usd": [
+          10000,
+          20000
+        ],
+        "subscription": true,
+        "owned": false
+      },
+      {
+        "id": "senaptec_station",
+        "name": "Senaptec Sensory Station",
+        "priority": "differentiator",
+        "cost_usd": [
+          10000,
+          15000
+        ],
+        "subscription": false,
+        "owned": false
+      },
+      {
+        "id": "neurotracker",
+        "name": "3D perceptual tracking (NeuroTracker)",
+        "priority": "differentiator",
+        "cost_usd": [
+          3000,
+          8000
+        ],
+        "subscription": false,
+        "owned": false
+      },
+      {
+        "id": "eyetracking",
+        "name": "Eye tracking / Quiet Eye (Tobii / Pupil Labs)",
+        "priority": "differentiator",
+        "cost_usd": [
+          10000,
+          35000
+        ],
+        "subscription": false,
+        "owned": false
+      },
+      {
+        "id": "strobe",
+        "name": "Stroboscopic training (Senaptec Strobe)",
+        "priority": "core",
+        "cost_usd": [
+          300,
+          600
+        ],
+        "subscription": false,
+        "owned": false
+      },
+      {
+        "id": "fitlight",
+        "name": "Reaction lights (FitLight / BlazePod)",
+        "priority": "core",
+        "cost_usd": [
+          3000,
+          10000
+        ],
+        "subscription": false,
+        "owned": false
+      },
+      {
+        "id": "dynavision",
+        "name": "Visuomotor reaction (Dynavision D2)",
+        "priority": "differentiator",
+        "cost_usd": [
+          8000,
+          15000
+        ],
+        "subscription": false,
+        "owned": false
+      },
+      {
+        "id": "rezzil",
+        "name": "Sport-specific VR (Rezzil / WIN Reality)",
+        "priority": "differentiator",
+        "cost_usd": [
+          5000,
+          20000
+        ],
+        "subscription": false,
+        "owned": false
+      },
+      {
+        "id": "ultrasound",
+        "name": "Portable musculoskeletal ultrasound",
+        "priority": "core",
+        "cost_usd": [
+          20000,
+          50000
+        ],
+        "subscription": false,
+        "owned": false
+      },
+      {
+        "id": "mri_network",
+        "name": "MRI and imaging access (clinical network)",
+        "priority": "core",
+        "cost_usd": [
+          0,
+          0
+        ],
+        "subscription": false,
+        "owned": false
+      }
+    ]
+  }
+}

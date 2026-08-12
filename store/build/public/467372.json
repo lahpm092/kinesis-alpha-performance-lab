@@ -1,0 +1,33 @@
+{
+ "pid": "467372",
+ "query": "佐野健友 筑波大学 蹴球部",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20241008052220/https://www.tsukubashukyu.com/player/detail/id/22339",
+   "title": "佐野健友 サノ ケンスケ - 筑波大学蹴球部 official player profile (archived)"
+  },
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20250427055346/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (official club roster, archived 2025-04-27)"
+  },
+  {
+   "kind": "other",
+   "url": "https://football.matsusakaaaano.com/dfb-tsukuba2023/",
+   "title": "筑波大学サッカー部2023メンバー一覧 出身校や前所属チームまとめ (fan-compiled from official club HP)"
+  }
+ ],
+ "facts": {
+  "birth_date": null,
+  "height_cm": null,
+  "weight_kg": null,
+  "hometown": null,
+  "previous_team": "清水東高校 (Shimizu Higashi HS, Shizuoka); earlier 由比サッカースポーツ少年団 and SALFUS oRs",
+  "career_note": "MF; 2nd-year on the 2023 roster, 3rd-year as of the October 2024 profile snapshot, still on the 2025 roster; 体育専門学群 (Health and Physical Education); equipment bureau (用具局) off the pitch."
+ },
+ "summary": "Kensuke Sano is a midfielder from the traditional Shimizu Higashi HS program in Shizuoka, on the Tsukuba rosters 2023-2025 in the physical education school. No birth date or physique data is published.",
+ "note": "Identity from the official club profile page; kana サノ ケンスケ matches.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

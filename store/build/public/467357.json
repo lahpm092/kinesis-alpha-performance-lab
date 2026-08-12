@@ -1,0 +1,33 @@
+{
+ "pid": "467357",
+ "query": "森田雄大 筑波大学蹴球部 三田学園",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20240417145641/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (official club roster, archived 2024-04-17)"
+  },
+  {
+   "kind": "news",
+   "url": "https://note.com/shukyu_blog/n/n1440f1a31bdd",
+   "title": "#217 この心がゆれる時がある (森田雄大/4年) - club official note blog, 2025-03-09"
+  },
+  {
+   "kind": "other",
+   "url": "https://football.matsusakaaaano.com/dfb-tsukuba2023/",
+   "title": "筑波大学サッカー部2023メンバー一覧 出身校や前所属チームまとめ (fan-compiled from official club HP)"
+  }
+ ],
+ "facts": {
+  "birth_date": null,
+  "height_cm": null,
+  "weight_kg": null,
+  "hometown": null,
+  "previous_team": "三田学園高校 (Mita Gakuen HS, Hyogo); junior club 伊丹FC",
+  "career_note": "MF; captain at Mita Gakuen (prefectural league title, Prince League promotion, prefectural selection), one ronin year before entering Tsukuba; 3rd-year in 2023, 4th-year in 2024. Twice briefly promoted to the top team, suffered a meniscus injury requiring surgery (~6 months out); retired with his class in early 2025."
+ },
+ "summary": "Yudai Morita was a midfielder from Mita Gakuen HS in Hyogo, on the Tsukuba rosters 2023-2024 in the physical education school. His farewell essay records two short top-team spells, a meniscus surgery, and retirement with the class of 2025.",
+ "note": "森田雄大 is a common name; all facts come from the club's official roster and its official note blog essay signed 体育専門学群4年 森田雄大.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

@@ -1,0 +1,33 @@
+{
+ "pid": "467338",
+ "query": "大西純平 筑波大学 蹴球部 サッカー",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20240417145641/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (official club roster, archived 2024-04-17)"
+  },
+  {
+   "kind": "news",
+   "url": "https://note.com/shukyu_blog/n/ne2b9d5f1ecb9",
+   "title": "#203 大学サッカーを続ける意味について考えることをやめてみた (大西純平/4年) - club official note blog, 2024-12-20"
+  },
+  {
+   "kind": "other",
+   "url": "https://football.matsusakaaaano.com/dfb-tsukuba2023/",
+   "title": "筑波大学サッカー部2023メンバー一覧 出身校や前所属チームまとめ (fan-compiled from official club HP)"
+  }
+ ],
+ "facts": {
+  "birth_date": null,
+  "height_cm": null,
+  "weight_kg": null,
+  "hometown": "刈谷市, 愛知県 (Kariya, Aichi — self-described 生粋の刈谷っ子 in his club blog essay)",
+  "previous_team": "刈谷高校 (Kariya HS, Aichi)",
+  "career_note": "MF; 3rd-year in 2023, 4th-year in 2024. Spent most of his time in the club's second team with a brief top-team spell; his December 2024 farewell essay says he entered regular (non-football) employment after graduation."
+ },
+ "summary": "Jumpei Onishi was a midfielder on the Tsukuba rosters for 2023-2024, from Kariya HS (Aichi), enrolled in the School of Social and International Studies. His own club-blog farewell essay describes a mostly second-team career and a move into regular employment after graduating.",
+ "note": "A search-engine snippet suggested a J-League club offer; this is contradicted by his own farewell essay (regular employment) and was discarded as unverified. Identity is unambiguous: the club's own note blog names him as a 蹴球部 member.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

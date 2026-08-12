@@ -1,0 +1,28 @@
+{
+ "pid": "467256",
+ "query": "田中翼 筑波大学 蹴球部 サッカー",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "http://web.archive.org/web/20240417145641/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (archived 2024-04-17) — 田中 翼 タナカ ツバサ DF, profile id 19601"
+  },
+  {
+   "kind": "other",
+   "url": "https://note.com/shukyu_blog/n/ned4391b181a2",
+   "title": "#208 浅はかなサッカープレーヤーたちへ（田中翼/4年）｜筑波大学蹴球部 official blog, 2025-01-20"
+  }
+ ],
+ "facts": {
+  "birth_date": null,
+  "height_cm": null,
+  "weight_kg": null,
+  "hometown": null,
+  "previous_team": null,
+  "career_note": "Listed as DF on the official club roster (2021-intake cohort; 4th year in the 2024-25 season). Per his farewell post on the official club blog: played high-school football in Nara Prefecture, entered Tsukuba after a ronin (gap) year, spent two years unable to move up from the club's lowest team, studied sociology (社会・国際学群社会学類) and handled the club blog."
+ },
+ "summary": "Tsubasa Tanaka was a DF in the University of Tsukuba football club (2021 intake, 4th year in 2024-25), a sociology student from a Nara high-school football background who played in the club's lower teams and ran its blog. No height/weight/birth data is public.",
+ "note": "Other footballers named 田中翼 exist (e.g. a Numazu Chuo HS graduate on gekisaka); they were excluded because only pages tied to the Tsukuba club were used. Club roster shows only one 田中翼 in this era.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

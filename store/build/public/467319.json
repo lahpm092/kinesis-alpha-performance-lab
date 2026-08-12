@@ -1,0 +1,28 @@
+{
+ "pid": "467319",
+ "query": "鈴木遼 筑波大学 蹴球部 (official profile id 22341)",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "http://web.archive.org/web/20250516143122/https://www.tsukubashukyu.com/player/detail/id/22341",
+   "title": "筑波大学蹴球部 official player profile — 鈴木 遼 スズキ ハルカ (archived 2025-05-16)"
+  },
+  {
+   "kind": "other",
+   "url": "https://www.osakacitysc.com/magazine/429/",
+   "title": "【2025年最新】筑波大学サッカー部メンバー一覧 — 鈴木遼 DF 4年 昌平高校"
+  }
+ ],
+ "facts": {
+  "birth_date": null,
+  "height_cm": null,
+  "weight_kg": null,
+  "hometown": null,
+  "previous_team": "昌平高校 (Shohei HS, Saitama); earlier ベガルタ仙台ジュニアユース",
+  "career_note": "Official club profile: listed MF (2024-season data, 3rd year), 情報学群 知識情報・図書館学類, career REDEAST → Vegalta Sendai junior youth → Shohei HS. The 2025 roster listing shows him as a 4th-year DF, matching the dataset's RB."
+ },
+ "summary": "Haruka Suzuki came to Tsukuba from Shohei HS after Vegalta Sendai's junior-youth setup; listed MF on his club profile and DF on the 2025 roster (dataset: RB). No public birth date or physique found.",
+ "note": "Position shifted MF→DF between the two sources; both are recorded. Name reading ハルカ matches the dataset's romanization.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

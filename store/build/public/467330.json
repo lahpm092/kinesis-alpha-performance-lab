@@ -1,0 +1,23 @@
+{
+ "pid": "467330",
+ "query": "\"後藤良磨\" サッカー / 後藤良磨 筑波",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "http://web.archive.org/web/20230604200735/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (archived 2023-06-04) — 後藤 良磨 ゴトウ リョウマ DF, 4年 block, profile id 19589"
+  }
+ ],
+ "facts": {
+  "birth_date": null,
+  "height_cm": null,
+  "weight_kg": null,
+  "hometown": null,
+  "previous_team": null,
+  "career_note": "Listed as DF in the 4th-year block of the club's 2023 roster; absent from the 2024 roster, consistent with graduation in March 2024."
+ },
+ "summary": "Ryoma Goto appears on the official 2023 Tsukuba club roster as a 4th-year DF (matching the dataset's CB); no other public record was found.",
+ "note": "Searches beyond the roster surfaced only unrelated professional players surnamed 後藤, all discarded. 2023 4th-year status suggests the match is from the 2023 season.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

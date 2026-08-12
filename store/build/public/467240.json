@@ -1,0 +1,33 @@
+{
+ "pid": "467240",
+ "query": "熊木拓也 筑波大学 蹴球部 サッカー",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (official club roster, Wayback snapshot 2023-12-07)"
+  },
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20250114140139/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (official club roster, Wayback snapshot 2025-01-14, 2024 squad)"
+  },
+  {
+   "kind": "other",
+   "url": "https://football.matsusakaaaano.com/dfb-tsukuba2024/",
+   "title": "筑波大学サッカー部2024メンバー一覧 出身校や前所属チームまとめ (fan-compiled)"
+  }
+ ],
+ "facts": {
+  "birth_date": null,
+  "height_cm": null,
+  "weight_kg": null,
+  "hometown": null,
+  "previous_team": "市立浦和高校 (Saitama City Urawa High School)",
+  "career_note": "Listed as DF (クマキ タクヤ): 3rd year on the Dec 2023 official roster, 4th year in the 2024 squad; graduated March 2025."
+ },
+ "summary": "Takuya Kumaki was a defender in the Tsukuba football club (3rd year 2023, 4th year 2024) from Saitama City Urawa High School. No further public record found.",
+ "note": "Dataset position CB is consistent with roster DF. Official detail page (id 19587) never archived; no birth date/height/weight available.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

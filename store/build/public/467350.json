@@ -1,0 +1,28 @@
+{
+ "pid": "467350",
+ "query": "小林俊瑛 筑波大学 蹴球部",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20250516151612/https://www.tsukubashukyu.com/player/detail/id/25378",
+   "title": "小林俊瑛 コバヤシ シュンエイ - 筑波大学蹴球部 official player profile (archived)"
+  },
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20250427055346/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (official club roster, archived 2025-04-27)"
+  }
+ ],
+ "facts": {
+  "birth_date": null,
+  "height_cm": null,
+  "weight_kg": null,
+  "hometown": null,
+  "previous_team": "熊本県立大津高校 (Ozu HS, Kumamoto); earlier 鵠沼SC and 神奈川県立鵠沼中学校 (Kanagawa)",
+  "career_note": "FW; joined in 2024, 2nd-year as of the May 2025 profile snapshot; 体育専門学群 (Health and Physical Education); operations bureau (運営局) off the pitch."
+ },
+ "summary": "Shunei Kobayashi is a young forward who came to Tsukuba from the well-known Ozu HS football program in Kumamoto (junior career in Kanagawa), on the rosters from 2024. No birth date or physique data is published.",
+ "note": "Identity from the official club profile page; kana コバヤシ シュンエイ matches the romanized name.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

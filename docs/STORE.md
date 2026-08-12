@@ -1,0 +1,91 @@
+# Store contract
+
+Every artifact is one JSON file. Every published number is `{v, u, p}` —
+value, unit, provenance (`measured` / `derived` / `modelled`) — with optional
+`n` (note / null-reason) and `rejected` (raw value withheld by plausibility
+limits). A metric the data cannot support is **null with the reason**, never
+estimated, never silently omitted. See `lab/schema.py`.
+
+Source dataset: SoccerTrack v2 match 117092 (Bepro), CC BY 4.0.
+University of Tsukuba B (team 9834, home) vs C1 (team 30798, away).
+All raw inputs live outside the repo (see `scripts/fetch_footage.sh`); the
+store ships processed artifacts only.
+
+## Files
+
+### `store/match.json`
+Match metadata: teams, dataset + license, per-half video source (Drive id,
+duration, size, fps), tracker frame ranges, and the measured tracker→video
+alignment `{delta_s, method, err_px}` per half.
+
+### `store/roster.json`
+`pid` (string) → `{name, name_ja, shirt, position, team, side}`. Provenance:
+the Bepro team sheet shipped with the dataset. Names are never model-read.
+
+### `store/build/kinematics/<pid>.json`
+Physical block from the 25 fps tracker positions (pitch metres, absolute):
+- `pid`, `halves_observed`, `minutes_by_half`
+- `metrics`: catalogue keys → `{v,u,p,n?,rejected?}` (speed / accel / decel /
+  cod / load / spatial groups)
+- `bands`: key → `low|mid|high` vs the population reference
+- `heat`: 24×16 row-major grid of occupancy weights, attacking left→right
+  normalised (both halves pooled)
+- `avg_pos`: `[x, y]` metres in the same normalised frame
+- `top_runs`: up to 12 `{half, t0, t1, v_peak, dist_m, x0, y0, x1, y1}`
+  (match-clock seconds; used for crop windows and the profile sparkline)
+- `speed_series`: per-second median speed, `{half: [...]}`
+- `zones_m`: distance by speed zone `{walk, jog, run, hsr, sprint}`
+
+### `store/build/events/<pid>.json`
+Technical counts from the dataset event log (`player_nodes.csv`):
+`{passes: {attempted, completed, pct, forward, backward, long, medium, short},
+receives, intercepts, clearances?, shots?, other: {raw event type → count}}`
+each leaf `{v,u,p}` with `p: "measured"` (dataset annotation).
+
+### `store/build/biomech/<pid>.json`
+From RTMPose-x halpe26 on trajectory-verified native crop windows:
+- `windows`: `[{half, t0, t1, n_poses, mean_score}]`
+- `metrics`: gait/posture/joint catalogue keys → `{v,u,p,n?}`
+- `strips`: `{t, kneeL, kneeR, hipL, hipR, trunk, omega_kneeL, omega_kneeR}`
+  downsampled for the profile page chart
+- absent players: file exists with `windows: []` and every metric null with
+  the reason (`not on camera in a processed window`).
+
+### `store/build/public/<pid>.json`
+Public-record lookup by name + team (never by face):
+`{query, found, sources: [{kind, url, title}], summary, image?: {url,
+license, attribution}, method}`. `found: false` files still exist — the
+absence is data.
+
+### `store/players/<pid>.json`
+The merged profile the UI reads. Identity + portrait + all metric groups +
+events + heat + runs + strips + public summary + `confidence {level, why,
+minutes}`. `portrait` is a repo-relative path or null with reason.
+
+### `store/players/index.json`
+`[{id, display, name, shirt, position, team, side, minutes, v_max, portrait,
+value_eur?}]` — one row per profile for the roster grid, sorted by minutes.
+
+### `store/valuation.json`
+The priced book (s08): assumptions (all `modelled`, every one a control),
+per-player `{value_eur, index, risk, factors, coverage, confidence}`,
+ranked; plus `lab_capex` from `lab/knowledge/hpx_lab.json`.
+
+### `store/training.json`
+Pre-generated 12-week blocks (s09): per player `qualities`, `priorities`,
+`protocols` (selected + blocked-with-capex), `week` (MD±), `targets`,
+`cost`, `uplift`. Grounded in `lab/knowledge/protocols.json`, which cites
+its sources.
+
+### `store/catalogue.json`
+`{metrics: [...], groups: {...}, provenance: {...}}` — the schema snapshot
+the UI renders labels/units/limits/references from.
+
+## Invariants
+
+1. No number without `{v,u,p}`. 2. No value outside its plausibility limits
+(withheld with `rejected`). 3. Observation gates: `v_max` 120 s, per-90 rates
+300 s, braking slope 5 efforts, COD deficit 8 turns. 4. Never differentiate
+position across a tracker gap > 0.5 s. 5. Names only from the team sheet or a
+cited public source. 6. Every valuation and training number that rests on an
+assumption says `modelled` and shows the assumption.

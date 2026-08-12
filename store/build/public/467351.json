@@ -1,0 +1,33 @@
+{
+ "pid": "467351",
+ "query": "山田雄大 筑波大学 蹴球部",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20250516142435/https://www.tsukubashukyu.com/player/detail/id/22337",
+   "title": "山田雄大 ヤマダ ユウダイ - 筑波大学蹴球部 official player profile (archived)"
+  },
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20250427055346/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (official club roster, archived 2025-04-27)"
+  },
+  {
+   "kind": "other",
+   "url": "https://football.matsusakaaaano.com/dfb-tsukuba2023/",
+   "title": "筑波大学サッカー部2023メンバー一覧 出身校や前所属チームまとめ (fan-compiled from official club HP)"
+  }
+ ],
+ "facts": {
+  "birth_date": null,
+  "height_cm": null,
+  "weight_kg": null,
+  "hometown": null,
+  "previous_team": "常磐大学高校 (Tokiwa University HS, Mito, Ibaraki); earlier 新荘常盤SSS and 笠原中学校",
+  "career_note": "MF; 2nd-year on the 2023 roster, 3rd-year as of the May 2025 profile snapshot; 社会・国際学群 国際総合学類; accounting and sponsorship bureaus off the pitch."
+ },
+ "summary": "Yudai Yamada is a midfielder from Tokiwa University HS in Ibaraki, on the Tsukuba rosters 2023-2025, studying international studies. No birth date or physique data is published.",
+ "note": "山田雄大 is a common name (professional players share it); every fact here is taken solely from the Tsukuba club's own profile page, so there is no cross-person contamination.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

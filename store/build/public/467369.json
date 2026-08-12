@@ -1,0 +1,28 @@
+{
+ "pid": "467369",
+ "query": "小川遼也 筑波大学 蹴球部",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20250516142619/https://www.tsukubashukyu.com/player/detail/id/25302",
+   "title": "小川遼也 オガワ リョウヤ - 筑波大学蹴球部 official player profile (archived)"
+  },
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20250427055346/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (official club roster, archived 2025-04-27)"
+  }
+ ],
+ "facts": {
+  "birth_date": null,
+  "height_cm": null,
+  "weight_kg": null,
+  "hometown": null,
+  "previous_team": "カターレ富山U-18 (Kataller Toyama U-18 academy) while attending 県立富山中部高校; earlier 富山中央FC and カターレ富山U-15",
+  "career_note": "DF; joined in 2024, 2nd-year as of the May 2025 profile snapshot; 体育専門学群 (Health and Physical Education); facilities bureau and club vice-manager (副務)."
+ },
+ "summary": "Ryoya Ogawa is a defender who came up through the Kataller Toyama J-club academy (U-15 and U-18) while attending Toyama Chubu HS, joining Tsukuba in 2024. No birth date or physique data is published.",
+ "note": "Not to be confused with the professional 小川諒也 (FC Tokyo); different kanji and career. All facts from the Tsukuba club's own profile page.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

@@ -1,0 +1,33 @@
+{
+ "pid": "467251",
+ "query": "\"伊藤鯨\" OR \"伊藤諒\" 筑波大学 蹴球部",
+ "found": false,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (official club roster, Wayback snapshot 2023-12-07)"
+  },
+  {
+   "kind": "other",
+   "url": "https://note.com/shukyu_blog/n/n7d568455f029",
+   "title": "#177 わが大学サッカーに一片の悔いなし(伊藤諒/4年)｜筑波大学蹴球部 official note blog"
+  },
+  {
+   "kind": "other",
+   "url": "https://football.matsusakaaaano.com/dfb-tsukuba2023/",
+   "title": "筑波大学サッカー部2023メンバー一覧 出身校や前所属チームまとめ (fan-compiled)"
+  }
+ ],
+ "facts": {
+  "birth_date": null,
+  "height_cm": null,
+  "weight_kg": null,
+  "hometown": null,
+  "previous_team": null,
+  "career_note": null
+ },
+ "summary": null,
+ "note": "No player named 伊藤鯨 appears in any Tsukuba club record, and the kanji 鯨 is not read 'Ryo', so the team-sheet entry is internally inconsistent. The Dec 2023 official roster lists 伊藤諒 (イトウ リョウ = Ryo Ito, MF, 4th year, from 茨木高校), the only reading-match in the club of that era — plausibly the intended person via a kanji transcription error (諒/鯨), but identity is not asserted, so no facts are recorded.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

@@ -1,0 +1,745 @@
+{
+ "metrics": [
+  {
+   "key": "v_max",
+   "label": "Maximum speed",
+   "unit": "m/s",
+   "group": "speed",
+   "provenance": "measured",
+   "formula": "99th percentile of the low-pass filtered centroid speed in pitch metres",
+   "source": "Buchheit et al. 2014, Int J Sports Med",
+   "higher_is_better": true,
+   "reference": [
+    7.4,
+    8.2,
+    9.1
+   ],
+   "limits": [
+    2.0,
+    12.5
+   ]
+  },
+  {
+   "key": "v_max_kmh",
+   "label": "Maximum speed",
+   "unit": "km/h",
+   "group": "speed",
+   "provenance": "derived",
+   "formula": "v_max x 3.6",
+   "source": "",
+   "higher_is_better": true,
+   "reference": [
+    26.6,
+    29.5,
+    32.8
+   ],
+   "limits": [
+    7.0,
+    45.0
+   ]
+  },
+  {
+   "key": "tau",
+   "label": "Acceleration time constant",
+   "unit": "s",
+   "group": "acceleration",
+   "provenance": "derived",
+   "formula": "least-squares fit of v(t) = v_max * (1 - exp(-t/tau)) to the best sprint",
+   "source": "Samozino et al. 2016, Scand J Med Sci Sports",
+   "higher_is_better": false,
+   "reference": [
+    1.55,
+    1.3,
+    1.05
+   ],
+   "limits": [
+    0.4,
+    4.0
+   ]
+  },
+  {
+   "key": "a_max",
+   "label": "Theoretical maximum acceleration",
+   "unit": "m/s^2",
+   "group": "acceleration",
+   "provenance": "derived",
+   "formula": "v_max / tau",
+   "source": "",
+   "higher_is_better": true,
+   "reference": [
+    5.4,
+    6.4,
+    8.0
+   ],
+   "limits": [
+    1.5,
+    12.0
+   ]
+  },
+  {
+   "key": "a_peak",
+   "label": "Peak measured acceleration",
+   "unit": "m/s^2",
+   "group": "acceleration",
+   "provenance": "measured",
+   "formula": "maximum of the first derivative of the 2 Hz filtered speed. Reads roughly 15-25 percent below a_max by construction: the filter that keeps box jitter from becoming acceleration also clips the first tenth of a second of a sprint, which is where the peak lives",
+   "source": "",
+   "higher_is_better": true,
+   "reference": [
+    3.5,
+    4.5,
+    6.0
+   ],
+   "limits": [
+    0.5,
+    11.0
+   ]
+  },
+  {
+   "key": "f0",
+   "label": "Horizontal force intercept",
+   "unit": "N/kg",
+   "group": "acceleration",
+   "provenance": "derived",
+   "formula": "F0 = m * v_max / tau, reported per kg; body mass is modelled",
+   "source": "Samozino sprint force-velocity profile",
+   "higher_is_better": true,
+   "reference": [
+    6.5,
+    7.6,
+    9.0
+   ],
+   "limits": [
+    2.0,
+    13.0
+   ]
+  },
+  {
+   "key": "v0",
+   "label": "Velocity intercept",
+   "unit": "m/s",
+   "group": "acceleration",
+   "provenance": "derived",
+   "formula": "V0 = v_max corrected for aerodynamic drag",
+   "source": "",
+   "higher_is_better": true,
+   "reference": [
+    8.0,
+    8.8,
+    9.6
+   ],
+   "limits": [
+    3.0,
+    13.5
+   ]
+  },
+  {
+   "key": "p_max",
+   "label": "Maximum horizontal power",
+   "unit": "W/kg",
+   "group": "acceleration",
+   "provenance": "derived",
+   "formula": "P_max = F0 * V0 / 4",
+   "source": "",
+   "higher_is_better": true,
+   "reference": [
+    14.0,
+    18.0,
+    23.0
+   ],
+   "limits": [
+    3.0,
+    35.0
+   ]
+  },
+  {
+   "key": "rf_peak",
+   "label": "Peak ratio of force",
+   "unit": "%",
+   "group": "acceleration",
+   "provenance": "derived",
+   "formula": "horizontal share of the ground reaction force at the first step",
+   "source": "Morin et al. 2011",
+   "higher_is_better": true,
+   "reference": [
+    38.0,
+    45.0,
+    52.0
+   ],
+   "limits": [
+    10.0,
+    75.0
+   ]
+  },
+  {
+   "key": "d_peak",
+   "label": "Peak deceleration",
+   "unit": "m/s^2",
+   "group": "deceleration",
+   "provenance": "measured",
+   "formula": "minimum of the filtered first derivative of speed",
+   "source": "",
+   "higher_is_better": false,
+   "reference": [
+    -3.5,
+    -4.6,
+    -6.2
+   ],
+   "limits": [
+    -12.0,
+    -0.5
+   ]
+  },
+  {
+   "key": "d_capacity",
+   "label": "Deceleration capacity",
+   "unit": "m/s^2 per m/s",
+   "group": "deceleration",
+   "provenance": "derived",
+   "formula": "slope of |peak deceleration| against entry speed over all braking efforts",
+   "source": "Harper et al. 2022, Sports Med",
+   "higher_is_better": true,
+   "reference": [
+    0.35,
+    0.52,
+    0.72
+   ],
+   "limits": [
+    0.05,
+    1.5
+   ]
+  },
+  {
+   "key": "d_deficit",
+   "label": "Deceleration deficit",
+   "unit": "%",
+   "group": "deceleration",
+   "provenance": "derived",
+   "formula": "1 - (mean braking rate / best braking rate) across efforts, per entry-speed band",
+   "source": "",
+   "higher_is_better": false,
+   "reference": [
+    28.0,
+    18.0,
+    9.0
+   ],
+   "limits": [
+    0.0,
+    95.0
+   ]
+  },
+  {
+   "key": "cod_deficit",
+   "label": "Change-of-direction deficit",
+   "unit": "s",
+   "group": "cod",
+   "provenance": "derived",
+   "formula": "turn completion time minus the linear time over the same path length",
+   "source": "Nimphius et al. 2016, J Strength Cond Res",
+   "higher_is_better": false,
+   "reference": [
+    0.75,
+    0.55,
+    0.35
+   ],
+   "limits": [
+    0.0,
+    3.0
+   ]
+  },
+  {
+   "key": "cod_speed_loss",
+   "label": "Speed lost through the turn",
+   "unit": "%",
+   "group": "cod",
+   "provenance": "derived",
+   "formula": "1 - exit speed / entry speed, averaged over turns of 90 deg or more",
+   "source": "",
+   "higher_is_better": false,
+   "reference": [
+    55.0,
+    42.0,
+    30.0
+   ],
+   "limits": [
+    0.0,
+    100.0
+   ]
+  },
+  {
+   "key": "cod_asymmetry",
+   "label": "Turn-side asymmetry",
+   "unit": "%",
+   "group": "cod",
+   "provenance": "derived",
+   "formula": "|left - right| / max(left, right) on speed lost through the turn",
+   "source": "",
+   "higher_is_better": false,
+   "reference": [
+    18.0,
+    10.0,
+    4.0
+   ],
+   "limits": [
+    0.0,
+    100.0
+   ]
+  },
+  {
+   "key": "cod_count_p90",
+   "label": "Turns per 90",
+   "unit": "count",
+   "group": "cod",
+   "provenance": "derived",
+   "formula": "change-of-direction events above the angle threshold, scaled to 90 minutes",
+   "source": "",
+   "higher_is_better": true,
+   "reference": [
+    180.0,
+    260.0,
+    360.0
+   ],
+   "limits": [
+    0.0,
+    1500.0
+   ]
+  },
+  {
+   "key": "obs_minutes",
+   "label": "Observed minutes",
+   "unit": "min",
+   "group": "load",
+   "provenance": "measured",
+   "formula": "live-play seconds in which this player carried a track",
+   "source": "",
+   "higher_is_better": true,
+   "reference": null,
+   "limits": null
+  },
+  {
+   "key": "distance_p90",
+   "label": "Distance",
+   "unit": "m",
+   "group": "load",
+   "provenance": "derived",
+   "formula": "path length in pitch metres, scaled to 90 minutes",
+   "source": "",
+   "higher_is_better": true,
+   "reference": [
+    9000,
+    10500,
+    12000
+   ],
+   "limits": [
+    1000.0,
+    20000.0
+   ]
+  },
+  {
+   "key": "hsr_p90",
+   "label": "High-speed running",
+   "unit": "m",
+   "group": "load",
+   "provenance": "derived",
+   "formula": "distance above 5.5 m/s, scaled to 90 minutes",
+   "source": "",
+   "higher_is_better": true,
+   "reference": [
+    500,
+    900,
+    1400
+   ],
+   "limits": [
+    0.0,
+    5000.0
+   ]
+  },
+  {
+   "key": "sprint_p90",
+   "label": "Sprint distance",
+   "unit": "m",
+   "group": "load",
+   "provenance": "derived",
+   "formula": "distance above 7.0 m/s, scaled to 90 minutes",
+   "source": "",
+   "higher_is_better": true,
+   "reference": [
+    150,
+    300,
+    520
+   ],
+   "limits": [
+    0.0,
+    3000.0
+   ]
+  },
+  {
+   "key": "accel_p90",
+   "label": "Accelerations",
+   "unit": "count",
+   "group": "load",
+   "provenance": "derived",
+   "formula": "efforts above 2 m/s^2 held 0.4 s, scaled to 90 minutes",
+   "source": "",
+   "higher_is_better": true,
+   "reference": [
+    30,
+    50,
+    80
+   ],
+   "limits": [
+    0.0,
+    400.0
+   ]
+  },
+  {
+   "key": "decel_p90",
+   "label": "Decelerations",
+   "unit": "count",
+   "group": "load",
+   "provenance": "derived",
+   "formula": "efforts below -2.5 m/s^2 held 0.4 s, scaled to 90 minutes",
+   "source": "",
+   "higher_is_better": true,
+   "reference": [
+    30,
+    48,
+    78
+   ],
+   "limits": [
+    0.0,
+    400.0
+   ]
+  },
+  {
+   "key": "mech_load_p90",
+   "label": "Mechanical load",
+   "unit": "au",
+   "group": "load",
+   "provenance": "derived",
+   "formula": "integral of |acceleration| over time, scaled to 90 minutes",
+   "source": "",
+   "higher_is_better": true,
+   "reference": null,
+   "limits": null
+  },
+  {
+   "key": "stride_freq",
+   "label": "Stride frequency at top speed",
+   "unit": "Hz",
+   "group": "gait",
+   "provenance": "measured",
+   "formula": "dominant frequency of the ankle separation signal over the fastest run",
+   "source": "",
+   "higher_is_better": true,
+   "reference": [
+    4.0,
+    4.4,
+    4.8
+   ],
+   "limits": [
+    1.5,
+    6.0
+   ]
+  },
+  {
+   "key": "stride_len",
+   "label": "Stride length at top speed",
+   "unit": "m",
+   "group": "gait",
+   "provenance": "derived",
+   "formula": "v_max / stride frequency",
+   "source": "",
+   "higher_is_better": true,
+   "reference": [
+    1.9,
+    2.1,
+    2.4
+   ],
+   "limits": [
+    0.6,
+    3.2
+   ]
+  },
+  {
+   "key": "contact_ratio",
+   "label": "Ground contact ratio",
+   "unit": "%",
+   "group": "gait",
+   "provenance": "derived",
+   "formula": "share of the stride cycle with an ankle below the vertical velocity threshold",
+   "source": "",
+   "higher_is_better": false,
+   "reference": [
+    28.0,
+    22.0,
+    17.0
+   ],
+   "limits": [
+    5.0,
+    60.0
+   ]
+  },
+  {
+   "key": "trunk_lean_accel",
+   "label": "Trunk lean during acceleration",
+   "unit": "deg",
+   "group": "posture",
+   "provenance": "measured",
+   "formula": "angle of the shoulder-hip axis from vertical over the first 10 m of a sprint",
+   "source": "",
+   "higher_is_better": true,
+   "reference": [
+    30.0,
+    42.0,
+    52.0
+   ],
+   "limits": [
+    0.0,
+    75.0
+   ]
+  },
+  {
+   "key": "trunk_lean_max",
+   "label": "Trunk lean at top speed",
+   "unit": "deg",
+   "group": "posture",
+   "provenance": "measured",
+   "formula": "angle of the shoulder-hip axis from vertical while above 90% of v_max",
+   "source": "",
+   "higher_is_better": false,
+   "reference": [
+    14.0,
+    8.0,
+    4.0
+   ],
+   "limits": [
+    0.0,
+    45.0
+   ]
+  },
+  {
+   "key": "knee_flex_swing",
+   "label": "Peak knee flexion in swing",
+   "unit": "deg",
+   "group": "joint",
+   "provenance": "measured",
+   "formula": "maximum hip-knee-ankle angle through the swing phase",
+   "source": "",
+   "higher_is_better": true,
+   "reference": [
+    105.0,
+    122.0,
+    138.0
+   ],
+   "limits": [
+    40.0,
+    172.0
+   ]
+  },
+  {
+   "key": "knee_ext_vel",
+   "label": "Peak knee extension velocity",
+   "unit": "deg/s",
+   "group": "joint",
+   "provenance": "measured",
+   "formula": "maximum first derivative of the knee angle, filtered at 12 Hz",
+   "source": "",
+   "higher_is_better": true,
+   "reference": [
+    620.0,
+    810.0,
+    1010.0
+   ],
+   "limits": [
+    50.0,
+    1500.0
+   ]
+  },
+  {
+   "key": "hip_ext_vel",
+   "label": "Peak hip extension velocity",
+   "unit": "deg/s",
+   "group": "joint",
+   "provenance": "measured",
+   "formula": "maximum first derivative of the hip angle, filtered at 12 Hz",
+   "source": "",
+   "higher_is_better": true,
+   "reference": [
+    430.0,
+    560.0,
+    700.0
+   ],
+   "limits": [
+    30.0,
+    1200.0
+   ]
+  },
+  {
+   "key": "hip_rom",
+   "label": "Hip range of motion in sprint",
+   "unit": "deg",
+   "group": "joint",
+   "provenance": "measured",
+   "formula": "peak flexion minus peak extension of the hip through a stride",
+   "source": "",
+   "higher_is_better": true,
+   "reference": [
+    78.0,
+    92.0,
+    108.0
+   ],
+   "limits": [
+    20.0,
+    150.0
+   ]
+  },
+  {
+   "key": "knee_valgus_cod",
+   "label": "Knee valgus at plant",
+   "unit": "deg",
+   "group": "joint",
+   "provenance": "measured",
+   "formula": "frontal-plane knee deviation at the plant step of a turn, camera-plane estimate",
+   "source": "",
+   "higher_is_better": false,
+   "reference": [
+    14.0,
+    8.0,
+    3.0
+   ],
+   "limits": [
+    0.0,
+    45.0
+   ]
+  },
+  {
+   "key": "plant_shin_angle",
+   "label": "Plant shin angle in the turn",
+   "unit": "deg",
+   "group": "joint",
+   "provenance": "measured",
+   "formula": "knee-ankle axis from vertical at the plant step of a change of direction",
+   "source": "",
+   "higher_is_better": true,
+   "reference": [
+    22.0,
+    32.0,
+    42.0
+   ],
+   "limits": [
+    0.0,
+    70.0
+   ]
+  },
+  {
+   "key": "gait_asymmetry",
+   "label": "Left-right gait asymmetry",
+   "unit": "%",
+   "group": "joint",
+   "provenance": "derived",
+   "formula": "mean |left - right| / max over knee and hip range of motion",
+   "source": "",
+   "higher_is_better": false,
+   "reference": [
+    12.0,
+    7.0,
+    3.0
+   ],
+   "limits": [
+    0.0,
+    60.0
+   ]
+  },
+  {
+   "key": "nn_dist_mean",
+   "label": "Mean distance to nearest opponent",
+   "unit": "m",
+   "group": "spatial",
+   "provenance": "derived",
+   "formula": "mean over frames of the distance to the closest player of the other team",
+   "source": "",
+   "higher_is_better": null,
+   "reference": [
+    4.0,
+    6.5,
+    9.0
+   ],
+   "limits": [
+    0.3,
+    60.0
+   ]
+  },
+  {
+   "key": "approach_speed_p95",
+   "label": "Closing speed on opponents",
+   "unit": "m/s",
+   "group": "spatial",
+   "provenance": "derived",
+   "formula": "95th percentile of the negative rate of change of nearest-opponent distance",
+   "source": "",
+   "higher_is_better": true,
+   "reference": [
+    3.0,
+    4.2,
+    5.6
+   ],
+   "limits": [
+    0.0,
+    20.0
+   ]
+  },
+  {
+   "key": "space_gain_p90",
+   "label": "Space created",
+   "unit": "m per 90",
+   "group": "spatial",
+   "provenance": "derived",
+   "formula": "integral of positive nearest-opponent separation rate, scaled to 90 minutes",
+   "source": "",
+   "higher_is_better": true,
+   "reference": null,
+   "limits": null
+  },
+  {
+   "key": "pitch_area",
+   "label": "Area covered",
+   "unit": "m^2",
+   "group": "spatial",
+   "provenance": "derived",
+   "formula": "area of the 90% confidence ellipse of pitch positions",
+   "source": "",
+   "higher_is_better": true,
+   "reference": null,
+   "limits": null
+  },
+  {
+   "key": "teammate_spread",
+   "label": "Mean distance to own line",
+   "unit": "m",
+   "group": "spatial",
+   "provenance": "derived",
+   "formula": "mean distance to the centroid of the three nearest teammates",
+   "source": "",
+   "higher_is_better": null,
+   "reference": null,
+   "limits": null
+  }
+ ],
+ "groups": {
+  "speed": "Speed",
+  "acceleration": "Acceleration",
+  "deceleration": "Deceleration",
+  "cod": "Change of direction",
+  "load": "Volume and load",
+  "gait": "Gait",
+  "posture": "Posture",
+  "joint": "Joint kinematics",
+  "spatial": "Spatial behaviour"
+ },
+ "provenance": {
+  "measured": "read off the footage",
+  "derived": "computed from measured quantities by the stated formula",
+  "modelled": "an assumption; a control the operator can move"
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "pid": "467248",
+ "note": "counts from the Bepro event annotations shipped with the dataset; nothing here is model-inferred",
+ "passes": {
+  "attempted": {
+   "v": 63,
+   "u": "count",
+   "p": "measured"
+  },
+  "completed": {
+   "v": 56,
+   "u": "count",
+   "p": "measured"
+  },
+  "pct": {
+   "v": 88.9,
+   "u": "%",
+   "p": "measured"
+  },
+  "forward": {
+   "v": 24,
+   "u": "count",
+   "p": "measured"
+  },
+  "backward": {
+   "v": 20,
+   "u": "count",
+   "p": "measured"
+  },
+  "long": {
+   "v": 6,
+   "u": "count",
+   "p": "measured"
+  },
+  "medium": {
+   "v": 19,
+   "u": "count",
+   "p": "measured"
+  },
+  "short": {
+   "v": 38,
+   "u": "count",
+   "p": "measured"
+  }
+ },
+ "receives": {
+  "v": 50,
+  "u": "count",
+  "p": "measured"
+ },
+ "intercepts": {
+  "v": 8,
+  "u": "count",
+  "p": "measured"
+ },
+ "clearances": {
+  "v": 5,
+  "u": "count",
+  "p": "measured"
+ },
+ "shots": {
+  "v": 1,
+  "u": "count",
+  "p": "measured"
+ },
+ "other": {
+  "sidewaysPassSucceeded": 19,
+  "duelSucceeded": 8,
+  "possession": 7,
+  "block": 6,
+  "duelFailed": 6,
+  "crossFailed": 4,
+  "looseBallDuelSucceeded": 4,
+  "aerialDuelSucceeded": 3,
+  "groundDuelFailed": 3,
+  "tackleFailed": 3,
+  "aerialDuelFailed": 2,
+  "tackleSucceeded": 2,
+  "ballMissed": 1,
+  "changeIn": 1,
+  "changeOut": 1,
+  "cornerKick": 1,
+  "dribbleToSpace": 1,
+  "freeKick": 1,
+  "groundDuelSucceeded": 1,
+  "keyPass": 1,
+  "looseBallDuelFailed": 1,
+  "throwIn": 1
+ }
+}

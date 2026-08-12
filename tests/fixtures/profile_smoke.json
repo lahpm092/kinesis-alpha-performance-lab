@@ -1,0 +1,29 @@
+{
+  "id": "9834_7",
+  "display": "#7 T. Sato",
+  "name": "Taro Sato",
+  "shirt": 7,
+  "position": "CM",
+  "team": {"id": "9834", "label": "University of Tsukuba B"},
+  "side": "home",
+  "minutes": 88.0,
+  "portrait": null,
+  "metrics": {
+    "v_max": {"v": 8.1, "u": "m/s", "p": "measured"},
+    "a_max": {"v": 6.2, "u": "m/s^2", "p": "derived"},
+    "hsr_p90": {"v": 900.0, "u": "m", "p": "derived"},
+    "sprint_p90": {"v": 280.0, "u": "m", "p": "derived"},
+    "d_capacity": {"v": 0.5, "u": "m/s^2 per m/s", "p": "derived"},
+    "cod_deficit": {"v": 0.5, "u": "s", "p": "derived"},
+    "cod_speed_loss": {"v": 40.0, "u": "%", "p": "derived"},
+    "gait_asymmetry": {"v": 6.0, "u": "%", "p": "derived"},
+    "cod_asymmetry": {"v": 8.0, "u": "%", "p": "derived"},
+    "d_deficit": {"v": 15.0, "u": "%", "p": "derived"},
+    "obs_minutes": {"v": 88.0, "u": "min", "p": "measured"}
+  },
+  "confidence": {
+    "level": "medium",
+    "why": "single match, 88 observed minutes, no biomech windows in this fixture",
+    "minutes": 88.0
+  }
+}

@@ -1,0 +1,28 @@
+{
+ "pid": "467262",
+ "query": "筑波大学蹴球部 \"津田蒼太\" (note.com)",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "http://web.archive.org/web/20240417145641/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (archived 2024-04-17) — 津田 蒼太 ツダ ソウタ MF, profile id 19604"
+  },
+  {
+   "kind": "other",
+   "url": "https://note.com/shukyu_blog/n/n79a9e8e20d62",
+   "title": "#214 こんなところじゃ終われない（津田蒼太/4年）｜筑波大学蹴球部 official blog, 2025-02-24"
+  }
+ ],
+ "facts": {
+  "birth_date": null,
+  "height_cm": null,
+  "weight_kg": null,
+  "hometown": "三重県 (Mie Prefecture)",
+  "previous_team": null,
+  "career_note": "Listed as MF on the official club roster (2021-intake cohort; 4th year 2024-25). Per his farewell blog: born and raised in Mie Prefecture, attended a local combined middle-high school, is a medical student (医学群医学類), and never reached the top or B team during four years — a C-category career consistent with the dataset's C1 placement."
+ },
+ "summary": "Sota Tsuda is an MF and Tsukuba medical student from Mie Prefecture (2021 intake, 4th year 2024-25) who spent his whole club career in the C teams. No physique or exact school data is public.",
+ "note": "High school named only as 'local combined middle-high school' in the blog, so previous_team stays null.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

@@ -1,0 +1,33 @@
+{
+ "pid": "467367",
+ "query": "木元亨輔 筑波大学 蹴球部",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20250517160723/https://www.tsukubashukyu.com/player/detail/id/22332",
+   "title": "木元亨輔 キモト キョウスケ - 筑波大学蹴球部 official player profile (archived)"
+  },
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20250427055346/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (official club roster, archived 2025-04-27)"
+  },
+  {
+   "kind": "other",
+   "url": "https://football.matsusakaaaano.com/dfb-tsukuba2023/",
+   "title": "筑波大学サッカー部2023メンバー一覧 出身校や前所属チームまとめ (fan-compiled from official club HP)"
+  }
+ ],
+ "facts": {
+  "birth_date": null,
+  "height_cm": null,
+  "weight_kg": null,
+  "hometown": null,
+  "previous_team": "牛久栄進高校 (Ushiku Eishin HS, Ibaraki); earlier 桜南ファイターズSC and トラウムSV",
+  "career_note": "MF; 2nd-year on the 2023 roster, 3rd-year as of the May 2025 profile snapshot; 体育専門学群 (Health and Physical Education); trainer bureau off the pitch."
+ },
+ "summary": "Kyosuke Kimoto is a midfielder from Ushiku Eishin HS in Ibaraki, on the Tsukuba rosters 2023-2025 in the physical education school. No birth date or physique data is published.",
+ "note": "Identity from the official club profile page; kana キモト キョウスケ matches.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

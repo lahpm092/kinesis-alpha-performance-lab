@@ -1,0 +1,38 @@
+{
+ "pid": "467248",
+ "query": "上多快生 筑波大学 蹴球部",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20250517141436/https://www.tsukubashukyu.com/player/detail/id/25342",
+   "title": "上多 快生 | 筑波大学蹴球部 official player profile (Wayback snapshot)"
+  },
+  {
+   "kind": "profile",
+   "url": "https://web.gekisaka.jp/player/?76886-76886-jp",
+   "title": "上多快生 | ゲキサカ 選手プロフィール"
+  },
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (official club roster, Wayback snapshot 2023-12-07)"
+  },
+  {
+   "kind": "other",
+   "url": "https://football.matsusakaaaano.com/dfb-tsukuba2024/",
+   "title": "筑波大学サッカー部2024メンバー一覧 出身校や前所属チームまとめ (fan-compiled)"
+  }
+ ],
+ "facts": {
+  "birth_date": "2004-08-22",
+  "height_cm": 173,
+  "weight_kg": 69,
+  "hometown": null,
+  "previous_team": "ツエーゲン金沢U-18 (Zweigen Kanazawa U-18), while attending 金沢泉丘高校 (Kanazawa Izumigaoka HS)",
+  "career_note": "Team history: 高松少年サッカークラブ → パテオフットボールクラブ → ツエーゲン金沢U-18. Studies in 体育専門学群. 1st year in 2023, DF; registered in Tsukuba's league squad through 2026 (4th year)."
+ },
+ "summary": "Kaisei Ueda is a defender (173cm/69kg, b. 2004-08-22) who joined Tsukuba in 2023 from Zweigen Kanazawa's U-18 academy while attending Kanazawa Izumigaoka High School. He remained on the registered squad as a 4th year in 2026.",
+ "note": "Dataset position CB consistent with club DF. Gekisaka career line: 金沢U-18 → 筑波大.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

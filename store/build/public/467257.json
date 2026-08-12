@@ -1,0 +1,23 @@
+{
+ "pid": "467257",
+ "query": "\"長野峻己\" サッカー / 長野峻己 筑波大学 蹴球部",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "http://web.archive.org/web/20230604200735/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (archived 2023-06-04) — 長野 峻己 ナガノ タカキ FW, 4年 block, profile id 16098"
+  }
+ ],
+ "facts": {
+  "birth_date": null,
+  "height_cm": null,
+  "weight_kg": null,
+  "hometown": null,
+  "previous_team": null,
+  "career_note": "Listed as FW in the 4th-year block of the club's 2023 roster (2020-intake cohort); absent from the 2024 roster, consistent with graduation in March 2024."
+ },
+ "summary": "Takaki Nagano appears on the official 2023 Tsukuba club roster as a 4th-year FW (matching the dataset's CF), but no other public record (birth date, physique, previous team) was found.",
+ "note": "Roster listing is the only public trace found; two web searches (kanji and kanji+club) returned nothing else. His presence as a 2023 4th-year suggests the observed match is from the 2023 season.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

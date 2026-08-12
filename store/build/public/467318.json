@@ -1,0 +1,33 @@
+{
+ "pid": "467318",
+ "query": "\"小林遼生\" サッカー 筑波",
+ "found": true,
+ "sources": [
+  {
+   "kind": "news",
+   "url": "https://web.gekisaka.jp/player/?50414-50414-jp=",
+   "title": "小林遼生 | ゲキサカ player database (Tsukuba University, ex-兵庫県立西宮高校)"
+  },
+  {
+   "kind": "profile",
+   "url": "http://web.archive.org/web/20240417145641/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (archived 2024-04-17) — 小林 遼生 コバヤシ リョウセイ MF, profile id 19591"
+  },
+  {
+   "kind": "other",
+   "url": "https://note.com/shukyu_blog/n/nff4bbad1ea21",
+   "title": "#207 負けず嫌いの成れの果て（小林遼生/4年）｜筑波大学蹴球部 official blog, 2025-01-18"
+  }
+ ],
+ "facts": {
+  "birth_date": "2002-06-21",
+  "height_cm": 169,
+  "weight_kg": 62,
+  "hometown": null,
+  "previous_team": "兵庫県立西宮高校 (Hyogo Prefectural Nishinomiya HS)",
+  "career_note": "Gekisaka: MF, b. 2002-06-21, 169 cm / 62 kg, Nishinomiya HS (Hyogo) → Tsukuba; self-styled 'Hyogo's No.1 dribbler', Inter-high prefectural finalist twice. Club blog: 理工学群社会工学類, club accounting chief, played mostly for the B (second) team and never reached the top team; stayed for the Incolle in his final year and planned to continue at a shakaijin club while attending Tsukuba graduate school."
+ },
+ "summary": "Ryosei Kobayashi (b. 21 Jun 2002, 169 cm/62 kg) is an MF from Nishinomiya HS in Hyogo who spent his Tsukuba career mainly in the B team — matching the dataset — and served as the club's accounting chief before continuing into graduate school.",
+ "note": "Gekisaka page matches on name, university, position, and era, so identity is considered secure.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

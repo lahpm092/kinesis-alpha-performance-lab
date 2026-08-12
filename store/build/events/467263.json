@@ -1,0 +1,69 @@
+{
+ "pid": "467263",
+ "note": "counts from the Bepro event annotations shipped with the dataset; nothing here is model-inferred",
+ "passes": {
+  "attempted": {
+   "v": 6,
+   "u": "count",
+   "p": "measured"
+  },
+  "completed": {
+   "v": 5,
+   "u": "count",
+   "p": "measured"
+  },
+  "pct": {
+   "v": 83.3,
+   "u": "%",
+   "p": "measured"
+  },
+  "forward": {
+   "v": 2,
+   "u": "count",
+   "p": "measured"
+  },
+  "backward": {
+   "v": 2,
+   "u": "count",
+   "p": "measured"
+  },
+  "long": {
+   "v": 0,
+   "u": "count",
+   "p": "measured"
+  },
+  "medium": {
+   "v": 3,
+   "u": "count",
+   "p": "measured"
+  },
+  "short": {
+   "v": 3,
+   "u": "count",
+   "p": "measured"
+  }
+ },
+ "receives": {
+  "v": 4,
+  "u": "count",
+  "p": "measured"
+ },
+ "intercepts": {
+  "v": 0,
+  "u": "count",
+  "p": "measured"
+ },
+ "clearances": {
+  "v": 1,
+  "u": "count",
+  "p": "measured"
+ },
+ "other": {
+  "throwIn": 3,
+  "sidewaysPassSucceeded": 2,
+  "tackleFailed": 2,
+  "ballMissed": 1,
+  "block": 1,
+  "changeIn": 1
+ }
+}

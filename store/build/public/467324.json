@@ -1,0 +1,28 @@
+{
+ "pid": "467324",
+ "query": "安食優斗 筑波大学 / \"安食優斗\" 札幌大谷",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "http://web.archive.org/web/20250516143114/https://www.tsukubashukyu.com/player/detail/id/25306",
+   "title": "筑波大学蹴球部 official player profile — 安食 優斗 アジキ ユウト (archived 2025-05-16)"
+  },
+  {
+   "kind": "other",
+   "url": "https://www.osakacitysc.com/magazine/429/",
+   "title": "【2025年最新】筑波大学サッカー部メンバー一覧 — 安食優斗 DF 3年"
+  }
+ ],
+ "facts": {
+  "birth_date": null,
+  "height_cm": null,
+  "weight_kg": null,
+  "hometown": null,
+  "previous_team": "札幌大谷高校 (Sapporo Otani HS, Hokkaido)",
+  "career_note": "Official club profile: DF, 体育専門学群, career ベアフット北海道 → 札幌大谷中学校 → 札幌大谷高校. Profile (2024-season data) lists 2nd year; 2025 roster listing shows 3rd year (2023 intake)."
+ },
+ "summary": "Yuto Ajiki is a DF who came up entirely through Hokkaido football (Barefoot Hokkaido, Sapporo Otani junior high and high school) and entered Tsukuba in 2023 in sport science. No public birth date or physique found.",
+ "note": "A soccer-history.com profile for the same name at Sapporo Otani exists but returned HTTP 403 and was not used. Hokkaido background implies hometown but it is not stated, so null.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

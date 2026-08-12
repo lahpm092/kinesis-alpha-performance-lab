@@ -1,0 +1,57 @@
+{
+ "match_id": "117092",
+ "dataset": "SoccerTrack v2 (Bepro) — full-match panoramas, tracker positions, event log",
+ "license": "CC BY 4.0",
+ "teams": {
+  "9834": {
+   "label": "Tsukuba B",
+   "name_native": "筑波大学 B",
+   "side": "home"
+  },
+  "30798": {
+   "label": "Tsukuba C1",
+   "name_native": "筑波大学 - C1",
+   "side": "away"
+  }
+ },
+ "halves": {
+  "1st": {
+   "drive_id": "1QMqmairWx_U8TCCPZ4ke56p_vkmLa1Ea",
+   "duration_s": 2695.0,
+   "wh": [
+    3840,
+    1906
+   ],
+   "fps": 25.0,
+   "tracker_frames": [
+    252,
+    67626
+   ],
+   "n_pids": 23
+  },
+  "2nd": {
+   "drive_id": "1UThd91AkBiQAogezNnJoOB4kKAz0p6IS",
+   "duration_s": null,
+   "wh": [
+    3840,
+    1906
+   ],
+   "fps": 25.0,
+   "tracker_frames": [
+    251,
+    67826
+   ],
+   "n_pids": 33
+  }
+ },
+ "align": {
+  "1st": {
+   "delta_s": 10.9,
+   "method": "person-detector trajectory fit over two independent sprints",
+   "err_px": 131
+  },
+  "2nd": null
+ },
+ "event_rows": 3754,
+ "pids_in_events": 59
+}

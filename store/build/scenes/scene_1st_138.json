@@ -1,0 +1,43 @@
+{
+ "name": "scene_1st_138",
+ "t0": 138.07999999999998,
+ "vt0": 127.17999999999998,
+ "players": {
+  "467241": {
+   "median_err_px": 152.9,
+   "hit_rate": 0.12,
+   "verified": false,
+   "n_boxes": 0
+  },
+  "467250": {
+   "median_err_px": 412.1,
+   "hit_rate": 0.0,
+   "verified": false,
+   "n_boxes": 0
+  },
+  "467319": {
+   "median_err_px": 388.8,
+   "hit_rate": 0.0,
+   "verified": false,
+   "n_boxes": 0
+  },
+  "467343": {
+   "median_err_px": 76.0,
+   "hit_rate": 0.44,
+   "verified": false,
+   "n_boxes": 0
+  },
+  "467348": {
+   "median_err_px": 793.1,
+   "hit_rate": 0.0,
+   "verified": false,
+   "n_boxes": 0
+  },
+  "467372": {
+   "median_err_px": 578.3,
+   "hit_rate": 0.0,
+   "verified": false,
+   "n_boxes": 0
+  }
+ }
+}

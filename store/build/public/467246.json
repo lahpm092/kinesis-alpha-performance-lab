@@ -1,0 +1,38 @@
+{
+ "pid": "467246",
+ "query": "長岡優 筑波大学 蹴球部",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20250516150447/https://www.tsukubashukyu.com/player/detail/id/25319",
+   "title": "長岡 優 | 筑波大学蹴球部 official player profile (Wayback snapshot)"
+  },
+  {
+   "kind": "profile",
+   "url": "https://web.gekisaka.jp/player/?76891-76891-jp",
+   "title": "長岡優 | ゲキサカ 選手プロフィール"
+  },
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (official club roster, Wayback snapshot 2023-12-07)"
+  },
+  {
+   "kind": "other",
+   "url": "https://football.matsusakaaaano.com/dfb-tsukuba2024/",
+   "title": "筑波大学サッカー部2024メンバー一覧 出身校や前所属チームまとめ (fan-compiled)"
+  }
+ ],
+ "facts": {
+  "birth_date": "2004-07-02",
+  "height_cm": 171,
+  "weight_kg": 70,
+  "hometown": null,
+  "previous_team": "山口高校 (Yamaguchi Prefectural Yamaguchi High School)",
+  "career_note": "Team history: レノファ山口FC U-12 → レノファ山口FC U-15 → 山口高校. Studies in 体育専門学群 (Health and Physical Education). 1st year in 2023, DF; registered in Tsukuba's league squad through 2026 (4th year)."
+ },
+ "summary": "Yu Nagaoka is a defender (171cm/70kg, b. 2004-07-02) who joined Tsukuba in 2023 from Yamaguchi High School after coming up through Renofa Yamaguchi's U-12/U-15 academies. He remained on the registered squad as a 4th year in 2026.",
+ "note": "Dataset lists RW, but both the official club profile and gekisaka list him as DF — position discrepancy noted, identity is from the name match on the team sheet.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

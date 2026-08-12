@@ -1,0 +1,28 @@
+{
+ "pid": "467327",
+ "query": "小松悠太 筑波大学 蹴球部 (official profile id 22338)",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "http://web.archive.org/web/20250516144055/https://www.tsukubashukyu.com/player/detail/id/22338",
+   "title": "筑波大学蹴球部 official player profile — 小松 悠太 コマツ ユウタ (archived 2025-05-16)"
+  },
+  {
+   "kind": "other",
+   "url": "https://www.osakacitysc.com/magazine/429/",
+   "title": "【2025年最新】筑波大学サッカー部メンバー一覧 — 小松悠太 MF 4年 市立浦和高校"
+  }
+ ],
+ "facts": {
+  "birth_date": null,
+  "height_cm": null,
+  "weight_kg": null,
+  "hometown": null,
+  "previous_team": "市立浦和高校 (Urawa Municipal HS, Saitama)",
+  "career_note": "Official club profile: MF, 理工学群 工学システム学類 (Engineering Systems), career 新座片山FC → 1FC川越水上公園 → 市立浦和高校; club referee bureau (審判局). Profile (2024-season data) lists 3rd year; 2025 roster listing shows 4th year (2022 intake)."
+ },
+ "summary": "Yuta Komatsu is an MF from Saitama football (Niiza Katayama FC, 1FC Kawagoe Suijokoen, Urawa Municipal HS), a 2022 Tsukuba entrant in engineering who also served in the club's referee bureau. No public birth date or physique found.",
+ "note": "Saitama school career implies hometown but it is not stated, so null.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

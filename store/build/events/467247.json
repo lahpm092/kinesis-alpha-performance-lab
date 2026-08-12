@@ -1,0 +1,74 @@
+{
+ "pid": "467247",
+ "note": "counts from the Bepro event annotations shipped with the dataset; nothing here is model-inferred",
+ "passes": {
+  "attempted": {
+   "v": 66,
+   "u": "count",
+   "p": "measured"
+  },
+  "completed": {
+   "v": 55,
+   "u": "count",
+   "p": "measured"
+  },
+  "pct": {
+   "v": 83.3,
+   "u": "%",
+   "p": "measured"
+  },
+  "forward": {
+   "v": 36,
+   "u": "count",
+   "p": "measured"
+  },
+  "backward": {
+   "v": 0,
+   "u": "count",
+   "p": "measured"
+  },
+  "long": {
+   "v": 16,
+   "u": "count",
+   "p": "measured"
+  },
+  "medium": {
+   "v": 16,
+   "u": "count",
+   "p": "measured"
+  },
+  "short": {
+   "v": 34,
+   "u": "count",
+   "p": "measured"
+  }
+ },
+ "receives": {
+  "v": 41,
+  "u": "count",
+  "p": "measured"
+ },
+ "intercepts": {
+  "v": 6,
+  "u": "count",
+  "p": "measured"
+ },
+ "clearances": {
+  "v": 1,
+  "u": "count",
+  "p": "measured"
+ },
+ "other": {
+  "sidewaysPassSucceeded": 30,
+  "goalKickSucceeded": 9,
+  "possession": 5,
+  "saveByCatching": 4,
+  "saveByPunching": 3,
+  "goalAgainst": 2,
+  "aerialClearanceSucceeded": 1,
+  "changeOut": 1,
+  "defensiveLineSupportFailed": 1,
+  "defensiveLineSupportSucceeded": 1,
+  "goalKickFailed": 1
+ }
+}

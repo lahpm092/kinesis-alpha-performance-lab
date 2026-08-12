@@ -1,0 +1,12 @@
+{
+ "note": "equipment a university program of this level plausibly already fields: timing gates, HR straps and HRV software, camera phones for 2D video, strobe glasses and field markers. Everything else stays blocked and priced - the plan doubles as the capital case.",
+ "equipment_owned": {
+  "freelap": true,
+  "polar_h10": true,
+  "kubios": true,
+  "video2d": true,
+  "strobe": true,
+  "lactate": true,
+  "refractometer": true
+ }
+}

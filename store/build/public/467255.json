@@ -1,0 +1,38 @@
+{
+ "pid": "467255",
+ "query": "宗政玲桜 筑波大学 蹴球部",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20250517183002/https://www.tsukubashukyu.com/player/detail/id/25386",
+   "title": "宗政 玲桜 | 筑波大学蹴球部 official player profile (Wayback snapshot)"
+  },
+  {
+   "kind": "profile",
+   "url": "https://web.gekisaka.jp/player/?76895-76895-jp",
+   "title": "宗政玲桜 | ゲキサカ 選手プロフィール"
+  },
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (official club roster, Wayback snapshot 2023-12-07)"
+  },
+  {
+   "kind": "other",
+   "url": "https://football.matsusakaaaano.com/dfb-tsukuba2024/",
+   "title": "筑波大学サッカー部2024メンバー一覧 出身校や前所属チームまとめ (fan-compiled)"
+  }
+ ],
+ "facts": {
+  "birth_date": "2004-05-16",
+  "height_cm": 177,
+  "weight_kg": 72,
+  "hometown": null,
+  "previous_team": "就実高校 (Shujitsu High School, Okayama)",
+  "career_note": "Team history: FC PANNA → アグア姫路FC → 就実高校. Studies in 社会・国際学群 国際総合学類 (International Studies). 1st year in 2023, MF; registered in Tsukuba's league squad through 2026 (4th year)."
+ },
+ "summary": "Reo Munemasa is a midfielder (177cm/72kg, b. 2004-05-16) who joined Tsukuba in 2023 from Shujitsu High School after youth spells at FC PANNA and Agua Himeji FC, and studies International Studies. He remained on the registered squad as a 4th year in 2026.",
+ "note": "Dataset position CM matches club MF. Single 宗政玲桜 in the club; no ambiguity.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

@@ -1,0 +1,28 @@
+{
+ "pid": "467349",
+ "query": "釆山匠 筑波大学 蹴球部 GK",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20230604200735/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (official club roster, archived 2023-06-04)"
+  },
+  {
+   "kind": "other",
+   "url": "https://football.matsusakaaaano.com/dfb-tsukuba2023/",
+   "title": "筑波大学サッカー部2023メンバー一覧 出身校や前所属チームまとめ (fan-compiled from official club HP)"
+  }
+ ],
+ "facts": {
+  "birth_date": null,
+  "height_cm": null,
+  "weight_kg": null,
+  "hometown": null,
+  "previous_team": "刈谷高校 (Kariya HS, Aichi)",
+  "career_note": "GK on the official 2023 club roster (listed as 4th-year in the 2023 member list); no longer listed on the April 2024 roster, consistent with graduating in March 2024."
+ },
+ "summary": "Takumi Uneyama was a 4th-year goalkeeper on the 2023 Tsukuba roster, from Kariya HS in Aichi. Nothing further (birth date, physique, later career) is publicly recorded.",
+ "note": "Official archived roster confirms the rare surname reading ウネヤマ タクミ and position GK. His individual profile page (id 16055) was never archived; targeted searches found no other coverage.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

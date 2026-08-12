@@ -1,0 +1,33 @@
+{
+ "pid": "467239",
+ "query": "稲垣勇太 筑波大学 蹴球部 サッカー",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (official club roster, Wayback snapshot 2023-12-07)"
+  },
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20250114140139/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (official club roster, Wayback snapshot 2025-01-14, 2024 squad)"
+  },
+  {
+   "kind": "other",
+   "url": "https://football.matsusakaaaano.com/dfb-tsukuba2024/",
+   "title": "筑波大学サッカー部2024メンバー一覧 出身校や前所属チームまとめ (fan-compiled)"
+  }
+ ],
+ "facts": {
+  "birth_date": null,
+  "height_cm": null,
+  "weight_kg": null,
+  "hometown": null,
+  "previous_team": "埼玉県立浦和高校 (Saitama Prefectural Urawa High School)",
+  "career_note": "Listed as MF (イナガキ ユウタ): 3rd year on the Dec 2023 official roster, 4th year in the 2024 squad; graduated March 2025."
+ },
+ "summary": "Yuta Inagaki was a midfielder in the Tsukuba football club (3rd year 2023, 4th year 2024) who came from Saitama Prefectural Urawa High School. No pro signing or detailed profile data is publicly available.",
+ "note": "Dataset lists LW; roster position is the broader 'MF'. His official detail page (id 19575) was never archived, so no birth date/height/weight.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

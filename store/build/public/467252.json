@@ -1,0 +1,33 @@
+{
+ "pid": "467252",
+ "query": "\"三浦護人\" 筑波大学 サッカー",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (official club roster, Wayback snapshot 2023-12-07)"
+  },
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20250114140139/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (official club roster, Wayback snapshot 2025-01-14, 2024 squad)"
+  },
+  {
+   "kind": "other",
+   "url": "https://football.matsusakaaaano.com/dfb-tsukuba2024/",
+   "title": "筑波大学サッカー部2024メンバー一覧 出身校や前所属チームまとめ (fan-compiled)"
+  }
+ ],
+ "facts": {
+  "birth_date": null,
+  "height_cm": null,
+  "weight_kg": null,
+  "hometown": null,
+  "previous_team": "国分寺高校 (Tokyo Metropolitan Kokubunji High School)",
+  "career_note": "Listed as DF (ミウラ モリト): 3rd year on the Dec 2023 official roster, 4th year in the 2024 squad; graduated March 2025."
+ },
+ "summary": "Morito Miura was a defender in the Tsukuba football club (3rd year 2023, 4th year 2024) from Kokubunji High School. No further public record found.",
+ "note": "Dataset position RB consistent with roster DF. Distinct from 三浦大和, a different Miura in the same club. Official detail page (id 19647) never archived.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

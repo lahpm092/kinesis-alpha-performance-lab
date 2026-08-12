@@ -1,0 +1,33 @@
+{
+ "pid": "467348",
+ "query": "浦部舜 筑波大学 蹴球部",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20250516142837/https://www.tsukubashukyu.com/player/detail/id/22323",
+   "title": "浦部舜 ウラベ シュン - 筑波大学蹴球部 official player profile (archived)"
+  },
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20250427055346/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (official club roster, archived 2025-04-27)"
+  },
+  {
+   "kind": "other",
+   "url": "https://football.matsusakaaaano.com/dfb-tsukuba2023/",
+   "title": "筑波大学サッカー部2023メンバー一覧 出身校や前所属チームまとめ (fan-compiled from official club HP)"
+  }
+ ],
+ "facts": {
+  "birth_date": null,
+  "height_cm": null,
+  "weight_kg": null,
+  "hometown": null,
+  "previous_team": "信州大学 (transferred from Shinshu University); high school 藤枝東高校, earlier KAWAI S.C and Honda F.C",
+  "career_note": "DF; 2nd-year on the 2023 roster, 3rd-year as of the May 2025 profile snapshot; 体育専門学群 (Health and Physical Education); club vice-manager (副務). Career path on his official profile: KAWAI S.C → Honda F.C → 藤枝東高校 → 信州大学 → 筑波大学."
+ },
+ "summary": "Shun Urabe is a defender from Fujieda Higashi HS (Shizuoka) who came to Tsukuba via Shinshu University, on the rosters 2023-2025, and serves as a club vice-manager. No birth date or physique data is published.",
+ "note": "The Shinshu University entry in his official チーム遍歴 indicates a transfer/re-entry path, unusual but stated on the club's own page.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

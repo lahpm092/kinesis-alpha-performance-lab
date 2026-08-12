@@ -1,0 +1,28 @@
+{
+ "pid": "467259",
+ "query": "松村駿佑 筑波大学 / \"松村駿佑\" ヴォルティス",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "http://web.archive.org/web/20250520011237/https://www.tsukubashukyu.com/player/detail/id/25322",
+   "title": "筑波大学蹴球部 official player profile — 松村 駿佑 (archived 2025-05-20)"
+  },
+  {
+   "kind": "other",
+   "url": "https://www.osakacitysc.com/magazine/429/",
+   "title": "【2025年最新】筑波大学サッカー部メンバー一覧 — 松村駿佑 MF 3年"
+  }
+ ],
+ "facts": {
+  "birth_date": null,
+  "height_cm": null,
+  "weight_kg": null,
+  "hometown": null,
+  "previous_team": "徳島ヴォルティス U-18 / 徳島北高校 (Tokushima Vortis U-18; Tokushima Kita HS)",
+  "career_note": "Official club profile: MF, 体育専門学群 (Health and Physical Education), youth career 北井上少年サッカークラブ → 徳島ヴォルティス U-15 → 徳島ヴォルティス U-18, listed high school 徳島北高校. Profile (2024-season data) lists him as 2nd year; the 2025 roster listing shows 3rd year (2023 intake)."
+ },
+ "summary": "Shunsuke Matsumura is an MF from the Tokushima Vortis academy (U-15/U-18, Tokushima Kita HS) who joined Tsukuba in 2023 and studies sport science. No public birth date or physique found.",
+ "note": "Tokushima background implies hometown but it is not stated on any source, so hometown is null.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

@@ -1,0 +1,28 @@
+{
+ "pid": "467331",
+ "query": "\"津村岳杜\"",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "http://web.archive.org/web/20240417145641/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (archived 2024-04-17) — 津村 岳杜 ツムラ ガクト DF, profile id 19606"
+  },
+  {
+   "kind": "other",
+   "url": "https://note.com/shukyu_blog/n/neafc433c4348",
+   "title": "#218 遅すぎた。それでも（津村岳杜/4年）｜筑波大学蹴球部 official blog, 2025-03-12"
+  }
+ ],
+ "facts": {
+  "birth_date": null,
+  "height_cm": null,
+  "weight_kg": null,
+  "hometown": "茨城県土浦市 (Tsuchiura, Ibaraki)",
+  "previous_team": "昌平高校 (Shohei HS, Saitama)",
+  "career_note": "Official roster: DF (2021 intake, 4th year 2024-25). Farewell blog: left-footed centre-back from Tsuchiura, Ibaraki, ex-Shohei HS, 情報学群 知識情報・図書館学類; won the freshman championship, spent much of his career in the B team, organized home-game events in 2023, and after initially retiring made his Kanto League debut in the final match on 2024-11-17 before playing at the Incolle."
+ },
+ "summary": "Gakuto Tsumura is a left-footed CB from Tsuchiura (Ibaraki) via Shohei HS who spent most of his Tsukuba career in the B team — matching the dataset — and made his Kanto League debut in his very last league match in November 2024.",
+ "note": null,
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

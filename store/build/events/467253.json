@@ -1,0 +1,69 @@
+{
+ "pid": "467253",
+ "note": "counts from the Bepro event annotations shipped with the dataset; nothing here is model-inferred",
+ "passes": {
+  "attempted": {
+   "v": 16,
+   "u": "count",
+   "p": "measured"
+  },
+  "completed": {
+   "v": 11,
+   "u": "count",
+   "p": "measured"
+  },
+  "pct": {
+   "v": 68.8,
+   "u": "%",
+   "p": "measured"
+  },
+  "forward": {
+   "v": 6,
+   "u": "count",
+   "p": "measured"
+  },
+  "backward": {
+   "v": 6,
+   "u": "count",
+   "p": "measured"
+  },
+  "long": {
+   "v": 2,
+   "u": "count",
+   "p": "measured"
+  },
+  "medium": {
+   "v": 5,
+   "u": "count",
+   "p": "measured"
+  },
+  "short": {
+   "v": 9,
+   "u": "count",
+   "p": "measured"
+  }
+ },
+ "receives": {
+  "v": 14,
+  "u": "count",
+  "p": "measured"
+ },
+ "intercepts": {
+  "v": 0,
+  "u": "count",
+  "p": "measured"
+ },
+ "other": {
+  "tackleFailed": 4,
+  "dribbleToSpace": 3,
+  "duelFailed": 3,
+  "sidewaysPassSucceeded": 3,
+  "groundDuelFailed": 2,
+  "possession": 2,
+  "tackleSucceeded": 2,
+  "aerialDuelFailed": 1,
+  "changeIn": 1,
+  "cutoff": 1,
+  "sidewaysPassFailed": 1
+ }
+}

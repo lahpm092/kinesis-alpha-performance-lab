@@ -1,0 +1,28 @@
+{
+ "pid": "467260",
+ "query": "宮澤壮太 筑波大学 蹴球部",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "http://web.archive.org/web/20250516155136/https://www.tsukubashukyu.com/player/detail/id/25375",
+   "title": "筑波大学蹴球部 official player profile — 宮澤 壮太 (archived 2025-05-16)"
+  },
+  {
+   "kind": "other",
+   "url": "https://www.osakacitysc.com/magazine/429/",
+   "title": "【2025年最新】筑波大学サッカー部メンバー一覧 — 宮澤壮太 DF 3年"
+  }
+ ],
+ "facts": {
+  "birth_date": null,
+  "height_cm": null,
+  "weight_kg": null,
+  "hometown": null,
+  "previous_team": "FCトリプレッタ (Tokyo club youth) / 都立桜修館中等教育学校",
+  "career_note": "Official club profile: DF, 理工学群社会工学類 (Policy and Planning Sciences), youth career ヴィトーリア目黒FC → FCトリプレッタ (junior youth and youth), attended Tokyo metropolitan Oshukan Secondary School. Profile (2024-season data) lists 2nd year; 2025 roster listing shows 3rd year (2023 intake)."
+ },
+ "summary": "Sota Miyazawa is a DF from Tokyo club football (Vitoria Meguro FC, FC Tripletta) and Oshukan Secondary School, a 2023 Tsukuba entrant studying social engineering. No public birth date or physique found.",
+ "note": "Tokyo schooling implies hometown but it is not explicitly stated, so hometown is null.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

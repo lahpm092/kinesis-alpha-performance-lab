@@ -1,0 +1,33 @@
+{
+ "pid": "467347",
+ "query": "宮林優壮 筑波大 サッカー 駒場",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "https://web.archive.org/web/20240417145641/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (official club roster, archived 2024-04-17)"
+  },
+  {
+   "kind": "news",
+   "url": "https://note.com/shukyu_blog/n/n9d2a3ab539c2",
+   "title": "#204 打倒明治 (宮林優壮/4年) - club official note blog, 2024-12-21"
+  },
+  {
+   "kind": "other",
+   "url": "https://football.matsusakaaaano.com/dfb-tsukuba2023/",
+   "title": "筑波大学サッカー部2023メンバー一覧 出身校や前所属チームまとめ (fan-compiled from official club HP)"
+  }
+ ],
+ "facts": {
+  "birth_date": null,
+  "height_cm": null,
+  "weight_kg": null,
+  "hometown": "東京都 (born and raised in Tokyo, per his club blog essay)",
+  "previous_team": "都立駒場高校 (Tokyo Metropolitan Komaba HS); earlier 春日サッカークラブ, 練馬区立練馬中学校",
+  "career_note": "MF; joined the club in April 2021, 3rd-year in 2023 and 4th-year in 2024. His farewell essay notes he never wore the top-team 'Future Blue' shirt in four years, i.e. a B/lower-team career."
+ },
+ "summary": "Yuso Miyabayashi was a Tokyo-raised midfielder from Metropolitan Komaba HS, on the Tsukuba rosters 2021-2024 in the School of Social and International Studies. By his own account he spent his whole career outside the top team.",
+ "note": "Identity confirmed via the club's official note blog essay signed 社会国際学群社会学類4年 宮林優壮.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

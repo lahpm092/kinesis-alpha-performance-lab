@@ -1,0 +1,10 @@
+# Only needed to REBUILD artifacts; ./klab serve runs on python3 stdlib alone.
+numpy
+scipy
+opencv-python
+torch
+torchvision
+transformers>=4.57     # Sam3VideoModel
+rtmlib
+onnxruntime
+requests               # scripts/rangeproxy.py

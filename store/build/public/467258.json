@@ -1,0 +1,28 @@
+{
+ "pid": "467258",
+ "query": "佐々木蓮 筑波大学 蹴球部 サッカー",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "http://web.archive.org/web/20240417145641/https://www.tsukubashukyu.com/player",
+   "title": "筑波大学蹴球部 選手一覧 (archived 2024-04-17) — 佐々木 蓮 ササキ レン MF, profile id 19592"
+  },
+  {
+   "kind": "other",
+   "url": "https://note.com/shukyu_blog/n/nd87240254f86",
+   "title": "#213 車両（佐々木蓮/4年）｜筑波大学蹴球部 official blog, 2025-02-21"
+  }
+ ],
+ "facts": {
+  "birth_date": null,
+  "height_cm": null,
+  "weight_kg": null,
+  "hometown": null,
+  "previous_team": null,
+  "career_note": "Listed as MF on the official club roster (2021-intake cohort; 4th year in the 2024-25 season). His farewell blog describes moving between team categories across four years, recurring injuries in his second year (groin pain, ankle sprains), and a confidence-shaking mistake in a final-year comeback match."
+ },
+ "summary": "Ren Sasaki was an MF in the Tsukuba club (2021 intake, 4th year 2024-25) whose farewell blog documents an injury-marked career spent across the club's team categories. No physique or origin data is public.",
+ "note": "Blog gives career narrative but no hometown/school; no gekisaka or federation record clearly matching this person was found.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}

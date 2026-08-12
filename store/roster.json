@@ -1,0 +1,482 @@
+{
+ "467247": {
+  "name": "Ryusei Sato",
+  "name_ja": "佐藤 瑠星",
+  "shirt": "1",
+  "position": "GK",
+  "team": "30798",
+  "side": "away"
+ },
+ "467237": {
+  "name": "Haruki Kuroda",
+  "name_ja": "黒田 陽輝",
+  "shirt": "4",
+  "position": "RB",
+  "team": "30798",
+  "side": "away"
+ },
+ "467254": {
+  "name": "Kento Kawakita",
+  "name_ja": "川北 健人",
+  "shirt": "6",
+  "position": "LB",
+  "team": "30798",
+  "side": "away"
+ },
+ "467251": {
+  "name": "Ryo Ito",
+  "name_ja": "伊藤 鯨",
+  "shirt": "7",
+  "position": "RB",
+  "team": "30798",
+  "side": "away"
+ },
+ "467255": {
+  "name": "Reo Munemasa",
+  "name_ja": "宗政 玲桜",
+  "shirt": "11",
+  "position": "CM",
+  "team": "30798",
+  "side": "away"
+ },
+ "467249": {
+  "name": "Ryoto Ashimura",
+  "name_ja": "芦村 亮人",
+  "shirt": "13",
+  "position": "CM",
+  "team": "30798",
+  "side": "away"
+ },
+ "467258": {
+  "name": "Ren Sasaki",
+  "name_ja": "佐々木 蓮",
+  "shirt": "15",
+  "position": "CM",
+  "team": "30798",
+  "side": "away"
+ },
+ "467242": {
+  "name": "Yuta Hanaoka",
+  "name_ja": "花岡 優太",
+  "shirt": "16",
+  "position": "CF",
+  "team": "30798",
+  "side": "away"
+ },
+ "467263": {
+  "name": "Masamune Omori",
+  "name_ja": "大森 正心",
+  "shirt": "17",
+  "position": "RB",
+  "team": "30798",
+  "side": "away"
+ },
+ "467248": {
+  "name": "Kaisei Ueda",
+  "name_ja": "上多 快生",
+  "shirt": "22",
+  "position": "CB",
+  "team": "30798",
+  "side": "away"
+ },
+ "467238": {
+  "name": "Kenshin Tozuka",
+  "name_ja": "戸塚 絢心",
+  "shirt": "23",
+  "position": "CF",
+  "team": "30798",
+  "side": "away"
+ },
+ "467261": {
+  "name": "Toshiaki Baba",
+  "name_ja": "馬場 理彰",
+  "shirt": "26",
+  "position": "CM",
+  "team": "30798",
+  "side": "away"
+ },
+ "467244": {
+  "name": "Yuki Oishi",
+  "name_ja": "大石 優希",
+  "shirt": "27",
+  "position": "CAM",
+  "team": "30798",
+  "side": "away"
+ },
+ "467246": {
+  "name": "Yu Nagaoka",
+  "name_ja": "長岡 優",
+  "shirt": "29",
+  "position": "RW",
+  "team": "30798",
+  "side": "away"
+ },
+ "467253": {
+  "name": "Tomoaki Sakamoto",
+  "name_ja": "坂本 智亮",
+  "shirt": "33",
+  "position": "CAM",
+  "team": "30798",
+  "side": "away"
+ },
+ "467257": {
+  "name": "Takaki Nagano",
+  "name_ja": "長野 峻己",
+  "shirt": "35",
+  "position": "CF",
+  "team": "30798",
+  "side": "away"
+ },
+ "467259": {
+  "name": "Shunsuke Matsumura",
+  "name_ja": "松村 駿佑",
+  "shirt": "40",
+  "position": "CAM",
+  "team": "30798",
+  "side": "away"
+ },
+ "467256": {
+  "name": "Tsubasa Tanaka",
+  "name_ja": "田中 翼",
+  "shirt": "44",
+  "position": "CB",
+  "team": "30798",
+  "side": "away"
+ },
+ "467262": {
+  "name": "Sota Tsuda",
+  "name_ja": "津田 蒼太",
+  "shirt": "46",
+  "position": "RW",
+  "team": "30798",
+  "side": "away"
+ },
+ "467239": {
+  "name": "Yuta Inagaki",
+  "name_ja": "稲垣 勇太",
+  "shirt": "48",
+  "position": "LW",
+  "team": "30798",
+  "side": "away"
+ },
+ "467243": {
+  "name": "Eito Bamba",
+  "name_ja": "番場 英杜",
+  "shirt": "49",
+  "position": "CM",
+  "team": "30798",
+  "side": "away"
+ },
+ "467240": {
+  "name": "Takuya Kumaki",
+  "name_ja": "熊木 拓也",
+  "shirt": "51",
+  "position": "CB",
+  "team": "30798",
+  "side": "away"
+ },
+ "467250": {
+  "name": "Yuto Yanagisawa",
+  "name_ja": "柳澤 優斗",
+  "shirt": "52",
+  "position": "LW",
+  "team": "30798",
+  "side": "away"
+ },
+ "467260": {
+  "name": "Sota Miyazawa",
+  "name_ja": "宮澤 壮太",
+  "shirt": "56",
+  "position": "CB",
+  "team": "30798",
+  "side": "away"
+ },
+ "467252": {
+  "name": "Morito Miura",
+  "name_ja": "三浦 護人",
+  "shirt": "58",
+  "position": "RB",
+  "team": "30798",
+  "side": "away"
+ },
+ "467236": {
+  "name": "Ryusei Fukuda",
+  "name_ja": "福田 龍星",
+  "shirt": "62",
+  "position": "LB",
+  "team": "30798",
+  "side": "away"
+ },
+ "467241": {
+  "name": "Kazuma Matsumoto",
+  "name_ja": "松本 和真",
+  "shirt": "65",
+  "position": "LB",
+  "team": "30798",
+  "side": "away"
+ },
+ "467449": {
+  "name": "Unknown",
+  "name_ja": " Unknown",
+  "shirt": "31",
+  "position": "GK",
+  "team": "30798",
+  "side": "away"
+ },
+ "467467": {
+  "name": "Unknown",
+  "name_ja": " Unknown",
+  "shirt": "9",
+  "position": "RW",
+  "team": "30798",
+  "side": "away"
+ },
+ "467360": {
+  "name": "Isshin Oida",
+  "name_ja": null,
+  "shirt": "1",
+  "position": "",
+  "team": "9834",
+  "side": "home"
+ },
+ "467369": {
+  "name": "Ryoya Ogawa",
+  "name_ja": "小川 遼也",
+  "shirt": "48",
+  "position": "CB",
+  "team": "9834",
+  "side": "home"
+ },
+ "176477": {
+  "name": "Kosuke Ieta",
+  "name_ja": "家田 航輔",
+  "shirt": "45",
+  "position": "LW",
+  "team": "9834",
+  "side": "home"
+ },
+ "467343": {
+  "name": "Taiki Nishimura",
+  "name_ja": "西村 大希",
+  "shirt": "2",
+  "position": "RW",
+  "team": "9834",
+  "side": "home"
+ },
+ "467330": {
+  "name": "Ryoma Goto",
+  "name_ja": "後藤 良磨",
+  "shirt": "4",
+  "position": "CB",
+  "team": "9834",
+  "side": "home"
+ },
+ "467353": {
+  "name": "Shota Mitsui",
+  "name_ja": "三井 翔太",
+  "shirt": "5",
+  "position": "CB",
+  "team": "9834",
+  "side": "home"
+ },
+ "467331": {
+  "name": "Gakuto Tsumura",
+  "name_ja": "津村 岳杜",
+  "shirt": "6",
+  "position": "LB",
+  "team": "9834",
+  "side": "home"
+ },
+ "467367": {
+  "name": "Kyosuke Kimoto",
+  "name_ja": "木元 亨輔",
+  "shirt": "8",
+  "position": "CM",
+  "team": "9834",
+  "side": "home"
+ },
+ "467337": {
+  "name": "Kohei Matsumura",
+  "name_ja": "松村 耕平",
+  "shirt": "10",
+  "position": "CF",
+  "team": "9834",
+  "side": "home"
+ },
+ "467351": {
+  "name": "Yudai Yamada",
+  "name_ja": "山田 雄大",
+  "shirt": "11",
+  "position": "CAM",
+  "team": "9834",
+  "side": "home"
+ },
+ "467347": {
+  "name": "Yuso Miyabayashi",
+  "name_ja": "宮林 優壮",
+  "shirt": "12",
+  "position": "LW",
+  "team": "9834",
+  "side": "home"
+ },
+ "467348": {
+  "name": "Shun Urabe",
+  "name_ja": "浦部 舜",
+  "shirt": "15",
+  "position": "CB",
+  "team": "9834",
+  "side": "home"
+ },
+ "467372": {
+  "name": "Kensuke Sano",
+  "name_ja": "佐野 健友",
+  "shirt": "18",
+  "position": "CM",
+  "team": "9834",
+  "side": "home"
+ },
+ "467357": {
+  "name": "Yudai Morita",
+  "name_ja": "森田 雄大",
+  "shirt": "19",
+  "position": "CM",
+  "team": "9834",
+  "side": "home"
+ },
+ "467345": {
+  "name": "Yuta Nakamura",
+  "name_ja": "中村 優太",
+  "shirt": "21",
+  "position": "CAM",
+  "team": "9834",
+  "side": "home"
+ },
+ "467321": {
+  "name": "Kodai Mizuguchi",
+  "name_ja": "水口 こう大",
+  "shirt": "24",
+  "position": "CAM",
+  "team": "9834",
+  "side": "home"
+ },
+ "467324": {
+  "name": "Yuto Ajiki",
+  "name_ja": "安食 優斗",
+  "shirt": "25",
+  "position": "LB",
+  "team": "9834",
+  "side": "home"
+ },
+ "176476": {
+  "name": "Hiroki Nagasaka",
+  "name_ja": "長坂 拓紀",
+  "shirt": "29",
+  "position": "CB",
+  "team": "9834",
+  "side": "home"
+ },
+ "467335": {
+  "name": "Masaki Yuasa",
+  "name_ja": "湯浅 雅紀",
+  "shirt": "30",
+  "position": "GK",
+  "team": "9834",
+  "side": "home"
+ },
+ "467349": {
+  "name": "Takumi Uneyama",
+  "name_ja": "釆山 匠",
+  "shirt": "31",
+  "position": "GK",
+  "team": "9834",
+  "side": "home"
+ },
+ "467327": {
+  "name": "Yuta Komatsu",
+  "name_ja": "小松 悠太",
+  "shirt": "32",
+  "position": "LW",
+  "team": "9834",
+  "side": "home"
+ },
+ "467340": {
+  "name": "Takato Takeuchi",
+  "name_ja": "竹内 崇人",
+  "shirt": "35",
+  "position": "RW",
+  "team": "9834",
+  "side": "home"
+ },
+ "467338": {
+  "name": "Jumpei Onishi",
+  "name_ja": "大西 純平",
+  "shirt": "36",
+  "position": "CM",
+  "team": "9834",
+  "side": "home"
+ },
+ "467350": {
+  "name": "Shunei Kobayashi",
+  "name_ja": "小林 俊瑛",
+  "shirt": "41",
+  "position": "CF",
+  "team": "9834",
+  "side": "home"
+ },
+ "467318": {
+  "name": "Ryosei Kobayashi",
+  "name_ja": "小林 遼生",
+  "shirt": "47",
+  "position": "RW",
+  "team": "9834",
+  "side": "home"
+ },
+ "467341": {
+  "name": "Mizuki Suzuki",
+  "name_ja": "鈴木 瑞生",
+  "shirt": "49",
+  "position": "LB",
+  "team": "9834",
+  "side": "home"
+ },
+ "467319": {
+  "name": "Haruka Suzuki",
+  "name_ja": "鈴木 遼",
+  "shirt": "65",
+  "position": "RB",
+  "team": "9834",
+  "side": "home"
+ },
+ "467469": {
+  "name": "Unknown",
+  "name_ja": " Unknown",
+  "shirt": "46",
+  "position": "CB",
+  "team": "9834",
+  "side": "home"
+ },
+ "467468": {
+  "name": "Unknown",
+  "name_ja": " Unknown",
+  "shirt": "40",
+  "position": "CAM",
+  "team": "9834",
+  "side": "home"
+ },
+ "467470": {
+  "name": "Unknown",
+  "name_ja": " Unknown",
+  "shirt": "20",
+  "position": "RB",
+  "team": "9834",
+  "side": "home"
+ },
+ "467481": {
+  "name": "Unknown",
+  "name_ja": " Unknown",
+  "shirt": "22",
+  "position": "RB",
+  "team": "9834",
+  "side": "home"
+ }
+}

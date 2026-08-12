@@ -1,0 +1,28 @@
+{
+ "pid": "467335",
+ "query": "湯浅雅紀 筑波大学 蹴球部 (official profile id 25300)",
+ "found": true,
+ "sources": [
+  {
+   "kind": "profile",
+   "url": "http://web.archive.org/web/20250516144426/https://www.tsukubashukyu.com/player/detail/id/25300",
+   "title": "筑波大学蹴球部 official player profile — 湯浅 雅紀 ユアサ マサキ (archived 2025-05-16)"
+  },
+  {
+   "kind": "other",
+   "url": "https://www.osakacitysc.com/magazine/429/",
+   "title": "【2025年最新】筑波大学サッカー部メンバー一覧 — 湯浅雅紀 GK 3年 鎌倉高校"
+  }
+ ],
+ "facts": {
+  "birth_date": null,
+  "height_cm": null,
+  "weight_kg": null,
+  "hometown": null,
+  "previous_team": "鎌倉高校 (Kamakura HS, Kanagawa)",
+  "career_note": "Official club profile: GK, 体育専門学群, career FC七里 → 腰越中学校 (Kamakura) → 鎌倉高校; club PR and sponsorship bureaus. Profile (2024-season data) lists 2nd year; 2025 roster listing shows 3rd year (2023 intake)."
+ },
+ "summary": "Masaki Yuasa is a goalkeeper from Kamakura HS (Kanagawa), a 2023 Tsukuba entrant in sport science who also works in the club's PR and sponsor bureaus. No public birth date or physique found.",
+ "note": "Kamakura schooling implies hometown but it is not stated, so null.",
+ "method": "name+club web search; identity from the dataset team sheet, never from images"
+}
