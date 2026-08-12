@@ -1,7 +1,9 @@
 # KINESIS ALPHA · Performance Lab
 
 Match video in — measured players, a priced book, and a personalised training
-block out. This repo is the **performance-lab half of KINESIS ALPHA**, split
+block out.
+
+![The book](docs/img/book.png) This repo is the **performance-lab half of KINESIS ALPHA**, split
 out so it can be developed on its own; the match simulator lives in
 [kinesis-alpha](https://github.com/lahpm092/kinesis-alpha) and the two rejoin
 later.
@@ -30,6 +32,8 @@ Five views:
 | a profile | speed / volume / COD / space / technical panels, heatmap, sparkline, skeleton strips, public record with source URLs, price, priorities — and the ledger of absences |
 | **The book** | every player priced as a developable asset; the assumptions are sliders and the book reprices live |
 | **The lab** | a 12-week block per player from cited protocols; instruments the lab lacks show **blocked, with the price** — the plan doubles as the capital case |
+
+![A profile](docs/img/profile.png)
 
 ## The honesty law
 
