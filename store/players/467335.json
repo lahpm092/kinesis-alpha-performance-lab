@@ -17,7 +17,12 @@
   "method": "Bepro team sheet shipped with the dataset",
   "name_source": "team sheet",
   "note": null,
-  "verification": null
+  "verification": {
+   "windows": 1,
+   "median_err_px": 50.9,
+   "hit_rate": 0.617,
+   "delta_s": 10.8
+  }
  },
  "observed_minutes": 44.92,
  "minutes_by_half": {
@@ -181,77 +186,77 @@
    "u": "m^2",
    "p": "derived"
   },
-  "stride_freq": {
-   "v": null,
-   "u": "Hz",
-   "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
-  },
-  "stride_len": {
-   "v": null,
-   "u": "m",
-   "p": "derived",
-   "n": "no trajectory-verified pose window for this player yet"
-  },
   "contact_ratio": {
    "v": null,
    "u": "%",
    "p": "derived",
-   "n": "no trajectory-verified pose window for this player yet"
-  },
-  "trunk_lean_accel": {
-   "v": null,
-   "u": "deg",
-   "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
-  },
-  "trunk_lean_max": {
-   "v": null,
-   "u": "deg",
-   "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
-  },
-  "knee_flex_swing": {
-   "v": null,
-   "u": "deg",
-   "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
-  },
-  "knee_ext_vel": {
-   "v": null,
-   "u": "deg/s",
-   "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
-  },
-  "hip_ext_vel": {
-   "v": null,
-   "u": "deg/s",
-   "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
-  },
-  "hip_rom": {
-   "v": null,
-   "u": "deg",
-   "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "25 fps cannot resolve ground contact"
   },
   "knee_valgus_cod": {
    "v": null,
    "u": "deg",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "frontal-plane angles need a second camera axis"
   },
   "plant_shin_angle": {
    "v": null,
    "u": "deg",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "frontal-plane angles need a second camera axis"
+  },
+  "stride_freq": {
+   "v": null,
+   "u": "Hz",
+   "p": "measured",
+   "n": "only 14 usable skeletons in the best window; 40 needed"
+  },
+  "stride_len": {
+   "v": null,
+   "u": "m",
+   "p": "derived",
+   "n": "only 14 usable skeletons in the best window; 40 needed"
+  },
+  "trunk_lean_accel": {
+   "v": null,
+   "u": "deg",
+   "p": "measured",
+   "n": "only 14 usable skeletons in the best window; 40 needed"
+  },
+  "trunk_lean_max": {
+   "v": null,
+   "u": "deg",
+   "p": "measured",
+   "n": "only 14 usable skeletons in the best window; 40 needed"
+  },
+  "knee_flex_swing": {
+   "v": null,
+   "u": "deg",
+   "p": "measured",
+   "n": "only 14 usable skeletons in the best window; 40 needed"
+  },
+  "knee_ext_vel": {
+   "v": null,
+   "u": "deg/s",
+   "p": "measured",
+   "n": "only 14 usable skeletons in the best window; 40 needed"
+  },
+  "hip_ext_vel": {
+   "v": null,
+   "u": "deg/s",
+   "p": "measured",
+   "n": "only 14 usable skeletons in the best window; 40 needed"
+  },
+  "hip_rom": {
+   "v": null,
+   "u": "deg",
+   "p": "measured",
+   "n": "only 14 usable skeletons in the best window; 40 needed"
   },
   "gait_asymmetry": {
    "v": null,
    "u": "%",
    "p": "derived",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "only 14 usable skeletons in the best window; 40 needed"
   }
  },
  "bands": {

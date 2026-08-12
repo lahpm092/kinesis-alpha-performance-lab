@@ -3,7 +3,7 @@
 Match video in — measured players, a priced book, and a personalised training
 block out.
 
-![The book](docs/img/book.png) This repo is the **performance-lab half of KINESIS ALPHA**, split
+![The squad](docs/img/squad.png) This repo is the **performance-lab half of KINESIS ALPHA**, split
 out so it can be developed on its own; the match simulator lives in
 [kinesis-alpha](https://github.com/lahpm092/kinesis-alpha) and the two rejoin
 later.
@@ -34,6 +34,7 @@ Five views:
 | **The lab** | a 12-week block per player from cited protocols; instruments the lab lacks show **blocked, with the price** — the plan doubles as the capital case |
 
 ![A profile](docs/img/profile.png)
+![The book](docs/img/book.png)
 
 ## The honesty law
 

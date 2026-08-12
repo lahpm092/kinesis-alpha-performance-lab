@@ -11,13 +11,18 @@
   "label": "Tsukuba C1"
  },
  "side": "away",
- "portrait": null,
- "portrait_why": "no camera window passed trajectory verification",
+ "portrait": "media/portraits/467260.png",
+ "portrait_why": null,
  "identity": {
   "method": "Bepro team sheet shipped with the dataset",
   "name_source": "team sheet",
   "note": null,
-  "verification": null
+  "verification": {
+   "windows": 1,
+   "median_err_px": 37.7,
+   "hit_rate": 0.725,
+   "delta_s": -87.2
+  }
  },
  "observed_minutes": 45.05,
  "minutes_by_half": {

@@ -99,6 +99,9 @@ def cutout_from_crop(crop_bgr, box_in_crop):
         return None
     y0m, y1m = ys.min(), ys.max()
     x0m, x1m = xs.min(), xs.max()
+    # a mask much wider than the detector's box is two players fused - skip it
+    if (x1m - x0m) > 1.35 * max(box_in_crop[2] - box_in_crop[0], 1):
+        return None
     pad = 6
     y0m = max(0, y0m - pad); x0m = max(0, x0m - pad)
     y1m = min(m.shape[0], y1m + pad); x1m = min(m.shape[1], x1m + pad)

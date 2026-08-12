@@ -188,8 +188,9 @@ def main():
         flexR = 180 - np.nanmin(sKR)
         M["knee_flex_swing"] = schema.value("knee_flex_swing", float(max(flexL, flexR)),
                                             note="reported as flexion: 180 minus the interior hip-knee-ankle angle")
-        M["knee_ext_vel"] = schema.value("knee_ext_vel", float(np.nanpercentile(np.maximum(oKL, oKR), 98)))
-        M["hip_ext_vel"] = schema.value("hip_ext_vel", float(np.nanpercentile(np.maximum(np.abs(oHL), np.abs(oHR)), 98)))
+        note_floor = "25 fps sampling suppresses the true peak; read as a floor estimate"
+        M["knee_ext_vel"] = schema.value("knee_ext_vel", float(np.nanpercentile(np.maximum(oKL, oKR), 98)), note=note_floor)
+        M["hip_ext_vel"] = schema.value("hip_ext_vel", float(np.nanpercentile(np.maximum(np.abs(oHL), np.abs(oHR)), 98)), note=note_floor)
         romL = float(np.nanmax(sHL) - np.nanmin(sHL))
         romR = float(np.nanmax(sHR) - np.nanmin(sHR))
         M["hip_rom"] = schema.value("hip_rom", max(romL, romR))
@@ -206,20 +207,29 @@ def main():
                 sep.append(float(k[KP["l_ank"]][0] - k[KP["r_ank"]][0]))
         sepS = smooth(sep, 5)
         sepS = sepS - np.nanmean(sepS)
-        f = np.fft.rfftfreq(len(sepS), 1 / FPS)
-        P = np.abs(np.fft.rfft(np.nan_to_num(sepS))) ** 2
-        band = (f >= 1.0) & (f <= 2.8)   # ankle-separation cycles once per L+R stride
-        if band.sum():
-            f_step = float(f[band][np.argmax(P[band])]) * 2   # steps/s = 2x cycle
+        # the catalogue metric is cadence AT TOP SPEED: take the highest
+        # dominant frequency over sliding 4 s pieces, not the window mean
+        W4 = int(4 * FPS)
+        f_step = 0.0
+        for s0 in range(0, max(len(sepS) - W4, 1), W4 // 2):
+            seg = np.nan_to_num(sepS[s0:s0 + W4])
+            if len(seg) < W4 // 2:
+                continue
+            f = np.fft.rfftfreq(len(seg), 1 / FPS)
+            P = np.abs(np.fft.rfft(seg)) ** 2
+            band = (f >= 1.0) & (f <= 2.8)  # ankle separation cycles once per L+R stride
+            if band.sum():
+                f_step = max(f_step, float(f[band][np.argmax(P[band])]) * 2)
+        if f_step > 0:
             M["stride_freq"] = schema.value("stride_freq", f_step,
-                                            note="dominant ankle-separation frequency, both feet counted")
+                                            note="peak 4 s cadence from the ankle-separation signal, both feet counted")
             kin = json.load(open(KIN / f"{pid}.json"))
-            vp = w["run"].get("v_peak")
+            vp = kin["metrics"]["v_max"]["v"]
             if vp and f_step > 0:
                 M["stride_len"] = schema.value("stride_len", vp / f_step,
-                                               note="window peak speed over stride frequency")
+                                               note="v_max over stride frequency, per the catalogue formula")
             else:
-                M["stride_len"] = schema.value("stride_len", None, note="no tracker speed for this window")
+                M["stride_len"] = schema.value("stride_len", None, note="no measured v_max for this player")
         else:
             M["stride_freq"] = schema.value("stride_freq", None, note="window too short for a frequency estimate")
             M["stride_len"] = schema.value("stride_len", None, note="follows stride_freq")
@@ -228,7 +238,8 @@ def main():
             if max(l_, r_) > 1e-6:
                 asym.append(abs(l_ - r_) / max(l_, r_) * 100)
         M["gait_asymmetry"] = schema.value("gait_asymmetry", float(np.mean(asym)) if asym else None,
-                                           note="mean |L-R|/max over hip ROM and knee flexion")
+                                           note="mean |L-R|/max over hip ROM and knee flexion; a single "
+                                                "camera axis inflates apparent asymmetry")
 
         ds = 2  # strips at 12.5 Hz
         strips = {

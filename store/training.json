@@ -782,7 +782,7 @@
       "qualities": {
         "max_speed": {
           "label": "Maximum speed",
-          "score": 14.1,
+          "score": 28.5,
           "drivers": [
             {
               "metric": "v_max",
@@ -790,22 +790,30 @@
               "value": 7.2561,
               "label": "Maximum speed",
               "unit": "m/s"
-            }
-          ],
-          "missing": [
+            },
             {
               "metric": "stride_freq",
-              "why": "no trajectory-verified pose window for this player yet"
+              "score": 100.0,
+              "value": 5.5,
+              "label": "Stride frequency at top speed",
+              "unit": "Hz"
             },
             {
               "metric": "stride_len",
-              "why": "no trajectory-verified pose window for this player yet"
+              "score": 0.0,
+              "value": 1.3193,
+              "label": "Stride length at top speed",
+              "unit": "m"
             },
             {
               "metric": "trunk_lean_max",
-              "why": "no trajectory-verified pose window for this player yet"
+              "score": 0.0,
+              "value": 18.4303,
+              "label": "Trunk lean at top speed",
+              "unit": "deg"
             }
-          ]
+          ],
+          "missing": []
         },
         "acceleration": {
           "label": "Acceleration and horizontal force",
@@ -830,7 +838,7 @@
             },
             {
               "metric": "trunk_lean_accel",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "the verified window rides the run, not its first strides"
             }
           ]
         },
@@ -883,23 +891,34 @@
         },
         "reactive_strength": {
           "label": "Reactive strength and stiffness",
-          "score": null,
-          "drivers": [],
+          "score": 100.0,
+          "drivers": [
+            {
+              "metric": "stride_freq",
+              "score": 100.0,
+              "value": 5.5,
+              "label": "Stride frequency at top speed",
+              "unit": "Hz"
+            }
+          ],
           "missing": [
             {
               "metric": "contact_ratio",
-              "why": "no trajectory-verified pose window for this player yet"
-            },
-            {
-              "metric": "stride_freq",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "25 fps cannot resolve ground contact"
             }
           ]
         },
         "symmetry": {
           "label": "Symmetry and tissue tolerance",
-          "score": 0.0,
+          "score": 3.4,
           "drivers": [
+            {
+              "metric": "gait_asymmetry",
+              "score": 6.8,
+              "value": 13.6943,
+              "label": "Left-right gait asymmetry",
+              "unit": "%"
+            },
             {
               "metric": "cod_asymmetry",
               "score": 0.0,
@@ -908,12 +927,7 @@
               "unit": "%"
             }
           ],
-          "missing": [
-            {
-              "metric": "gait_asymmetry",
-              "why": "no trajectory-verified pose window for this player yet"
-            }
-          ]
+          "missing": []
         },
         "repeat_effort": {
           "label": "Repeat-effort capacity",
@@ -977,18 +991,18 @@
       },
       "priorities": [
         {
-          "quality": "max_speed",
-          "label": "Maximum speed",
-          "score": 14.1,
-          "need": 111.7,
-          "bias": 1.3
-        },
-        {
           "quality": "symmetry",
           "label": "Symmetry and tissue tolerance",
-          "score": 0.0,
-          "need": 100.0,
+          "score": 3.4,
+          "need": 96.6,
           "bias": 1.0
+        },
+        {
+          "quality": "max_speed",
+          "label": "Maximum speed",
+          "score": 28.5,
+          "need": 93.0,
+          "bias": 1.3
         },
         {
           "quality": "perception_action",
@@ -1468,14 +1482,14 @@
       ],
       "targets": [
         {
-          "quality": "max_speed",
-          "metric": "v_max",
-          "label": "Maximum speed",
-          "unit": "m/s",
-          "current_value": 7.256,
-          "target_value": 8.178,
-          "reference_high": 9.1,
-          "change_pct": 12.7
+          "quality": "symmetry",
+          "metric": "gait_asymmetry",
+          "label": "Left-right gait asymmetry",
+          "unit": "%",
+          "current_value": 13.694,
+          "target_value": 8.347,
+          "reference_high": 3.0,
+          "change_pct": -39.0
         },
         {
           "quality": "symmetry",
@@ -1486,6 +1500,36 @@
           "target_value": 20.048,
           "reference_high": 4.0,
           "change_pct": -44.5
+        },
+        {
+          "quality": "max_speed",
+          "metric": "v_max",
+          "label": "Maximum speed",
+          "unit": "m/s",
+          "current_value": 7.256,
+          "target_value": 8.178,
+          "reference_high": 9.1,
+          "change_pct": 12.7
+        },
+        {
+          "quality": "max_speed",
+          "metric": "stride_len",
+          "label": "Stride length at top speed",
+          "unit": "m",
+          "current_value": 1.319,
+          "target_value": 1.86,
+          "reference_high": 2.4,
+          "change_pct": 41.0
+        },
+        {
+          "quality": "max_speed",
+          "metric": "trunk_lean_max",
+          "label": "Trunk lean at top speed",
+          "unit": "deg",
+          "current_value": 18.43,
+          "target_value": 11.215,
+          "reference_high": 4.0,
+          "change_pct": -39.1
         },
         {
           "quality": "perception_action",
@@ -1544,30 +1588,45 @@
       ],
       "caveat": [
         "profile confidence is medium: 45 min of one match; ceilings pool upward with more footage",
-        "no measurable driver for: Acceleration and horizontal force, Braking capacity, Reactive strength and stiffness",
-        "scored on partial evidence: Maximum speed (3 of 4 drivers missing), Symmetry and tissue tolerance (1 of 2 drivers missing), Repeat-effort capacity (1 of 3 drivers missing), Perception and action coupling (1 of 4 drivers missing)",
+        "no measurable driver for: Acceleration and horizontal force, Braking capacity",
+        "scored on partial evidence: Reactive strength and stiffness (1 of 2 drivers missing), Repeat-effort capacity (1 of 3 drivers missing), Perception and action coupling (1 of 4 drivers missing)",
         "body mass was assumed at 78 kg; weigh the player and the force-velocity targets change",
         "all prescriptions here are a starting point for a coach, not a substitute for one"
       ],
       "uplift": {
-        "value_before_eur": 219268,
-        "value_after_eur": 303256,
-        "uplift_eur": 83988,
+        "value_before_eur": 221753,
+        "value_after_eur": 322148,
+        "uplift_eur": 100395,
         "index_before": 62.9,
         "index_after": 75.5,
         "program_cost_eur": 151,
-        "net_eur": 83837,
-        "roi": 557.13,
+        "net_eur": 100244,
+        "roi": 665.97,
         "moved": [
+          {
+            "metric": "gait_asymmetry",
+            "from": 13.694,
+            "to": 8.347
+          },
+          {
+            "metric": "cod_asymmetry",
+            "from": 36.097,
+            "to": 20.048
+          },
           {
             "metric": "v_max",
             "from": 7.256,
             "to": 8.178
           },
           {
-            "metric": "cod_asymmetry",
-            "from": 36.097,
-            "to": 20.048
+            "metric": "stride_len",
+            "from": 1.319,
+            "to": 1.86
+          },
+          {
+            "metric": "trunk_lean_max",
+            "from": 18.43,
+            "to": 11.215
           },
           {
             "metric": "nn_dist_mean",
@@ -5449,15 +5508,15 @@
           "missing": [
             {
               "metric": "stride_freq",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "only 8 usable skeletons in the best window; 40 needed"
             },
             {
               "metric": "stride_len",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "only 8 usable skeletons in the best window; 40 needed"
             },
             {
               "metric": "trunk_lean_max",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "only 8 usable skeletons in the best window; 40 needed"
             }
           ]
         },
@@ -5484,7 +5543,7 @@
             },
             {
               "metric": "trunk_lean_accel",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "only 8 usable skeletons in the best window; 40 needed"
             }
           ]
         },
@@ -5542,11 +5601,11 @@
           "missing": [
             {
               "metric": "contact_ratio",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "25 fps cannot resolve ground contact"
             },
             {
               "metric": "stride_freq",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "only 8 usable skeletons in the best window; 40 needed"
             }
           ]
         },
@@ -5565,7 +5624,7 @@
           "missing": [
             {
               "metric": "gait_asymmetry",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "only 8 usable skeletons in the best window; 40 needed"
             }
           ]
         },
@@ -6970,7 +7029,7 @@
       "qualities": {
         "max_speed": {
           "label": "Maximum speed",
-          "score": 0.0,
+          "score": 12.6,
           "drivers": [
             {
               "metric": "v_max",
@@ -6978,22 +7037,30 @@
               "value": 6.5769,
               "label": "Maximum speed",
               "unit": "m/s"
-            }
-          ],
-          "missing": [
+            },
             {
               "metric": "stride_freq",
-              "why": "no trajectory-verified pose window for this player yet"
+              "score": 0.0,
+              "value": 3.5,
+              "label": "Stride frequency at top speed",
+              "unit": "Hz"
             },
             {
               "metric": "stride_len",
-              "why": "no trajectory-verified pose window for this player yet"
+              "score": 17.1,
+              "value": 1.8791,
+              "label": "Stride length at top speed",
+              "unit": "m"
             },
             {
               "metric": "trunk_lean_max",
-              "why": "no trajectory-verified pose window for this player yet"
+              "score": 33.2,
+              "value": 12.1113,
+              "label": "Trunk lean at top speed",
+              "unit": "deg"
             }
-          ]
+          ],
+          "missing": []
         },
         "acceleration": {
           "label": "Acceleration and horizontal force",
@@ -7018,7 +7085,7 @@
             },
             {
               "metric": "trunk_lean_accel",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "the verified window rides the run, not its first strides"
             }
           ]
         },
@@ -7071,16 +7138,20 @@
         },
         "reactive_strength": {
           "label": "Reactive strength and stiffness",
-          "score": null,
-          "drivers": [],
+          "score": 0.0,
+          "drivers": [
+            {
+              "metric": "stride_freq",
+              "score": 0.0,
+              "value": 3.5,
+              "label": "Stride frequency at top speed",
+              "unit": "Hz"
+            }
+          ],
           "missing": [
             {
               "metric": "contact_ratio",
-              "why": "no trajectory-verified pose window for this player yet"
-            },
-            {
-              "metric": "stride_freq",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "25 fps cannot resolve ground contact"
             }
           ]
         },
@@ -7089,6 +7160,13 @@
           "score": 0.0,
           "drivers": [
             {
+              "metric": "gait_asymmetry",
+              "score": 0.0,
+              "value": 19.7174,
+              "label": "Left-right gait asymmetry",
+              "unit": "%"
+            },
+            {
               "metric": "cod_asymmetry",
               "score": 0.0,
               "value": 33.4202,
@@ -7096,12 +7174,7 @@
               "unit": "%"
             }
           ],
-          "missing": [
-            {
-              "metric": "gait_asymmetry",
-              "why": "no trajectory-verified pose window for this player yet"
-            }
-          ]
+          "missing": []
         },
         "repeat_effort": {
           "label": "Repeat-effort capacity",
@@ -7172,8 +7245,8 @@
           "bias": 1.0
         },
         {
-          "quality": "max_speed",
-          "label": "Maximum speed",
+          "quality": "reactive_strength",
+          "label": "Reactive strength and stiffness",
           "score": 0.0,
           "need": 100.0,
           "bias": 1.0
@@ -7187,53 +7260,6 @@
         }
       ],
       "protocols": [
-        {
-          "id": "max_velocity_flys",
-          "name": "Flying sprints at maximum velocity",
-          "quality": "max_speed",
-          "quality_label": "Maximum speed",
-          "why": "Top speed is trained at top speed. Nothing below 95 percent of a player's own maximum recruits the same coordination or the same tissue tolerance.",
-          "dose": "4 to 6 runs of 20 m flying, entered from a 20 to 30 m build-up, 4 to 6 min between runs",
-          "weekly": 1,
-          "block": "in-season, 72 h from the match",
-          "equipment": [
-            {
-              "id": "freelap",
-              "name": "Timing gates (Freelap)",
-              "owned": true,
-              "priority": "core"
-            }
-          ],
-          "equipment_optional": [
-            {
-              "id": "radar_stalker",
-              "name": "Speed radar (Stalker ATS)",
-              "owned": false
-            },
-            {
-              "id": "optojump",
-              "name": "Optojump (Microgate)",
-              "owned": false
-            },
-            {
-              "id": "highspeed_cam",
-              "name": "High-speed cameras (240-1000 fps)",
-              "owned": false
-            }
-          ],
-          "confirm_with": [
-            "split times",
-            "maximum speed",
-            "velocity-time curve"
-          ],
-          "progression": "hold volume, chase the split. Stop the session when a run falls below 97 percent of the day's best; beyond that point you are training fatigue, not speed.",
-          "contraindication": "not within 48 h of a match, and not without a completed hamstring eccentric screen",
-          "citation": "Haugen et al. 2019, Int J Sports Physiol Perform",
-          "days": [
-            "MD-3"
-          ],
-          "blocked_by": []
-        },
         {
           "id": "readiness_gate",
           "name": "Morning readiness gate",
@@ -7287,50 +7313,6 @@
         }
       ],
       "blocked": [
-        {
-          "id": "wicket_runs",
-          "name": "Wicket runs",
-          "quality": "max_speed",
-          "quality_label": "Maximum speed",
-          "why": "Constrains stride length and forces front-side mechanics without a coach cueing the athlete mid-sprint. Directly targets a low stride frequency with an already long stride.",
-          "dose": "5 to 8 runs over 10 to 14 wickets, spacing set from the player's own measured stride length",
-          "weekly": 1,
-          "block": "in-season",
-          "equipment": [
-            {
-              "id": "optojump",
-              "name": "Optojump (Microgate)",
-              "owned": false,
-              "priority": "core"
-            }
-          ],
-          "equipment_optional": [
-            {
-              "id": "highspeed_cam",
-              "name": "High-speed cameras (240-1000 fps)",
-              "owned": false
-            },
-            {
-              "id": "video2d",
-              "name": "2D video analysis (Dartfish / Hudl)",
-              "owned": true
-            }
-          ],
-          "confirm_with": [
-            "cadence",
-            "stride length",
-            "ground contact time"
-          ],
-          "progression": "widen spacing by 5 cm once contact time holds under target across the whole run",
-          "contraindication": null,
-          "citation": "constraints-led: Renshaw and Chow 2019, Phys Educ Sport Pedagogy",
-          "days": [
-            "MD-3"
-          ],
-          "blocked_by": [
-            "optojump"
-          ]
-        },
         {
           "id": "nordic_eccentric",
           "name": "Eccentric hamstring, measured every session",
@@ -7414,6 +7396,86 @@
           ],
           "blocked_by": [
             "vald_groinbar"
+          ]
+        },
+        {
+          "id": "pogo_stiffness",
+          "name": "Pogo hops for reactive strength",
+          "quality": "reactive_strength",
+          "quality_label": "Reactive strength and stiffness",
+          "why": "A long ground contact at top speed is a stiffness problem, and stiffness responds to short, dense, low-amplitude plyometrics far faster than to strength work.",
+          "dose": "5 x 10 pogos, contact time under 120 ms, stop the set the moment it drifts over",
+          "weekly": 3,
+          "block": "all year",
+          "equipment": [
+            {
+              "id": "optojump",
+              "name": "Optojump (Microgate)",
+              "owned": false,
+              "priority": "core"
+            }
+          ],
+          "equipment_optional": [
+            {
+              "id": "vald_forcedecks",
+              "name": "VALD ForceDecks",
+              "owned": false
+            }
+          ],
+          "confirm_with": [
+            "ground contact time",
+            "RSI",
+            "jump height"
+          ],
+          "progression": "the target is contact time, never height. Height at the cost of contact time is the wrong adaptation.",
+          "contraindication": null,
+          "citation": "Lloyd et al. 2011, J Strength Cond Res",
+          "days": [
+            "MD-4",
+            "MD-2"
+          ],
+          "blocked_by": [
+            "optojump"
+          ]
+        },
+        {
+          "id": "drop_jump_rsi",
+          "name": "Drop jumps at the individual optimal height",
+          "quality": "reactive_strength",
+          "quality_label": "Reactive strength and stiffness",
+          "why": "The drop height that maximises reactive strength index differs by 20 cm or more between players, and prescribing a squad height trains most of them at the wrong one.",
+          "dose": "find the height that maximises RSI, then 4 x 5 at that height",
+          "weekly": 2,
+          "block": "pre-season",
+          "equipment": [
+            {
+              "id": "vald_forcedecks",
+              "name": "VALD ForceDecks",
+              "owned": false,
+              "priority": "core"
+            }
+          ],
+          "equipment_optional": [
+            {
+              "id": "optojump",
+              "name": "Optojump (Microgate)",
+              "owned": false
+            }
+          ],
+          "confirm_with": [
+            "RSI-mod",
+            "concentric impulse",
+            "left-right asymmetry"
+          ],
+          "progression": "re-find the optimal height every four weeks; it moves as stiffness improves",
+          "contraindication": null,
+          "citation": "Byrne et al. 2017, J Strength Cond Res",
+          "days": [
+            "MD-4",
+            "MD-2"
+          ],
+          "blocked_by": [
+            "vald_forcedecks"
           ]
         },
         {
@@ -7569,14 +7631,7 @@
         {
           "day": "MD-3",
           "focus": "speed and cutting",
-          "items": [
-            {
-              "id": "max_velocity_flys",
-              "name": "Flying sprints at maximum velocity",
-              "quality": "max_speed",
-              "dose": "4 to 6 runs of 20 m flying, entered from a 20 to 30 m build-up, 4 to 6 min between runs"
-            }
-          ]
+          "items": []
         },
         {
           "day": "MD-2",
@@ -7616,6 +7671,16 @@
       "targets": [
         {
           "quality": "symmetry",
+          "metric": "gait_asymmetry",
+          "label": "Left-right gait asymmetry",
+          "unit": "%",
+          "current_value": 19.717,
+          "target_value": 11.359,
+          "reference_high": 3.0,
+          "change_pct": -42.4
+        },
+        {
+          "quality": "symmetry",
           "metric": "cod_asymmetry",
           "label": "Turn-side asymmetry",
           "unit": "%",
@@ -7625,14 +7690,14 @@
           "change_pct": -44.0
         },
         {
-          "quality": "max_speed",
-          "metric": "v_max",
-          "label": "Maximum speed",
-          "unit": "m/s",
-          "current_value": 6.577,
-          "target_value": 7.838,
-          "reference_high": 9.1,
-          "change_pct": 19.2
+          "quality": "reactive_strength",
+          "metric": "stride_freq",
+          "label": "Stride frequency at top speed",
+          "unit": "Hz",
+          "current_value": 3.5,
+          "target_value": 4.15,
+          "reference_high": 4.8,
+          "change_pct": 18.6
         },
         {
           "quality": "repeat_effort",
@@ -7657,18 +7722,18 @@
       ],
       "cost": {
         "equipment_in_use": [
-          "freelap",
           "kubios",
           "polar_h10"
         ],
         "equipment_to_unlock": [
           "optojump",
           "polar_team",
+          "vald_forcedecks",
           "vald_groinbar",
           "vald_nordbord"
         ],
-        "annualised_usd": 16300,
-        "annual_per_player_eur": 600,
+        "annualised_usd": 15600,
+        "annual_per_player_eur": 574,
         "unlock_capex_usd": 23000,
         "unlock_annualised_usd": 59600,
         "usd_eur": 0.92,
@@ -7678,37 +7743,39 @@
       "monitoring": [
         "CMJ height",
         "left-right asymmetry",
-        "maximum speed",
         "rMSSD",
-        "readiness",
-        "split times",
-        "velocity-time curve"
+        "readiness"
       ],
       "caveat": [
-        "no measurable driver for: Acceleration and horizontal force, Braking capacity, Reactive strength and stiffness",
-        "scored on partial evidence: Maximum speed (3 of 4 drivers missing), Symmetry and tissue tolerance (1 of 2 drivers missing), Repeat-effort capacity (1 of 3 drivers missing), Perception and action coupling (1 of 4 drivers missing)",
+        "no measurable driver for: Acceleration and horizontal force, Braking capacity",
+        "scored on partial evidence: Reactive strength and stiffness (1 of 2 drivers missing), Repeat-effort capacity (1 of 3 drivers missing), Perception and action coupling (1 of 4 drivers missing)",
         "body mass was assumed at 78 kg; weigh the player and the force-velocity targets change",
         "all prescriptions here are a starting point for a coach, not a substitute for one"
       ],
       "uplift": {
         "value_before_eur": 119418,
-        "value_after_eur": 206532,
-        "uplift_eur": 87114,
+        "value_after_eur": 152498,
+        "uplift_eur": 33080,
         "index_before": 51.9,
-        "index_after": 70.7,
-        "program_cost_eur": 150,
-        "net_eur": 86964,
-        "roi": 580.76,
+        "index_after": 58.0,
+        "program_cost_eur": 144,
+        "net_eur": 32936,
+        "roi": 230.52,
         "moved": [
+          {
+            "metric": "gait_asymmetry",
+            "from": 19.717,
+            "to": 11.359
+          },
           {
             "metric": "cod_asymmetry",
             "from": 33.42,
             "to": 18.71
           },
           {
-            "metric": "v_max",
-            "from": 6.577,
-            "to": 7.838
+            "metric": "stride_freq",
+            "from": 3.5,
+            "to": 4.15
           },
           {
             "metric": "hsr_p90",
@@ -8689,7 +8756,7 @@
       "qualities": {
         "max_speed": {
           "label": "Maximum speed",
-          "score": 0.0,
+          "score": 31.2,
           "drivers": [
             {
               "metric": "v_max",
@@ -8697,22 +8764,30 @@
               "value": 6.2866,
               "label": "Maximum speed",
               "unit": "m/s"
-            }
-          ],
-          "missing": [
+            },
             {
               "metric": "stride_freq",
-              "why": "no trajectory-verified pose window for this player yet"
+              "score": 0.0,
+              "value": 3.0,
+              "label": "Stride frequency at top speed",
+              "unit": "Hz"
             },
             {
               "metric": "stride_len",
-              "why": "no trajectory-verified pose window for this player yet"
+              "score": 47.4,
+              "value": 2.0955,
+              "label": "Stride length at top speed",
+              "unit": "m"
             },
             {
               "metric": "trunk_lean_max",
-              "why": "no trajectory-verified pose window for this player yet"
+              "score": 77.4,
+              "value": 5.7959,
+              "label": "Trunk lean at top speed",
+              "unit": "deg"
             }
-          ]
+          ],
+          "missing": []
         },
         "acceleration": {
           "label": "Acceleration and horizontal force",
@@ -8737,7 +8812,7 @@
             },
             {
               "metric": "trunk_lean_accel",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "the verified window rides the run, not its first strides"
             }
           ]
         },
@@ -8790,23 +8865,34 @@
         },
         "reactive_strength": {
           "label": "Reactive strength and stiffness",
-          "score": null,
-          "drivers": [],
+          "score": 0.0,
+          "drivers": [
+            {
+              "metric": "stride_freq",
+              "score": 0.0,
+              "value": 3.0,
+              "label": "Stride frequency at top speed",
+              "unit": "Hz"
+            }
+          ],
           "missing": [
             {
               "metric": "contact_ratio",
-              "why": "no trajectory-verified pose window for this player yet"
-            },
-            {
-              "metric": "stride_freq",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "25 fps cannot resolve ground contact"
             }
           ]
         },
         "symmetry": {
           "label": "Symmetry and tissue tolerance",
-          "score": 100.0,
+          "score": 50.0,
           "drivers": [
+            {
+              "metric": "gait_asymmetry",
+              "score": 0.0,
+              "value": 35.034,
+              "label": "Left-right gait asymmetry",
+              "unit": "%"
+            },
             {
               "metric": "cod_asymmetry",
               "score": 100.0,
@@ -8815,12 +8901,7 @@
               "unit": "%"
             }
           ],
-          "missing": [
-            {
-              "metric": "gait_asymmetry",
-              "why": "no trajectory-verified pose window for this player yet"
-            }
-          ]
+          "missing": []
         },
         "repeat_effort": {
           "label": "Repeat-effort capacity",
@@ -8884,13 +8965,6 @@
       },
       "priorities": [
         {
-          "quality": "max_speed",
-          "label": "Maximum speed",
-          "score": 0.0,
-          "need": 120.0,
-          "bias": 1.2
-        },
-        {
           "quality": "repeat_effort",
           "label": "Repeat-effort capacity",
           "score": 16.9,
@@ -8898,11 +8972,18 @@
           "bias": 1.25
         },
         {
-          "quality": "perception_action",
-          "label": "Perception and action coupling",
-          "score": 72.0,
-          "need": 28.0,
+          "quality": "reactive_strength",
+          "label": "Reactive strength and stiffness",
+          "score": 0.0,
+          "need": 100.0,
           "bias": 1.0
+        },
+        {
+          "quality": "max_speed",
+          "label": "Maximum speed",
+          "score": 31.2,
+          "need": 82.6,
+          "bias": 1.2
         }
       ],
       "protocols": [
@@ -8950,50 +9031,6 @@
           "citation": "Haugen et al. 2019, Int J Sports Physiol Perform",
           "days": [
             "MD-3"
-          ],
-          "blocked_by": []
-        },
-        {
-          "id": "strobe_scanning",
-          "name": "Stroboscopic possession games",
-          "quality": "perception_action",
-          "quality_label": "Perception and action coupling",
-          "why": "Degrading the visual sample forces earlier scanning and a longer look-ahead, which is the habit that creates the space the tracking data shows this player is not creating.",
-          "dose": "2 x 8 min rondo or possession game in strobe eyewear, level raised as errors fall",
-          "weekly": 2,
-          "block": "in-season",
-          "equipment": [
-            {
-              "id": "strobe",
-              "name": "Stroboscopic training (Senaptec Strobe)",
-              "owned": true,
-              "priority": "core"
-            }
-          ],
-          "equipment_optional": [
-            {
-              "id": "eyetracking",
-              "name": "Eye tracking / Quiet Eye (Tobii / Pupil Labs)",
-              "owned": false
-            },
-            {
-              "id": "skillcorner",
-              "name": "Optical game tracking (SkillCorner / TrackMan)",
-              "owned": false
-            }
-          ],
-          "confirm_with": [
-            "fixations",
-            "gaze location",
-            "off-ball runs"
-          ],
-          "progression": "raise the occlusion level only when turnover rate matches the non-strobe game",
-          "contraindication": null,
-          "citation": "Wilkins and Appelbaum 2020, Int Rev Sport Exerc Psychol",
-          "days": [
-            "MD-2",
-            "MD-1",
-            "MD+1"
           ],
           "blocked_by": []
         },
@@ -9180,6 +9217,86 @@
           ]
         },
         {
+          "id": "pogo_stiffness",
+          "name": "Pogo hops for reactive strength",
+          "quality": "reactive_strength",
+          "quality_label": "Reactive strength and stiffness",
+          "why": "A long ground contact at top speed is a stiffness problem, and stiffness responds to short, dense, low-amplitude plyometrics far faster than to strength work.",
+          "dose": "5 x 10 pogos, contact time under 120 ms, stop the set the moment it drifts over",
+          "weekly": 3,
+          "block": "all year",
+          "equipment": [
+            {
+              "id": "optojump",
+              "name": "Optojump (Microgate)",
+              "owned": false,
+              "priority": "core"
+            }
+          ],
+          "equipment_optional": [
+            {
+              "id": "vald_forcedecks",
+              "name": "VALD ForceDecks",
+              "owned": false
+            }
+          ],
+          "confirm_with": [
+            "ground contact time",
+            "RSI",
+            "jump height"
+          ],
+          "progression": "the target is contact time, never height. Height at the cost of contact time is the wrong adaptation.",
+          "contraindication": null,
+          "citation": "Lloyd et al. 2011, J Strength Cond Res",
+          "days": [
+            "MD-4",
+            "MD-2"
+          ],
+          "blocked_by": [
+            "optojump"
+          ]
+        },
+        {
+          "id": "drop_jump_rsi",
+          "name": "Drop jumps at the individual optimal height",
+          "quality": "reactive_strength",
+          "quality_label": "Reactive strength and stiffness",
+          "why": "The drop height that maximises reactive strength index differs by 20 cm or more between players, and prescribing a squad height trains most of them at the wrong one.",
+          "dose": "find the height that maximises RSI, then 4 x 5 at that height",
+          "weekly": 2,
+          "block": "pre-season",
+          "equipment": [
+            {
+              "id": "vald_forcedecks",
+              "name": "VALD ForceDecks",
+              "owned": false,
+              "priority": "core"
+            }
+          ],
+          "equipment_optional": [
+            {
+              "id": "optojump",
+              "name": "Optojump (Microgate)",
+              "owned": false
+            }
+          ],
+          "confirm_with": [
+            "RSI-mod",
+            "concentric impulse",
+            "left-right asymmetry"
+          ],
+          "progression": "re-find the optimal height every four weeks; it moves as stiffness improves",
+          "contraindication": null,
+          "citation": "Byrne et al. 2017, J Strength Cond Res",
+          "days": [
+            "MD-4",
+            "MD-2"
+          ],
+          "blocked_by": [
+            "vald_forcedecks"
+          ]
+        },
+        {
           "id": "repeat_sprint_ability",
           "name": "Repeat sprint sets at match density",
           "quality": "repeat_effort",
@@ -9285,97 +9402,6 @@
           "blocked_by": [
             "polar_team"
           ]
-        },
-        {
-          "id": "neurotracker_load",
-          "name": "3D multiple-object tracking under load",
-          "quality": "perception_action",
-          "quality_label": "Perception and action coupling",
-          "why": "The affordances a player can act on are bounded by what they can track while running. Training the perceptual side while the body is under load is the part that transfers.",
-          "dose": "3 x 6 min sessions, one of them immediately after a conditioning block",
-          "weekly": 2,
-          "block": "all year",
-          "equipment": [
-            {
-              "id": "neurotracker",
-              "name": "3D perceptual tracking (NeuroTracker)",
-              "owned": false,
-              "priority": "differentiator"
-            }
-          ],
-          "equipment_optional": [
-            {
-              "id": "senaptec_station",
-              "name": "Senaptec Sensory Station",
-              "owned": false
-            },
-            {
-              "id": "eyetracking",
-              "name": "Eye tracking / Quiet Eye (Tobii / Pupil Labs)",
-              "owned": false
-            }
-          ],
-          "confirm_with": [
-            "3D-MOT speed threshold",
-            "Quiet Eye duration"
-          ],
-          "progression": "the speed threshold is the score; hold sessions short and frequent",
-          "contraindication": null,
-          "citation": "Romeas, Guldner and Faubert 2016, Psychol Sport Exerc",
-          "days": [
-            "MD-2",
-            "MD-1",
-            "MD+1"
-          ],
-          "blocked_by": [
-            "neurotracker"
-          ]
-        },
-        {
-          "id": "vr_anticipation",
-          "name": "Sport-specific anticipation in VR",
-          "quality": "perception_action",
-          "quality_label": "Perception and action coupling",
-          "why": "Reads the pattern rather than the ball. It is the only way to give a defender two hundred repetitions of the same cue in a week without two hundred sprints.",
-          "dose": "3 x 15 min per week, scenarios chosen from the situations the player loses in the footage",
-          "weekly": 3,
-          "block": "all year",
-          "equipment": [
-            {
-              "id": "rezzil",
-              "name": "Sport-specific VR (Rezzil / WIN Reality)",
-              "owned": false,
-              "priority": "differentiator"
-            }
-          ],
-          "equipment_optional": [
-            {
-              "id": "eyetracking",
-              "name": "Eye tracking / Quiet Eye (Tobii / Pupil Labs)",
-              "owned": false
-            },
-            {
-              "id": "senaptec_station",
-              "name": "Senaptec Sensory Station",
-              "owned": false
-            }
-          ],
-          "confirm_with": [
-            "anticipation",
-            "pattern recognition",
-            "decision quality"
-          ],
-          "progression": "scenario difficulty follows decision accuracy, not time in the headset",
-          "contraindication": null,
-          "citation": "Gray 2017, Front Psychol",
-          "days": [
-            "MD-2",
-            "MD-1",
-            "MD+1"
-          ],
-          "blocked_by": [
-            "rezzil"
-          ]
         }
       ],
       "week": [
@@ -9437,12 +9463,6 @@
           "focus": "short, sharp, reactive",
           "items": [
             {
-              "id": "strobe_scanning",
-              "name": "Stroboscopic possession games",
-              "quality": "perception_action",
-              "dose": "2 x 8 min rondo or possession game in strobe eyewear, level raised as errors fall"
-            },
-            {
               "id": "readiness_gate",
               "name": "Morning readiness gate",
               "quality": "symmetry",
@@ -9465,14 +9485,7 @@
         {
           "day": "MD-1",
           "focus": "primer",
-          "items": [
-            {
-              "id": "strobe_scanning",
-              "name": "Stroboscopic possession games",
-              "quality": "perception_action",
-              "dose": "2 x 8 min rondo or possession game in strobe eyewear, level raised as errors fall"
-            }
-          ]
+          "items": []
         },
         {
           "day": "MD",
@@ -9481,16 +9494,6 @@
         }
       ],
       "targets": [
-        {
-          "quality": "max_speed",
-          "metric": "v_max",
-          "label": "Maximum speed",
-          "unit": "m/s",
-          "current_value": 6.287,
-          "target_value": 7.693,
-          "reference_high": 9.1,
-          "change_pct": 22.4
-        },
         {
           "quality": "repeat_effort",
           "metric": "hsr_p90",
@@ -9512,56 +9515,91 @@
           "change_pct": 833.6
         },
         {
-          "quality": "perception_action",
-          "metric": "nn_dist_mean",
-          "label": "Mean distance to nearest opponent",
-          "unit": "m",
-          "current_value": 6.478,
-          "target_value": 7.739,
-          "reference_high": 9.0,
-          "change_pct": 19.5
+          "quality": "reactive_strength",
+          "metric": "stride_freq",
+          "label": "Stride frequency at top speed",
+          "unit": "Hz",
+          "current_value": 3.0,
+          "target_value": 3.9,
+          "reference_high": 4.8,
+          "change_pct": 30.0
         },
         {
-          "quality": "perception_action",
-          "metric": "cod_count_p90",
-          "label": "Turns per 90",
-          "unit": "count",
-          "current_value": 286.509,
-          "target_value": 323.255,
-          "reference_high": 360.0,
-          "change_pct": 12.8
+          "quality": "max_speed",
+          "metric": "v_max",
+          "label": "Maximum speed",
+          "unit": "m/s",
+          "current_value": 6.287,
+          "target_value": 7.693,
+          "reference_high": 9.1,
+          "change_pct": 22.4
+        },
+        {
+          "quality": "max_speed",
+          "metric": "stride_freq",
+          "label": "Stride frequency at top speed",
+          "unit": "Hz",
+          "current_value": 3.0,
+          "target_value": 3.9,
+          "reference_high": 4.8,
+          "change_pct": 30.0
+        },
+        {
+          "quality": "max_speed",
+          "metric": "stride_len",
+          "label": "Stride length at top speed",
+          "unit": "m",
+          "current_value": 2.095,
+          "target_value": 2.248,
+          "reference_high": 2.4,
+          "change_pct": 7.3
+        },
+        {
+          "quality": "max_speed",
+          "metric": "trunk_lean_max",
+          "label": "Trunk lean at top speed",
+          "unit": "deg",
+          "current_value": 5.796,
+          "target_value": 4.898,
+          "reference_high": 4.0,
+          "change_pct": -15.5
+        },
+        {
+          "quality": "symmetry",
+          "metric": "gait_asymmetry",
+          "label": "Left-right gait asymmetry",
+          "unit": "%",
+          "current_value": 35.034,
+          "target_value": 19.017,
+          "reference_high": 3.0,
+          "change_pct": -45.7
         }
       ],
       "cost": {
         "equipment_in_use": [
           "freelap",
           "kubios",
-          "polar_h10",
-          "strobe"
+          "polar_h10"
         ],
         "equipment_to_unlock": [
-          "neurotracker",
           "optojump",
           "polar_team",
-          "rezzil",
+          "vald_forcedecks",
           "vald_groinbar",
           "vald_nordbord"
         ],
-        "annualised_usd": 16390,
-        "annual_per_player_eur": 603,
-        "unlock_capex_usd": 41000,
-        "unlock_annualised_usd": 63200,
+        "annualised_usd": 16300,
+        "annual_per_player_eur": 600,
+        "unlock_capex_usd": 23000,
+        "unlock_annualised_usd": 59600,
         "usd_eur": 0.92,
         "squad_size": 25,
         "note": "lab cost is shared across the squad; import duty and VAT of roughly 20-30 percent are not included, per the equipment menu"
       },
       "monitoring": [
         "CMJ height",
-        "fixations",
-        "gaze location",
         "left-right asymmetry",
         "maximum speed",
-        "off-ball runs",
         "rMSSD",
         "readiness",
         "split times",
@@ -9569,26 +9607,21 @@
       ],
       "caveat": [
         "profile confidence is medium: 45 min of one match; ceilings pool upward with more footage",
-        "no measurable driver for: Acceleration and horizontal force, Braking capacity, Reactive strength and stiffness",
-        "scored on partial evidence: Maximum speed (3 of 4 drivers missing), Symmetry and tissue tolerance (1 of 2 drivers missing), Repeat-effort capacity (1 of 3 drivers missing), Perception and action coupling (1 of 4 drivers missing)",
+        "no measurable driver for: Acceleration and horizontal force, Braking capacity",
+        "scored on partial evidence: Reactive strength and stiffness (1 of 2 drivers missing), Repeat-effort capacity (1 of 3 drivers missing), Perception and action coupling (1 of 4 drivers missing)",
         "body mass was assumed at 78 kg; weigh the player and the force-velocity targets change",
         "all prescriptions here are a starting point for a coach, not a substitute for one"
       ],
       "uplift": {
-        "value_before_eur": 123526,
-        "value_after_eur": 212033,
-        "uplift_eur": 88507,
+        "value_before_eur": 108086,
+        "value_after_eur": 185529,
+        "uplift_eur": 77443,
         "index_before": 47.3,
         "index_after": 66.3,
-        "program_cost_eur": 151,
-        "net_eur": 88356,
-        "roi": 587.11,
+        "program_cost_eur": 150,
+        "net_eur": 77293,
+        "roi": 516.29,
         "moved": [
-          {
-            "metric": "v_max",
-            "from": 6.287,
-            "to": 7.693
-          },
           {
             "metric": "hsr_p90",
             "from": 676.785,
@@ -9600,14 +9633,34 @@
             "to": 274.713
           },
           {
-            "metric": "nn_dist_mean",
-            "from": 6.478,
-            "to": 7.739
+            "metric": "stride_freq",
+            "from": 3.0,
+            "to": 3.9
           },
           {
-            "metric": "cod_count_p90",
-            "from": 286.509,
-            "to": 323.255
+            "metric": "v_max",
+            "from": 6.287,
+            "to": 7.693
+          },
+          {
+            "metric": "stride_freq",
+            "from": 3.0,
+            "to": 3.9
+          },
+          {
+            "metric": "stride_len",
+            "from": 2.095,
+            "to": 2.248
+          },
+          {
+            "metric": "trunk_lean_max",
+            "from": 5.796,
+            "to": 4.898
+          },
+          {
+            "metric": "gait_asymmetry",
+            "from": 35.034,
+            "to": 19.017
           }
         ],
         "caveat": "assumes every prescribed block reaches its stated target and nothing else about the player changes"
@@ -11325,7 +11378,7 @@
       "qualities": {
         "max_speed": {
           "label": "Maximum speed",
-          "score": 0.0,
+          "score": 15.4,
           "drivers": [
             {
               "metric": "v_max",
@@ -11333,22 +11386,30 @@
               "value": 6.2793,
               "label": "Maximum speed",
               "unit": "m/s"
-            }
-          ],
-          "missing": [
+            },
             {
               "metric": "stride_freq",
-              "why": "no trajectory-verified pose window for this player yet"
+              "score": 20.0,
+              "value": 4.0,
+              "label": "Stride frequency at top speed",
+              "unit": "Hz"
             },
             {
               "metric": "stride_len",
-              "why": "no trajectory-verified pose window for this player yet"
+              "score": 0.0,
+              "value": 1.5698,
+              "label": "Stride length at top speed",
+              "unit": "m"
             },
             {
               "metric": "trunk_lean_max",
-              "why": "no trajectory-verified pose window for this player yet"
+              "score": 41.7,
+              "value": 10.9012,
+              "label": "Trunk lean at top speed",
+              "unit": "deg"
             }
-          ]
+          ],
+          "missing": []
         },
         "acceleration": {
           "label": "Acceleration and horizontal force",
@@ -11373,7 +11434,7 @@
             },
             {
               "metric": "trunk_lean_accel",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "the verified window rides the run, not its first strides"
             }
           ]
         },
@@ -11426,23 +11487,34 @@
         },
         "reactive_strength": {
           "label": "Reactive strength and stiffness",
-          "score": null,
-          "drivers": [],
+          "score": 20.0,
+          "drivers": [
+            {
+              "metric": "stride_freq",
+              "score": 20.0,
+              "value": 4.0,
+              "label": "Stride frequency at top speed",
+              "unit": "Hz"
+            }
+          ],
           "missing": [
             {
               "metric": "contact_ratio",
-              "why": "no trajectory-verified pose window for this player yet"
-            },
-            {
-              "metric": "stride_freq",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "25 fps cannot resolve ground contact"
             }
           ]
         },
         "symmetry": {
           "label": "Symmetry and tissue tolerance",
-          "score": 37.2,
+          "score": 18.6,
           "drivers": [
+            {
+              "metric": "gait_asymmetry",
+              "score": 0.0,
+              "value": 17.8093,
+              "label": "Left-right gait asymmetry",
+              "unit": "%"
+            },
             {
               "metric": "cod_asymmetry",
               "score": 37.2,
@@ -11451,12 +11523,7 @@
               "unit": "%"
             }
           ],
-          "missing": [
-            {
-              "metric": "gait_asymmetry",
-              "why": "no trajectory-verified pose window for this player yet"
-            }
-          ]
+          "missing": []
         },
         "repeat_effort": {
           "label": "Repeat-effort capacity",
@@ -11520,13 +11587,6 @@
       },
       "priorities": [
         {
-          "quality": "max_speed",
-          "label": "Maximum speed",
-          "score": 0.0,
-          "need": 100.0,
-          "bias": 1.0
-        },
-        {
           "quality": "repeat_effort",
           "label": "Repeat-effort capacity",
           "score": 11.8,
@@ -11534,10 +11594,17 @@
           "bias": 1.0
         },
         {
+          "quality": "max_speed",
+          "label": "Maximum speed",
+          "score": 15.4,
+          "need": 84.6,
+          "bias": 1.0
+        },
+        {
           "quality": "symmetry",
           "label": "Symmetry and tissue tolerance",
-          "score": 37.2,
-          "need": 62.8,
+          "score": 18.6,
+          "need": 81.4,
           "bias": 1.0
         }
       ],
@@ -11970,16 +12037,6 @@
       ],
       "targets": [
         {
-          "quality": "max_speed",
-          "metric": "v_max",
-          "label": "Maximum speed",
-          "unit": "m/s",
-          "current_value": 6.279,
-          "target_value": 7.69,
-          "reference_high": 9.1,
-          "change_pct": 22.5
-        },
-        {
           "quality": "repeat_effort",
           "metric": "hsr_p90",
           "label": "High-speed running",
@@ -11998,6 +12055,56 @@
           "target_value": 279.261,
           "reference_high": 520,
           "change_pct": 625.0
+        },
+        {
+          "quality": "max_speed",
+          "metric": "v_max",
+          "label": "Maximum speed",
+          "unit": "m/s",
+          "current_value": 6.279,
+          "target_value": 7.69,
+          "reference_high": 9.1,
+          "change_pct": 22.5
+        },
+        {
+          "quality": "max_speed",
+          "metric": "stride_freq",
+          "label": "Stride frequency at top speed",
+          "unit": "Hz",
+          "current_value": 4.0,
+          "target_value": 4.4,
+          "reference_high": 4.8,
+          "change_pct": 10.0
+        },
+        {
+          "quality": "max_speed",
+          "metric": "stride_len",
+          "label": "Stride length at top speed",
+          "unit": "m",
+          "current_value": 1.57,
+          "target_value": 1.985,
+          "reference_high": 2.4,
+          "change_pct": 26.4
+        },
+        {
+          "quality": "max_speed",
+          "metric": "trunk_lean_max",
+          "label": "Trunk lean at top speed",
+          "unit": "deg",
+          "current_value": 10.901,
+          "target_value": 7.451,
+          "reference_high": 4.0,
+          "change_pct": -31.7
+        },
+        {
+          "quality": "symmetry",
+          "metric": "gait_asymmetry",
+          "label": "Left-right gait asymmetry",
+          "unit": "%",
+          "current_value": 17.809,
+          "target_value": 10.405,
+          "reference_high": 3.0,
+          "change_pct": -41.6
         },
         {
           "quality": "symmetry",
@@ -12040,26 +12147,21 @@
         "velocity-time curve"
       ],
       "caveat": [
-        "no measurable driver for: Acceleration and horizontal force, Braking capacity, Reactive strength and stiffness",
-        "scored on partial evidence: Maximum speed (3 of 4 drivers missing), Symmetry and tissue tolerance (1 of 2 drivers missing), Repeat-effort capacity (1 of 3 drivers missing), Perception and action coupling (1 of 4 drivers missing)",
+        "no measurable driver for: Acceleration and horizontal force, Braking capacity",
+        "scored on partial evidence: Reactive strength and stiffness (1 of 2 drivers missing), Repeat-effort capacity (1 of 3 drivers missing), Perception and action coupling (1 of 4 drivers missing)",
         "body mass was assumed at 78 kg; weigh the player and the force-velocity targets change",
         "all prescriptions here are a starting point for a coach, not a substitute for one"
       ],
       "uplift": {
-        "value_before_eur": 92753,
-        "value_after_eur": 178529,
-        "uplift_eur": 85776,
+        "value_before_eur": 87637,
+        "value_after_eur": 170869,
+        "uplift_eur": 83232,
         "index_before": 45.6,
         "index_after": 65.5,
         "program_cost_eur": 150,
-        "net_eur": 85626,
-        "roi": 571.84,
+        "net_eur": 83082,
+        "roi": 554.88,
         "moved": [
-          {
-            "metric": "v_max",
-            "from": 6.279,
-            "to": 7.69
-          },
           {
             "metric": "hsr_p90",
             "from": 547.106,
@@ -12069,6 +12171,31 @@
             "metric": "sprint_p90",
             "from": 38.521,
             "to": 279.261
+          },
+          {
+            "metric": "v_max",
+            "from": 6.279,
+            "to": 7.69
+          },
+          {
+            "metric": "stride_freq",
+            "from": 4.0,
+            "to": 4.4
+          },
+          {
+            "metric": "stride_len",
+            "from": 1.57,
+            "to": 1.985
+          },
+          {
+            "metric": "trunk_lean_max",
+            "from": 10.901,
+            "to": 7.451
+          },
+          {
+            "metric": "gait_asymmetry",
+            "from": 17.809,
+            "to": 10.405
           },
           {
             "metric": "cod_asymmetry",
@@ -12860,7 +12987,7 @@
       "qualities": {
         "max_speed": {
           "label": "Maximum speed",
-          "score": 0.0,
+          "score": 12.0,
           "drivers": [
             {
               "metric": "v_max",
@@ -12868,22 +12995,30 @@
               "value": 6.2981,
               "label": "Maximum speed",
               "unit": "m/s"
-            }
-          ],
-          "missing": [
+            },
             {
               "metric": "stride_freq",
-              "why": "no trajectory-verified pose window for this player yet"
+              "score": 0.0,
+              "value": 3.5,
+              "label": "Stride frequency at top speed",
+              "unit": "Hz"
             },
             {
               "metric": "stride_len",
-              "why": "no trajectory-verified pose window for this player yet"
+              "score": 5.9,
+              "value": 1.7995,
+              "label": "Stride length at top speed",
+              "unit": "m"
             },
             {
               "metric": "trunk_lean_max",
-              "why": "no trajectory-verified pose window for this player yet"
+              "score": 42.2,
+              "value": 10.8325,
+              "label": "Trunk lean at top speed",
+              "unit": "deg"
             }
-          ]
+          ],
+          "missing": []
         },
         "acceleration": {
           "label": "Acceleration and horizontal force",
@@ -12908,7 +13043,7 @@
             },
             {
               "metric": "trunk_lean_accel",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "the verified window rides the run, not its first strides"
             }
           ]
         },
@@ -12961,16 +13096,20 @@
         },
         "reactive_strength": {
           "label": "Reactive strength and stiffness",
-          "score": null,
-          "drivers": [],
+          "score": 0.0,
+          "drivers": [
+            {
+              "metric": "stride_freq",
+              "score": 0.0,
+              "value": 3.5,
+              "label": "Stride frequency at top speed",
+              "unit": "Hz"
+            }
+          ],
           "missing": [
             {
               "metric": "contact_ratio",
-              "why": "no trajectory-verified pose window for this player yet"
-            },
-            {
-              "metric": "stride_freq",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "25 fps cannot resolve ground contact"
             }
           ]
         },
@@ -12979,6 +13118,13 @@
           "score": 0.0,
           "drivers": [
             {
+              "metric": "gait_asymmetry",
+              "score": 0.0,
+              "value": 24.1959,
+              "label": "Left-right gait asymmetry",
+              "unit": "%"
+            },
+            {
               "metric": "cod_asymmetry",
               "score": 0.0,
               "value": 48.9249,
@@ -12986,12 +13132,7 @@
               "unit": "%"
             }
           ],
-          "missing": [
-            {
-              "metric": "gait_asymmetry",
-              "why": "no trajectory-verified pose window for this player yet"
-            }
-          ]
+          "missing": []
         },
         "repeat_effort": {
           "label": "Repeat-effort capacity",
@@ -13069,61 +13210,14 @@
           "bias": 1.0
         },
         {
-          "quality": "max_speed",
-          "label": "Maximum speed",
+          "quality": "reactive_strength",
+          "label": "Reactive strength and stiffness",
           "score": 0.0,
           "need": 100.0,
           "bias": 1.0
         }
       ],
       "protocols": [
-        {
-          "id": "max_velocity_flys",
-          "name": "Flying sprints at maximum velocity",
-          "quality": "max_speed",
-          "quality_label": "Maximum speed",
-          "why": "Top speed is trained at top speed. Nothing below 95 percent of a player's own maximum recruits the same coordination or the same tissue tolerance.",
-          "dose": "4 to 6 runs of 20 m flying, entered from a 20 to 30 m build-up, 4 to 6 min between runs",
-          "weekly": 1,
-          "block": "in-season, 72 h from the match",
-          "equipment": [
-            {
-              "id": "freelap",
-              "name": "Timing gates (Freelap)",
-              "owned": true,
-              "priority": "core"
-            }
-          ],
-          "equipment_optional": [
-            {
-              "id": "radar_stalker",
-              "name": "Speed radar (Stalker ATS)",
-              "owned": false
-            },
-            {
-              "id": "optojump",
-              "name": "Optojump (Microgate)",
-              "owned": false
-            },
-            {
-              "id": "highspeed_cam",
-              "name": "High-speed cameras (240-1000 fps)",
-              "owned": false
-            }
-          ],
-          "confirm_with": [
-            "split times",
-            "maximum speed",
-            "velocity-time curve"
-          ],
-          "progression": "hold volume, chase the split. Stop the session when a run falls below 97 percent of the day's best; beyond that point you are training fatigue, not speed.",
-          "contraindication": "not within 48 h of a match, and not without a completed hamstring eccentric screen",
-          "citation": "Haugen et al. 2019, Int J Sports Physiol Perform",
-          "days": [
-            "MD-3"
-          ],
-          "blocked_by": []
-        },
         {
           "id": "readiness_gate",
           "name": "Morning readiness gate",
@@ -13177,50 +13271,6 @@
         }
       ],
       "blocked": [
-        {
-          "id": "wicket_runs",
-          "name": "Wicket runs",
-          "quality": "max_speed",
-          "quality_label": "Maximum speed",
-          "why": "Constrains stride length and forces front-side mechanics without a coach cueing the athlete mid-sprint. Directly targets a low stride frequency with an already long stride.",
-          "dose": "5 to 8 runs over 10 to 14 wickets, spacing set from the player's own measured stride length",
-          "weekly": 1,
-          "block": "in-season",
-          "equipment": [
-            {
-              "id": "optojump",
-              "name": "Optojump (Microgate)",
-              "owned": false,
-              "priority": "core"
-            }
-          ],
-          "equipment_optional": [
-            {
-              "id": "highspeed_cam",
-              "name": "High-speed cameras (240-1000 fps)",
-              "owned": false
-            },
-            {
-              "id": "video2d",
-              "name": "2D video analysis (Dartfish / Hudl)",
-              "owned": true
-            }
-          ],
-          "confirm_with": [
-            "cadence",
-            "stride length",
-            "ground contact time"
-          ],
-          "progression": "widen spacing by 5 cm once contact time holds under target across the whole run",
-          "contraindication": null,
-          "citation": "constraints-led: Renshaw and Chow 2019, Phys Educ Sport Pedagogy",
-          "days": [
-            "MD-3"
-          ],
-          "blocked_by": [
-            "optojump"
-          ]
-        },
         {
           "id": "nordic_eccentric",
           "name": "Eccentric hamstring, measured every session",
@@ -13304,6 +13354,86 @@
           ],
           "blocked_by": [
             "vald_groinbar"
+          ]
+        },
+        {
+          "id": "pogo_stiffness",
+          "name": "Pogo hops for reactive strength",
+          "quality": "reactive_strength",
+          "quality_label": "Reactive strength and stiffness",
+          "why": "A long ground contact at top speed is a stiffness problem, and stiffness responds to short, dense, low-amplitude plyometrics far faster than to strength work.",
+          "dose": "5 x 10 pogos, contact time under 120 ms, stop the set the moment it drifts over",
+          "weekly": 3,
+          "block": "all year",
+          "equipment": [
+            {
+              "id": "optojump",
+              "name": "Optojump (Microgate)",
+              "owned": false,
+              "priority": "core"
+            }
+          ],
+          "equipment_optional": [
+            {
+              "id": "vald_forcedecks",
+              "name": "VALD ForceDecks",
+              "owned": false
+            }
+          ],
+          "confirm_with": [
+            "ground contact time",
+            "RSI",
+            "jump height"
+          ],
+          "progression": "the target is contact time, never height. Height at the cost of contact time is the wrong adaptation.",
+          "contraindication": null,
+          "citation": "Lloyd et al. 2011, J Strength Cond Res",
+          "days": [
+            "MD-4",
+            "MD-2"
+          ],
+          "blocked_by": [
+            "optojump"
+          ]
+        },
+        {
+          "id": "drop_jump_rsi",
+          "name": "Drop jumps at the individual optimal height",
+          "quality": "reactive_strength",
+          "quality_label": "Reactive strength and stiffness",
+          "why": "The drop height that maximises reactive strength index differs by 20 cm or more between players, and prescribing a squad height trains most of them at the wrong one.",
+          "dose": "find the height that maximises RSI, then 4 x 5 at that height",
+          "weekly": 2,
+          "block": "pre-season",
+          "equipment": [
+            {
+              "id": "vald_forcedecks",
+              "name": "VALD ForceDecks",
+              "owned": false,
+              "priority": "core"
+            }
+          ],
+          "equipment_optional": [
+            {
+              "id": "optojump",
+              "name": "Optojump (Microgate)",
+              "owned": false
+            }
+          ],
+          "confirm_with": [
+            "RSI-mod",
+            "concentric impulse",
+            "left-right asymmetry"
+          ],
+          "progression": "re-find the optimal height every four weeks; it moves as stiffness improves",
+          "contraindication": null,
+          "citation": "Byrne et al. 2017, J Strength Cond Res",
+          "days": [
+            "MD-4",
+            "MD-2"
+          ],
+          "blocked_by": [
+            "vald_forcedecks"
           ]
         },
         {
@@ -13459,14 +13589,7 @@
         {
           "day": "MD-3",
           "focus": "speed and cutting",
-          "items": [
-            {
-              "id": "max_velocity_flys",
-              "name": "Flying sprints at maximum velocity",
-              "quality": "max_speed",
-              "dose": "4 to 6 runs of 20 m flying, entered from a 20 to 30 m build-up, 4 to 6 min between runs"
-            }
-          ]
+          "items": []
         },
         {
           "day": "MD-2",
@@ -13526,6 +13649,16 @@
         },
         {
           "quality": "symmetry",
+          "metric": "gait_asymmetry",
+          "label": "Left-right gait asymmetry",
+          "unit": "%",
+          "current_value": 24.196,
+          "target_value": 13.598,
+          "reference_high": 3.0,
+          "change_pct": -43.8
+        },
+        {
+          "quality": "symmetry",
           "metric": "cod_asymmetry",
           "label": "Turn-side asymmetry",
           "unit": "%",
@@ -13535,30 +13668,30 @@
           "change_pct": -45.9
         },
         {
-          "quality": "max_speed",
-          "metric": "v_max",
-          "label": "Maximum speed",
-          "unit": "m/s",
-          "current_value": 6.298,
-          "target_value": 7.699,
-          "reference_high": 9.1,
-          "change_pct": 22.2
+          "quality": "reactive_strength",
+          "metric": "stride_freq",
+          "label": "Stride frequency at top speed",
+          "unit": "Hz",
+          "current_value": 3.5,
+          "target_value": 4.15,
+          "reference_high": 4.8,
+          "change_pct": 18.6
         }
       ],
       "cost": {
         "equipment_in_use": [
-          "freelap",
           "kubios",
           "polar_h10"
         ],
         "equipment_to_unlock": [
           "optojump",
           "polar_team",
+          "vald_forcedecks",
           "vald_groinbar",
           "vald_nordbord"
         ],
-        "annualised_usd": 16300,
-        "annual_per_player_eur": 600,
+        "annualised_usd": 15600,
+        "annual_per_player_eur": 574,
         "unlock_capex_usd": 23000,
         "unlock_annualised_usd": 59600,
         "usd_eur": 0.92,
@@ -13568,27 +13701,24 @@
       "monitoring": [
         "CMJ height",
         "left-right asymmetry",
-        "maximum speed",
         "rMSSD",
-        "readiness",
-        "split times",
-        "velocity-time curve"
+        "readiness"
       ],
       "caveat": [
-        "no measurable driver for: Acceleration and horizontal force, Braking capacity, Reactive strength and stiffness",
-        "scored on partial evidence: Maximum speed (3 of 4 drivers missing), Symmetry and tissue tolerance (1 of 2 drivers missing), Repeat-effort capacity (1 of 3 drivers missing), Perception and action coupling (1 of 4 drivers missing)",
+        "no measurable driver for: Acceleration and horizontal force, Braking capacity",
+        "scored on partial evidence: Reactive strength and stiffness (1 of 2 drivers missing), Repeat-effort capacity (1 of 3 drivers missing), Perception and action coupling (1 of 4 drivers missing)",
         "body mass was assumed at 78 kg; weigh the player and the force-velocity targets change",
         "all prescriptions here are a starting point for a coach, not a substitute for one"
       ],
       "uplift": {
         "value_before_eur": 103985,
-        "value_after_eur": 178403,
-        "uplift_eur": 74418,
+        "value_after_eur": 136184,
+        "uplift_eur": 32199,
         "index_before": 47.6,
-        "index_after": 66.7,
-        "program_cost_eur": 150,
-        "net_eur": 74268,
-        "roi": 496.12,
+        "index_after": 55.9,
+        "program_cost_eur": 144,
+        "net_eur": 32056,
+        "roi": 224.38,
         "moved": [
           {
             "metric": "hsr_p90",
@@ -13601,14 +13731,19 @@
             "to": 287.663
           },
           {
+            "metric": "gait_asymmetry",
+            "from": 24.196,
+            "to": 13.598
+          },
+          {
             "metric": "cod_asymmetry",
             "from": 48.925,
             "to": 26.462
           },
           {
-            "metric": "v_max",
-            "from": 6.298,
-            "to": 7.699
+            "metric": "stride_freq",
+            "from": 3.5,
+            "to": 4.15
           }
         ],
         "caveat": "assumes every prescribed block reaches its stated target and nothing else about the player changes"
@@ -16291,15 +16426,15 @@
           "missing": [
             {
               "metric": "stride_freq",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "only 28 usable skeletons in the best window; 40 needed"
             },
             {
               "metric": "stride_len",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "only 28 usable skeletons in the best window; 40 needed"
             },
             {
               "metric": "trunk_lean_max",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "only 28 usable skeletons in the best window; 40 needed"
             }
           ]
         },
@@ -16326,7 +16461,7 @@
             },
             {
               "metric": "trunk_lean_accel",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "only 28 usable skeletons in the best window; 40 needed"
             }
           ]
         },
@@ -16384,11 +16519,11 @@
           "missing": [
             {
               "metric": "contact_ratio",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "25 fps cannot resolve ground contact"
             },
             {
               "metric": "stride_freq",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "only 28 usable skeletons in the best window; 40 needed"
             }
           ]
         },
@@ -16407,7 +16542,7 @@
           "missing": [
             {
               "metric": "gait_asymmetry",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "only 28 usable skeletons in the best window; 40 needed"
             }
           ]
         },
@@ -19362,15 +19497,15 @@
           "missing": [
             {
               "metric": "stride_freq",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "only 19 usable skeletons in the best window; 40 needed"
             },
             {
               "metric": "stride_len",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "only 19 usable skeletons in the best window; 40 needed"
             },
             {
               "metric": "trunk_lean_max",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "only 19 usable skeletons in the best window; 40 needed"
             }
           ]
         },
@@ -19397,7 +19532,7 @@
             },
             {
               "metric": "trunk_lean_accel",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "only 19 usable skeletons in the best window; 40 needed"
             }
           ]
         },
@@ -19455,11 +19590,11 @@
           "missing": [
             {
               "metric": "contact_ratio",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "25 fps cannot resolve ground contact"
             },
             {
               "metric": "stride_freq",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "only 19 usable skeletons in the best window; 40 needed"
             }
           ]
         },
@@ -19478,7 +19613,7 @@
           "missing": [
             {
               "metric": "gait_asymmetry",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "only 19 usable skeletons in the best window; 40 needed"
             }
           ]
         },
@@ -21874,15 +22009,15 @@
           "missing": [
             {
               "metric": "stride_freq",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "only 14 usable skeletons in the best window; 40 needed"
             },
             {
               "metric": "stride_len",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "only 14 usable skeletons in the best window; 40 needed"
             },
             {
               "metric": "trunk_lean_max",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "only 14 usable skeletons in the best window; 40 needed"
             }
           ]
         },
@@ -21909,7 +22044,7 @@
             },
             {
               "metric": "trunk_lean_accel",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "only 14 usable skeletons in the best window; 40 needed"
             }
           ]
         },
@@ -21967,11 +22102,11 @@
           "missing": [
             {
               "metric": "contact_ratio",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "25 fps cannot resolve ground contact"
             },
             {
               "metric": "stride_freq",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "only 14 usable skeletons in the best window; 40 needed"
             }
           ]
         },
@@ -21990,7 +22125,7 @@
           "missing": [
             {
               "metric": "gait_asymmetry",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "only 14 usable skeletons in the best window; 40 needed"
             }
           ]
         },
@@ -27594,7 +27729,7 @@
       "qualities": {
         "max_speed": {
           "label": "Maximum speed",
-          "score": 11.6,
+          "score": 23.8,
           "drivers": [
             {
               "metric": "v_max",
@@ -27602,22 +27737,30 @@
               "value": 7.1952,
               "label": "Maximum speed",
               "unit": "m/s"
-            }
-          ],
-          "missing": [
+            },
             {
               "metric": "stride_freq",
-              "why": "no trajectory-verified pose window for this player yet"
+              "score": 63.8,
+              "value": 4.5,
+              "label": "Stride frequency at top speed",
+              "unit": "Hz"
             },
             {
               "metric": "stride_len",
-              "why": "no trajectory-verified pose window for this player yet"
+              "score": 0.0,
+              "value": 1.5989,
+              "label": "Stride length at top speed",
+              "unit": "m"
             },
             {
               "metric": "trunk_lean_max",
-              "why": "no trajectory-verified pose window for this player yet"
+              "score": 19.8,
+              "value": 14.0343,
+              "label": "Trunk lean at top speed",
+              "unit": "deg"
             }
-          ]
+          ],
+          "missing": []
         },
         "acceleration": {
           "label": "Acceleration and horizontal force",
@@ -27642,7 +27785,7 @@
             },
             {
               "metric": "trunk_lean_accel",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "the verified window rides the run, not its first strides"
             }
           ]
         },
@@ -27695,23 +27838,34 @@
         },
         "reactive_strength": {
           "label": "Reactive strength and stiffness",
-          "score": null,
-          "drivers": [],
+          "score": 63.8,
+          "drivers": [
+            {
+              "metric": "stride_freq",
+              "score": 63.8,
+              "value": 4.5,
+              "label": "Stride frequency at top speed",
+              "unit": "Hz"
+            }
+          ],
           "missing": [
             {
               "metric": "contact_ratio",
-              "why": "no trajectory-verified pose window for this player yet"
-            },
-            {
-              "metric": "stride_freq",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "25 fps cannot resolve ground contact"
             }
           ]
         },
         "symmetry": {
           "label": "Symmetry and tissue tolerance",
-          "score": 62.4,
+          "score": 49.5,
           "drivers": [
+            {
+              "metric": "gait_asymmetry",
+              "score": 36.6,
+              "value": 9.867,
+              "label": "Left-right gait asymmetry",
+              "unit": "%"
+            },
             {
               "metric": "cod_asymmetry",
               "score": 62.4,
@@ -27720,12 +27874,7 @@
               "unit": "%"
             }
           ],
-          "missing": [
-            {
-              "metric": "gait_asymmetry",
-              "why": "no trajectory-verified pose window for this player yet"
-            }
-          ]
+          "missing": []
         },
         "repeat_effort": {
           "label": "Repeat-effort capacity",
@@ -27791,22 +27940,22 @@
         {
           "quality": "max_speed",
           "label": "Maximum speed",
-          "score": 11.6,
-          "need": 114.9,
+          "score": 23.8,
+          "need": 99.1,
           "bias": 1.3
+        },
+        {
+          "quality": "symmetry",
+          "label": "Symmetry and tissue tolerance",
+          "score": 49.5,
+          "need": 50.5,
+          "bias": 1.0
         },
         {
           "quality": "perception_action",
           "label": "Perception and action coupling",
           "score": 62.1,
           "need": 37.9,
-          "bias": 1.0
-        },
-        {
-          "quality": "symmetry",
-          "label": "Symmetry and tissue tolerance",
-          "score": 62.4,
-          "need": 37.6,
           "bias": 1.0
         }
       ],
@@ -28290,6 +28439,56 @@
           "change_pct": 13.2
         },
         {
+          "quality": "max_speed",
+          "metric": "stride_freq",
+          "label": "Stride frequency at top speed",
+          "unit": "Hz",
+          "current_value": 4.5,
+          "target_value": 4.65,
+          "reference_high": 4.8,
+          "change_pct": 3.3
+        },
+        {
+          "quality": "max_speed",
+          "metric": "stride_len",
+          "label": "Stride length at top speed",
+          "unit": "m",
+          "current_value": 1.599,
+          "target_value": 1.999,
+          "reference_high": 2.4,
+          "change_pct": 25.1
+        },
+        {
+          "quality": "max_speed",
+          "metric": "trunk_lean_max",
+          "label": "Trunk lean at top speed",
+          "unit": "deg",
+          "current_value": 14.034,
+          "target_value": 9.017,
+          "reference_high": 4.0,
+          "change_pct": -35.7
+        },
+        {
+          "quality": "symmetry",
+          "metric": "gait_asymmetry",
+          "label": "Left-right gait asymmetry",
+          "unit": "%",
+          "current_value": 9.867,
+          "target_value": 6.434,
+          "reference_high": 3.0,
+          "change_pct": -34.8
+        },
+        {
+          "quality": "symmetry",
+          "metric": "cod_asymmetry",
+          "label": "Turn-side asymmetry",
+          "unit": "%",
+          "current_value": 9.528,
+          "target_value": 6.764,
+          "reference_high": 4.0,
+          "change_pct": -29.0
+        },
+        {
           "quality": "perception_action",
           "metric": "nn_dist_mean",
           "label": "Mean distance to nearest opponent",
@@ -28308,16 +28507,6 @@
           "target_value": 339.914,
           "reference_high": 360.0,
           "change_pct": 6.3
-        },
-        {
-          "quality": "symmetry",
-          "metric": "cod_asymmetry",
-          "label": "Turn-side asymmetry",
-          "unit": "%",
-          "current_value": 9.528,
-          "target_value": 6.764,
-          "reference_high": 4.0,
-          "change_pct": -29.0
         }
       ],
       "cost": {
@@ -28356,25 +28545,50 @@
       ],
       "caveat": [
         "profile confidence is medium: 30 min of one match; ceilings pool upward with more footage",
-        "no measurable driver for: Acceleration and horizontal force, Braking capacity, Reactive strength and stiffness",
-        "scored on partial evidence: Maximum speed (3 of 4 drivers missing), Symmetry and tissue tolerance (1 of 2 drivers missing), Repeat-effort capacity (1 of 3 drivers missing), Perception and action coupling (1 of 4 drivers missing)",
+        "no measurable driver for: Acceleration and horizontal force, Braking capacity",
+        "scored on partial evidence: Reactive strength and stiffness (1 of 2 drivers missing), Repeat-effort capacity (1 of 3 drivers missing), Perception and action coupling (1 of 4 drivers missing)",
         "body mass was assumed at 78 kg; weigh the player and the force-velocity targets change",
         "all prescriptions here are a starting point for a coach, not a substitute for one"
       ],
       "uplift": {
-        "value_before_eur": 273007,
-        "value_after_eur": 381610,
-        "uplift_eur": 108603,
+        "value_before_eur": 263289,
+        "value_after_eur": 375016,
+        "uplift_eur": 111727,
         "index_before": 64.1,
         "index_after": 77.2,
         "program_cost_eur": 151,
-        "net_eur": 108452,
-        "roi": 720.42,
+        "net_eur": 111576,
+        "roi": 741.14,
         "moved": [
           {
             "metric": "v_max",
             "from": 7.195,
             "to": 8.148
+          },
+          {
+            "metric": "stride_freq",
+            "from": 4.5,
+            "to": 4.65
+          },
+          {
+            "metric": "stride_len",
+            "from": 1.599,
+            "to": 1.999
+          },
+          {
+            "metric": "trunk_lean_max",
+            "from": 14.034,
+            "to": 9.017
+          },
+          {
+            "metric": "gait_asymmetry",
+            "from": 9.867,
+            "to": 6.434
+          },
+          {
+            "metric": "cod_asymmetry",
+            "from": 9.528,
+            "to": 6.764
           },
           {
             "metric": "nn_dist_mean",
@@ -28385,11 +28599,6 @@
             "metric": "cod_count_p90",
             "from": 319.827,
             "to": 339.914
-          },
-          {
-            "metric": "cod_asymmetry",
-            "from": 9.528,
-            "to": 6.764
           }
         ],
         "caveat": "assumes every prescribed block reaches its stated target and nothing else about the player changes"
@@ -29175,7 +29384,7 @@
       "qualities": {
         "max_speed": {
           "label": "Maximum speed",
-          "score": 0.0,
+          "score": 39.8,
           "drivers": [
             {
               "metric": "v_max",
@@ -29183,22 +29392,30 @@
               "value": 6.6764,
               "label": "Maximum speed",
               "unit": "m/s"
-            }
-          ],
-          "missing": [
+            },
             {
               "metric": "stride_freq",
-              "why": "no trajectory-verified pose window for this player yet"
+              "score": 100.0,
+              "value": 5.0,
+              "label": "Stride frequency at top speed",
+              "unit": "Hz"
             },
             {
               "metric": "stride_len",
-              "why": "no trajectory-verified pose window for this player yet"
+              "score": 0.0,
+              "value": 1.3353,
+              "label": "Stride length at top speed",
+              "unit": "m"
             },
             {
               "metric": "trunk_lean_max",
-              "why": "no trajectory-verified pose window for this player yet"
+              "score": 59.2,
+              "value": 8.3929,
+              "label": "Trunk lean at top speed",
+              "unit": "deg"
             }
-          ]
+          ],
+          "missing": []
         },
         "acceleration": {
           "label": "Acceleration and horizontal force",
@@ -29223,7 +29440,7 @@
             },
             {
               "metric": "trunk_lean_accel",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "the verified window rides the run, not its first strides"
             }
           ]
         },
@@ -29276,16 +29493,20 @@
         },
         "reactive_strength": {
           "label": "Reactive strength and stiffness",
-          "score": null,
-          "drivers": [],
+          "score": 100.0,
+          "drivers": [
+            {
+              "metric": "stride_freq",
+              "score": 100.0,
+              "value": 5.0,
+              "label": "Stride frequency at top speed",
+              "unit": "Hz"
+            }
+          ],
           "missing": [
             {
               "metric": "contact_ratio",
-              "why": "no trajectory-verified pose window for this player yet"
-            },
-            {
-              "metric": "stride_freq",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "25 fps cannot resolve ground contact"
             }
           ]
         },
@@ -29294,6 +29515,13 @@
           "score": 0.0,
           "drivers": [
             {
+              "metric": "gait_asymmetry",
+              "score": 0.0,
+              "value": 21.6843,
+              "label": "Left-right gait asymmetry",
+              "unit": "%"
+            },
+            {
               "metric": "cod_asymmetry",
               "score": 0.0,
               "value": 59.9177,
@@ -29301,12 +29529,7 @@
               "unit": "%"
             }
           ],
-          "missing": [
-            {
-              "metric": "gait_asymmetry",
-              "why": "no trajectory-verified pose window for this player yet"
-            }
-          ]
+          "missing": []
         },
         "repeat_effort": {
           "label": "Repeat-effort capacity",
@@ -29377,17 +29600,17 @@
           "bias": 1.0
         },
         {
-          "quality": "max_speed",
-          "label": "Maximum speed",
-          "score": 0.0,
-          "need": 100.0,
-          "bias": 1.0
-        },
-        {
           "quality": "repeat_effort",
           "label": "Repeat-effort capacity",
           "score": 31.3,
           "need": 68.7,
+          "bias": 1.0
+        },
+        {
+          "quality": "max_speed",
+          "label": "Maximum speed",
+          "score": 39.8,
+          "need": 60.2,
           "bias": 1.0
         }
       ],
@@ -29821,6 +30044,16 @@
       "targets": [
         {
           "quality": "symmetry",
+          "metric": "gait_asymmetry",
+          "label": "Left-right gait asymmetry",
+          "unit": "%",
+          "current_value": 21.684,
+          "target_value": 12.342,
+          "reference_high": 3.0,
+          "change_pct": -43.1
+        },
+        {
+          "quality": "symmetry",
           "metric": "cod_asymmetry",
           "label": "Turn-side asymmetry",
           "unit": "%",
@@ -29828,16 +30061,6 @@
           "target_value": 31.959,
           "reference_high": 4.0,
           "change_pct": -46.7
-        },
-        {
-          "quality": "max_speed",
-          "metric": "v_max",
-          "label": "Maximum speed",
-          "unit": "m/s",
-          "current_value": 6.676,
-          "target_value": 7.888,
-          "reference_high": 9.1,
-          "change_pct": 18.2
         },
         {
           "quality": "repeat_effort",
@@ -29858,6 +30081,36 @@
           "target_value": 320.312,
           "reference_high": 520,
           "change_pct": 165.5
+        },
+        {
+          "quality": "max_speed",
+          "metric": "v_max",
+          "label": "Maximum speed",
+          "unit": "m/s",
+          "current_value": 6.676,
+          "target_value": 7.888,
+          "reference_high": 9.1,
+          "change_pct": 18.2
+        },
+        {
+          "quality": "max_speed",
+          "metric": "stride_len",
+          "label": "Stride length at top speed",
+          "unit": "m",
+          "current_value": 1.335,
+          "target_value": 1.868,
+          "reference_high": 2.4,
+          "change_pct": 39.9
+        },
+        {
+          "quality": "max_speed",
+          "metric": "trunk_lean_max",
+          "label": "Trunk lean at top speed",
+          "unit": "deg",
+          "current_value": 8.393,
+          "target_value": 6.196,
+          "reference_high": 4.0,
+          "change_pct": -26.2
         }
       ],
       "cost": {
@@ -29891,30 +30144,30 @@
       ],
       "caveat": [
         "profile confidence is medium: 47 min of one match; ceilings pool upward with more footage",
-        "no measurable driver for: Acceleration and horizontal force, Braking capacity, Reactive strength and stiffness",
-        "scored on partial evidence: Maximum speed (3 of 4 drivers missing), Symmetry and tissue tolerance (1 of 2 drivers missing), Repeat-effort capacity (1 of 3 drivers missing), Perception and action coupling (1 of 4 drivers missing)",
+        "no measurable driver for: Acceleration and horizontal force, Braking capacity",
+        "scored on partial evidence: Reactive strength and stiffness (1 of 2 drivers missing), Repeat-effort capacity (1 of 3 drivers missing), Perception and action coupling (1 of 4 drivers missing)",
         "body mass was assumed at 78 kg; weigh the player and the force-velocity targets change",
         "all prescriptions here are a starting point for a coach, not a substitute for one"
       ],
       "uplift": {
         "value_before_eur": 98394,
-        "value_after_eur": 167207,
-        "uplift_eur": 68813,
+        "value_after_eur": 172056,
+        "uplift_eur": 73662,
         "index_before": 50.9,
         "index_after": 70.9,
         "program_cost_eur": 150,
-        "net_eur": 68663,
-        "roi": 458.75,
+        "net_eur": 73512,
+        "roi": 491.08,
         "moved": [
+          {
+            "metric": "gait_asymmetry",
+            "from": 21.684,
+            "to": 12.342
+          },
           {
             "metric": "cod_asymmetry",
             "from": 59.918,
             "to": 31.959
-          },
-          {
-            "metric": "v_max",
-            "from": 6.676,
-            "to": 7.888
           },
           {
             "metric": "hsr_p90",
@@ -29925,6 +30178,21 @@
             "metric": "sprint_p90",
             "from": 120.625,
             "to": 320.312
+          },
+          {
+            "metric": "v_max",
+            "from": 6.676,
+            "to": 7.888
+          },
+          {
+            "metric": "stride_len",
+            "from": 1.335,
+            "to": 1.868
+          },
+          {
+            "metric": "trunk_lean_max",
+            "from": 8.393,
+            "to": 6.196
           }
         ],
         "caveat": "assumes every prescribed block reaches its stated target and nothing else about the player changes"
@@ -31478,7 +31746,7 @@
       "qualities": {
         "max_speed": {
           "label": "Maximum speed",
-          "score": 0.0,
+          "score": 29.8,
           "drivers": [
             {
               "metric": "v_max",
@@ -31486,22 +31754,30 @@
               "value": 6.6594,
               "label": "Maximum speed",
               "unit": "m/s"
-            }
-          ],
-          "missing": [
+            },
             {
               "metric": "stride_freq",
-              "why": "no trajectory-verified pose window for this player yet"
+              "score": 100.0,
+              "value": 5.5,
+              "label": "Stride frequency at top speed",
+              "unit": "Hz"
             },
             {
               "metric": "stride_len",
-              "why": "no trajectory-verified pose window for this player yet"
+              "score": 0.0,
+              "value": 1.2108,
+              "label": "Stride length at top speed",
+              "unit": "m"
             },
             {
               "metric": "trunk_lean_max",
-              "why": "no trajectory-verified pose window for this player yet"
+              "score": 19.1,
+              "value": 14.1265,
+              "label": "Trunk lean at top speed",
+              "unit": "deg"
             }
-          ]
+          ],
+          "missing": []
         },
         "acceleration": {
           "label": "Acceleration and horizontal force",
@@ -31526,7 +31802,7 @@
             },
             {
               "metric": "trunk_lean_accel",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "the verified window rides the run, not its first strides"
             }
           ]
         },
@@ -31579,23 +31855,34 @@
         },
         "reactive_strength": {
           "label": "Reactive strength and stiffness",
-          "score": null,
-          "drivers": [],
+          "score": 100.0,
+          "drivers": [
+            {
+              "metric": "stride_freq",
+              "score": 100.0,
+              "value": 5.5,
+              "label": "Stride frequency at top speed",
+              "unit": "Hz"
+            }
+          ],
           "missing": [
             {
               "metric": "contact_ratio",
-              "why": "no trajectory-verified pose window for this player yet"
-            },
-            {
-              "metric": "stride_freq",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "25 fps cannot resolve ground contact"
             }
           ]
         },
         "symmetry": {
           "label": "Symmetry and tissue tolerance",
-          "score": 100.0,
+          "score": 56.7,
           "drivers": [
+            {
+              "metric": "gait_asymmetry",
+              "score": 13.5,
+              "value": 12.8363,
+              "label": "Left-right gait asymmetry",
+              "unit": "%"
+            },
             {
               "metric": "cod_asymmetry",
               "score": 100.0,
@@ -31604,12 +31891,7 @@
               "unit": "%"
             }
           ],
-          "missing": [
-            {
-              "metric": "gait_asymmetry",
-              "why": "no trajectory-verified pose window for this player yet"
-            }
-          ]
+          "missing": []
         },
         "repeat_effort": {
           "label": "Repeat-effort capacity",
@@ -31673,13 +31955,6 @@
       },
       "priorities": [
         {
-          "quality": "max_speed",
-          "label": "Maximum speed",
-          "score": 0.0,
-          "need": 100.0,
-          "bias": 1.0
-        },
-        {
           "quality": "repeat_effort",
           "label": "Repeat-effort capacity",
           "score": 19.6,
@@ -31687,11 +31962,18 @@
           "bias": 1.0
         },
         {
-          "quality": "perception_action",
-          "label": "Perception and action coupling",
-          "score": 68.8,
-          "need": 37.4,
-          "bias": 1.2
+          "quality": "max_speed",
+          "label": "Maximum speed",
+          "score": 29.8,
+          "need": 70.2,
+          "bias": 1.0
+        },
+        {
+          "quality": "symmetry",
+          "label": "Symmetry and tissue tolerance",
+          "score": 56.7,
+          "need": 43.3,
+          "bias": 1.0
         }
       ],
       "protocols": [
@@ -31739,50 +32021,6 @@
           "citation": "Haugen et al. 2019, Int J Sports Physiol Perform",
           "days": [
             "MD-3"
-          ],
-          "blocked_by": []
-        },
-        {
-          "id": "strobe_scanning",
-          "name": "Stroboscopic possession games",
-          "quality": "perception_action",
-          "quality_label": "Perception and action coupling",
-          "why": "Degrading the visual sample forces earlier scanning and a longer look-ahead, which is the habit that creates the space the tracking data shows this player is not creating.",
-          "dose": "2 x 8 min rondo or possession game in strobe eyewear, level raised as errors fall",
-          "weekly": 2,
-          "block": "in-season",
-          "equipment": [
-            {
-              "id": "strobe",
-              "name": "Stroboscopic training (Senaptec Strobe)",
-              "owned": true,
-              "priority": "core"
-            }
-          ],
-          "equipment_optional": [
-            {
-              "id": "eyetracking",
-              "name": "Eye tracking / Quiet Eye (Tobii / Pupil Labs)",
-              "owned": false
-            },
-            {
-              "id": "skillcorner",
-              "name": "Optical game tracking (SkillCorner / TrackMan)",
-              "owned": false
-            }
-          ],
-          "confirm_with": [
-            "fixations",
-            "gaze location",
-            "off-ball runs"
-          ],
-          "progression": "raise the occlusion level only when turnover rate matches the non-strobe game",
-          "contraindication": null,
-          "citation": "Wilkins and Appelbaum 2020, Int Rev Sport Exerc Psychol",
-          "days": [
-            "MD-2",
-            "MD-1",
-            "MD+1"
           ],
           "blocked_by": []
         },
@@ -32074,97 +32312,6 @@
           "blocked_by": [
             "polar_team"
           ]
-        },
-        {
-          "id": "neurotracker_load",
-          "name": "3D multiple-object tracking under load",
-          "quality": "perception_action",
-          "quality_label": "Perception and action coupling",
-          "why": "The affordances a player can act on are bounded by what they can track while running. Training the perceptual side while the body is under load is the part that transfers.",
-          "dose": "3 x 6 min sessions, one of them immediately after a conditioning block",
-          "weekly": 2,
-          "block": "all year",
-          "equipment": [
-            {
-              "id": "neurotracker",
-              "name": "3D perceptual tracking (NeuroTracker)",
-              "owned": false,
-              "priority": "differentiator"
-            }
-          ],
-          "equipment_optional": [
-            {
-              "id": "senaptec_station",
-              "name": "Senaptec Sensory Station",
-              "owned": false
-            },
-            {
-              "id": "eyetracking",
-              "name": "Eye tracking / Quiet Eye (Tobii / Pupil Labs)",
-              "owned": false
-            }
-          ],
-          "confirm_with": [
-            "3D-MOT speed threshold",
-            "Quiet Eye duration"
-          ],
-          "progression": "the speed threshold is the score; hold sessions short and frequent",
-          "contraindication": null,
-          "citation": "Romeas, Guldner and Faubert 2016, Psychol Sport Exerc",
-          "days": [
-            "MD-2",
-            "MD-1",
-            "MD+1"
-          ],
-          "blocked_by": [
-            "neurotracker"
-          ]
-        },
-        {
-          "id": "vr_anticipation",
-          "name": "Sport-specific anticipation in VR",
-          "quality": "perception_action",
-          "quality_label": "Perception and action coupling",
-          "why": "Reads the pattern rather than the ball. It is the only way to give a defender two hundred repetitions of the same cue in a week without two hundred sprints.",
-          "dose": "3 x 15 min per week, scenarios chosen from the situations the player loses in the footage",
-          "weekly": 3,
-          "block": "all year",
-          "equipment": [
-            {
-              "id": "rezzil",
-              "name": "Sport-specific VR (Rezzil / WIN Reality)",
-              "owned": false,
-              "priority": "differentiator"
-            }
-          ],
-          "equipment_optional": [
-            {
-              "id": "eyetracking",
-              "name": "Eye tracking / Quiet Eye (Tobii / Pupil Labs)",
-              "owned": false
-            },
-            {
-              "id": "senaptec_station",
-              "name": "Senaptec Sensory Station",
-              "owned": false
-            }
-          ],
-          "confirm_with": [
-            "anticipation",
-            "pattern recognition",
-            "decision quality"
-          ],
-          "progression": "scenario difficulty follows decision accuracy, not time in the headset",
-          "contraindication": null,
-          "citation": "Gray 2017, Front Psychol",
-          "days": [
-            "MD-2",
-            "MD-1",
-            "MD+1"
-          ],
-          "blocked_by": [
-            "rezzil"
-          ]
         }
       ],
       "week": [
@@ -32226,12 +32373,6 @@
           "focus": "short, sharp, reactive",
           "items": [
             {
-              "id": "strobe_scanning",
-              "name": "Stroboscopic possession games",
-              "quality": "perception_action",
-              "dose": "2 x 8 min rondo or possession game in strobe eyewear, level raised as errors fall"
-            },
-            {
               "id": "readiness_gate",
               "name": "Morning readiness gate",
               "quality": "symmetry",
@@ -32254,14 +32395,7 @@
         {
           "day": "MD-1",
           "focus": "primer",
-          "items": [
-            {
-              "id": "strobe_scanning",
-              "name": "Stroboscopic possession games",
-              "quality": "perception_action",
-              "dose": "2 x 8 min rondo or possession game in strobe eyewear, level raised as errors fall"
-            }
-          ]
+          "items": []
         },
         {
           "day": "MD",
@@ -32270,16 +32404,6 @@
         }
       ],
       "targets": [
-        {
-          "quality": "max_speed",
-          "metric": "v_max",
-          "label": "Maximum speed",
-          "unit": "m/s",
-          "current_value": 6.659,
-          "target_value": 7.88,
-          "reference_high": 9.1,
-          "change_pct": 18.3
-        },
         {
           "quality": "repeat_effort",
           "metric": "hsr_p90",
@@ -32301,56 +32425,70 @@
           "change_pct": 236.6
         },
         {
-          "quality": "perception_action",
-          "metric": "nn_dist_mean",
-          "label": "Mean distance to nearest opponent",
-          "unit": "m",
-          "current_value": 7.148,
-          "target_value": 8.074,
-          "reference_high": 9.0,
-          "change_pct": 13.0
+          "quality": "max_speed",
+          "metric": "v_max",
+          "label": "Maximum speed",
+          "unit": "m/s",
+          "current_value": 6.659,
+          "target_value": 7.88,
+          "reference_high": 9.1,
+          "change_pct": 18.3
         },
         {
-          "quality": "perception_action",
-          "metric": "cod_count_p90",
-          "label": "Turns per 90",
-          "unit": "count",
-          "current_value": 237.363,
-          "target_value": 298.681,
-          "reference_high": 360.0,
-          "change_pct": 25.8
+          "quality": "max_speed",
+          "metric": "stride_len",
+          "label": "Stride length at top speed",
+          "unit": "m",
+          "current_value": 1.211,
+          "target_value": 1.805,
+          "reference_high": 2.4,
+          "change_pct": 49.1
+        },
+        {
+          "quality": "max_speed",
+          "metric": "trunk_lean_max",
+          "label": "Trunk lean at top speed",
+          "unit": "deg",
+          "current_value": 14.127,
+          "target_value": 9.063,
+          "reference_high": 4.0,
+          "change_pct": -35.8
+        },
+        {
+          "quality": "symmetry",
+          "metric": "gait_asymmetry",
+          "label": "Left-right gait asymmetry",
+          "unit": "%",
+          "current_value": 12.836,
+          "target_value": 7.918,
+          "reference_high": 3.0,
+          "change_pct": -38.3
         }
       ],
       "cost": {
         "equipment_in_use": [
           "freelap",
           "kubios",
-          "polar_h10",
-          "strobe"
+          "polar_h10"
         ],
         "equipment_to_unlock": [
-          "neurotracker",
           "optojump",
           "polar_team",
-          "rezzil",
           "vald_groinbar",
           "vald_nordbord"
         ],
-        "annualised_usd": 16390,
-        "annual_per_player_eur": 603,
-        "unlock_capex_usd": 41000,
-        "unlock_annualised_usd": 63200,
+        "annualised_usd": 16300,
+        "annual_per_player_eur": 600,
+        "unlock_capex_usd": 23000,
+        "unlock_annualised_usd": 59600,
         "usd_eur": 0.92,
         "squad_size": 25,
         "note": "lab cost is shared across the squad; import duty and VAT of roughly 20-30 percent are not included, per the equipment menu"
       },
       "monitoring": [
         "CMJ height",
-        "fixations",
-        "gaze location",
         "left-right asymmetry",
         "maximum speed",
-        "off-ball runs",
         "rMSSD",
         "readiness",
         "split times",
@@ -32358,26 +32496,21 @@
       ],
       "caveat": [
         "profile confidence is medium: 36 min of one match; ceilings pool upward with more footage",
-        "no measurable driver for: Acceleration and horizontal force, Braking capacity, Reactive strength and stiffness",
-        "scored on partial evidence: Maximum speed (3 of 4 drivers missing), Symmetry and tissue tolerance (1 of 2 drivers missing), Repeat-effort capacity (1 of 3 drivers missing), Perception and action coupling (1 of 4 drivers missing)",
+        "no measurable driver for: Acceleration and horizontal force, Braking capacity",
+        "scored on partial evidence: Reactive strength and stiffness (1 of 2 drivers missing), Repeat-effort capacity (1 of 3 drivers missing), Perception and action coupling (1 of 4 drivers missing)",
         "body mass was assumed at 78 kg; weigh the player and the force-velocity targets change",
         "all prescriptions here are a starting point for a coach, not a substitute for one"
       ],
       "uplift": {
-        "value_before_eur": 117454,
-        "value_after_eur": 213955,
-        "uplift_eur": 96501,
+        "value_before_eur": 104740,
+        "value_after_eur": 201064,
+        "uplift_eur": 96324,
         "index_before": 47.5,
         "index_after": 69.1,
-        "program_cost_eur": 151,
-        "net_eur": 96350,
-        "roi": 640.14,
+        "program_cost_eur": 150,
+        "net_eur": 96174,
+        "roi": 642.16,
         "moved": [
-          {
-            "metric": "v_max",
-            "from": 6.659,
-            "to": 7.88
-          },
           {
             "metric": "hsr_p90",
             "from": 633.356,
@@ -32389,14 +32522,24 @@
             "to": 305.361
           },
           {
-            "metric": "nn_dist_mean",
-            "from": 7.148,
-            "to": 8.074
+            "metric": "v_max",
+            "from": 6.659,
+            "to": 7.88
           },
           {
-            "metric": "cod_count_p90",
-            "from": 237.363,
-            "to": 298.681
+            "metric": "stride_len",
+            "from": 1.211,
+            "to": 1.805
+          },
+          {
+            "metric": "trunk_lean_max",
+            "from": 14.127,
+            "to": 9.063
+          },
+          {
+            "metric": "gait_asymmetry",
+            "from": 12.836,
+            "to": 7.918
           }
         ],
         "caveat": "assumes every prescribed block reaches its stated target and nothing else about the player changes"
@@ -32415,7 +32558,7 @@
       "qualities": {
         "max_speed": {
           "label": "Maximum speed",
-          "score": 0.0,
+          "score": 12.2,
           "drivers": [
             {
               "metric": "v_max",
@@ -32423,22 +32566,30 @@
               "value": 6.3978,
               "label": "Maximum speed",
               "unit": "m/s"
-            }
-          ],
-          "missing": [
+            },
             {
               "metric": "stride_freq",
-              "why": "no trajectory-verified pose window for this player yet"
+              "score": 0.0,
+              "value": 3.5,
+              "label": "Stride frequency at top speed",
+              "unit": "Hz"
             },
             {
               "metric": "stride_len",
-              "why": "no trajectory-verified pose window for this player yet"
+              "score": 9.9,
+              "value": 1.8279,
+              "label": "Stride length at top speed",
+              "unit": "m"
             },
             {
               "metric": "trunk_lean_max",
-              "why": "no trajectory-verified pose window for this player yet"
+              "score": 38.8,
+              "value": 11.3145,
+              "label": "Trunk lean at top speed",
+              "unit": "deg"
             }
-          ]
+          ],
+          "missing": []
         },
         "acceleration": {
           "label": "Acceleration and horizontal force",
@@ -32463,7 +32614,7 @@
             },
             {
               "metric": "trunk_lean_accel",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "the verified window rides the run, not its first strides"
             }
           ]
         },
@@ -32516,16 +32667,20 @@
         },
         "reactive_strength": {
           "label": "Reactive strength and stiffness",
-          "score": null,
-          "drivers": [],
+          "score": 0.0,
+          "drivers": [
+            {
+              "metric": "stride_freq",
+              "score": 0.0,
+              "value": 3.5,
+              "label": "Stride frequency at top speed",
+              "unit": "Hz"
+            }
+          ],
           "missing": [
             {
               "metric": "contact_ratio",
-              "why": "no trajectory-verified pose window for this player yet"
-            },
-            {
-              "metric": "stride_freq",
-              "why": "no trajectory-verified pose window for this player yet"
+              "why": "25 fps cannot resolve ground contact"
             }
           ]
         },
@@ -32534,6 +32689,13 @@
           "score": 0.0,
           "drivers": [
             {
+              "metric": "gait_asymmetry",
+              "score": 0.0,
+              "value": 27.7347,
+              "label": "Left-right gait asymmetry",
+              "unit": "%"
+            },
+            {
               "metric": "cod_asymmetry",
               "score": 0.0,
               "value": 52.62,
@@ -32541,12 +32703,7 @@
               "unit": "%"
             }
           ],
-          "missing": [
-            {
-              "metric": "gait_asymmetry",
-              "why": "no trajectory-verified pose window for this player yet"
-            }
-          ]
+          "missing": []
         },
         "repeat_effort": {
           "label": "Repeat-effort capacity",
@@ -32624,61 +32781,14 @@
           "bias": 1.0
         },
         {
-          "quality": "max_speed",
-          "label": "Maximum speed",
+          "quality": "reactive_strength",
+          "label": "Reactive strength and stiffness",
           "score": 0.0,
           "need": 100.0,
           "bias": 1.0
         }
       ],
       "protocols": [
-        {
-          "id": "max_velocity_flys",
-          "name": "Flying sprints at maximum velocity",
-          "quality": "max_speed",
-          "quality_label": "Maximum speed",
-          "why": "Top speed is trained at top speed. Nothing below 95 percent of a player's own maximum recruits the same coordination or the same tissue tolerance.",
-          "dose": "4 to 6 runs of 20 m flying, entered from a 20 to 30 m build-up, 4 to 6 min between runs",
-          "weekly": 1,
-          "block": "in-season, 72 h from the match",
-          "equipment": [
-            {
-              "id": "freelap",
-              "name": "Timing gates (Freelap)",
-              "owned": true,
-              "priority": "core"
-            }
-          ],
-          "equipment_optional": [
-            {
-              "id": "radar_stalker",
-              "name": "Speed radar (Stalker ATS)",
-              "owned": false
-            },
-            {
-              "id": "optojump",
-              "name": "Optojump (Microgate)",
-              "owned": false
-            },
-            {
-              "id": "highspeed_cam",
-              "name": "High-speed cameras (240-1000 fps)",
-              "owned": false
-            }
-          ],
-          "confirm_with": [
-            "split times",
-            "maximum speed",
-            "velocity-time curve"
-          ],
-          "progression": "hold volume, chase the split. Stop the session when a run falls below 97 percent of the day's best; beyond that point you are training fatigue, not speed.",
-          "contraindication": "not within 48 h of a match, and not without a completed hamstring eccentric screen",
-          "citation": "Haugen et al. 2019, Int J Sports Physiol Perform",
-          "days": [
-            "MD-3"
-          ],
-          "blocked_by": []
-        },
         {
           "id": "readiness_gate",
           "name": "Morning readiness gate",
@@ -32732,50 +32842,6 @@
         }
       ],
       "blocked": [
-        {
-          "id": "wicket_runs",
-          "name": "Wicket runs",
-          "quality": "max_speed",
-          "quality_label": "Maximum speed",
-          "why": "Constrains stride length and forces front-side mechanics without a coach cueing the athlete mid-sprint. Directly targets a low stride frequency with an already long stride.",
-          "dose": "5 to 8 runs over 10 to 14 wickets, spacing set from the player's own measured stride length",
-          "weekly": 1,
-          "block": "in-season",
-          "equipment": [
-            {
-              "id": "optojump",
-              "name": "Optojump (Microgate)",
-              "owned": false,
-              "priority": "core"
-            }
-          ],
-          "equipment_optional": [
-            {
-              "id": "highspeed_cam",
-              "name": "High-speed cameras (240-1000 fps)",
-              "owned": false
-            },
-            {
-              "id": "video2d",
-              "name": "2D video analysis (Dartfish / Hudl)",
-              "owned": true
-            }
-          ],
-          "confirm_with": [
-            "cadence",
-            "stride length",
-            "ground contact time"
-          ],
-          "progression": "widen spacing by 5 cm once contact time holds under target across the whole run",
-          "contraindication": null,
-          "citation": "constraints-led: Renshaw and Chow 2019, Phys Educ Sport Pedagogy",
-          "days": [
-            "MD-3"
-          ],
-          "blocked_by": [
-            "optojump"
-          ]
-        },
         {
           "id": "nordic_eccentric",
           "name": "Eccentric hamstring, measured every session",
@@ -32859,6 +32925,86 @@
           ],
           "blocked_by": [
             "vald_groinbar"
+          ]
+        },
+        {
+          "id": "pogo_stiffness",
+          "name": "Pogo hops for reactive strength",
+          "quality": "reactive_strength",
+          "quality_label": "Reactive strength and stiffness",
+          "why": "A long ground contact at top speed is a stiffness problem, and stiffness responds to short, dense, low-amplitude plyometrics far faster than to strength work.",
+          "dose": "5 x 10 pogos, contact time under 120 ms, stop the set the moment it drifts over",
+          "weekly": 3,
+          "block": "all year",
+          "equipment": [
+            {
+              "id": "optojump",
+              "name": "Optojump (Microgate)",
+              "owned": false,
+              "priority": "core"
+            }
+          ],
+          "equipment_optional": [
+            {
+              "id": "vald_forcedecks",
+              "name": "VALD ForceDecks",
+              "owned": false
+            }
+          ],
+          "confirm_with": [
+            "ground contact time",
+            "RSI",
+            "jump height"
+          ],
+          "progression": "the target is contact time, never height. Height at the cost of contact time is the wrong adaptation.",
+          "contraindication": null,
+          "citation": "Lloyd et al. 2011, J Strength Cond Res",
+          "days": [
+            "MD-4",
+            "MD-2"
+          ],
+          "blocked_by": [
+            "optojump"
+          ]
+        },
+        {
+          "id": "drop_jump_rsi",
+          "name": "Drop jumps at the individual optimal height",
+          "quality": "reactive_strength",
+          "quality_label": "Reactive strength and stiffness",
+          "why": "The drop height that maximises reactive strength index differs by 20 cm or more between players, and prescribing a squad height trains most of them at the wrong one.",
+          "dose": "find the height that maximises RSI, then 4 x 5 at that height",
+          "weekly": 2,
+          "block": "pre-season",
+          "equipment": [
+            {
+              "id": "vald_forcedecks",
+              "name": "VALD ForceDecks",
+              "owned": false,
+              "priority": "core"
+            }
+          ],
+          "equipment_optional": [
+            {
+              "id": "optojump",
+              "name": "Optojump (Microgate)",
+              "owned": false
+            }
+          ],
+          "confirm_with": [
+            "RSI-mod",
+            "concentric impulse",
+            "left-right asymmetry"
+          ],
+          "progression": "re-find the optimal height every four weeks; it moves as stiffness improves",
+          "contraindication": null,
+          "citation": "Byrne et al. 2017, J Strength Cond Res",
+          "days": [
+            "MD-4",
+            "MD-2"
+          ],
+          "blocked_by": [
+            "vald_forcedecks"
           ]
         },
         {
@@ -33014,14 +33160,7 @@
         {
           "day": "MD-3",
           "focus": "speed and cutting",
-          "items": [
-            {
-              "id": "max_velocity_flys",
-              "name": "Flying sprints at maximum velocity",
-              "quality": "max_speed",
-              "dose": "4 to 6 runs of 20 m flying, entered from a 20 to 30 m build-up, 4 to 6 min between runs"
-            }
-          ]
+          "items": []
         },
         {
           "day": "MD-2",
@@ -33081,6 +33220,16 @@
         },
         {
           "quality": "symmetry",
+          "metric": "gait_asymmetry",
+          "label": "Left-right gait asymmetry",
+          "unit": "%",
+          "current_value": 27.735,
+          "target_value": 15.367,
+          "reference_high": 3.0,
+          "change_pct": -44.6
+        },
+        {
+          "quality": "symmetry",
           "metric": "cod_asymmetry",
           "label": "Turn-side asymmetry",
           "unit": "%",
@@ -33090,30 +33239,30 @@
           "change_pct": -46.2
         },
         {
-          "quality": "max_speed",
-          "metric": "v_max",
-          "label": "Maximum speed",
-          "unit": "m/s",
-          "current_value": 6.398,
-          "target_value": 7.749,
-          "reference_high": 9.1,
-          "change_pct": 21.1
+          "quality": "reactive_strength",
+          "metric": "stride_freq",
+          "label": "Stride frequency at top speed",
+          "unit": "Hz",
+          "current_value": 3.5,
+          "target_value": 4.15,
+          "reference_high": 4.8,
+          "change_pct": 18.6
         }
       ],
       "cost": {
         "equipment_in_use": [
-          "freelap",
           "kubios",
           "polar_h10"
         ],
         "equipment_to_unlock": [
           "optojump",
           "polar_team",
+          "vald_forcedecks",
           "vald_groinbar",
           "vald_nordbord"
         ],
-        "annualised_usd": 16300,
-        "annual_per_player_eur": 600,
+        "annualised_usd": 15600,
+        "annual_per_player_eur": 574,
         "unlock_capex_usd": 23000,
         "unlock_annualised_usd": 59600,
         "usd_eur": 0.92,
@@ -33123,27 +33272,24 @@
       "monitoring": [
         "CMJ height",
         "left-right asymmetry",
-        "maximum speed",
         "rMSSD",
-        "readiness",
-        "split times",
-        "velocity-time curve"
+        "readiness"
       ],
       "caveat": [
-        "no measurable driver for: Acceleration and horizontal force, Braking capacity, Reactive strength and stiffness",
-        "scored on partial evidence: Maximum speed (3 of 4 drivers missing), Symmetry and tissue tolerance (1 of 2 drivers missing), Repeat-effort capacity (1 of 3 drivers missing), Perception and action coupling (1 of 4 drivers missing)",
+        "no measurable driver for: Acceleration and horizontal force, Braking capacity",
+        "scored on partial evidence: Reactive strength and stiffness (1 of 2 drivers missing), Repeat-effort capacity (1 of 3 drivers missing), Perception and action coupling (1 of 4 drivers missing)",
         "body mass was assumed at 78 kg; weigh the player and the force-velocity targets change",
         "all prescriptions here are a starting point for a coach, not a substitute for one"
       ],
       "uplift": {
         "value_before_eur": 103636,
-        "value_after_eur": 180978,
-        "uplift_eur": 77342,
+        "value_after_eur": 134096,
+        "uplift_eur": 30460,
         "index_before": 47.5,
-        "index_after": 67.3,
-        "program_cost_eur": 150,
-        "net_eur": 77192,
-        "roi": 515.61,
+        "index_after": 55.8,
+        "program_cost_eur": 144,
+        "net_eur": 30316,
+        "roi": 212.26,
         "moved": [
           {
             "metric": "hsr_p90",
@@ -33156,14 +33302,19 @@
             "to": 289.064
           },
           {
+            "metric": "gait_asymmetry",
+            "from": 27.735,
+            "to": 15.367
+          },
+          {
             "metric": "cod_asymmetry",
             "from": 52.62,
             "to": 28.31
           },
           {
-            "metric": "v_max",
-            "from": 6.398,
-            "to": 7.749
+            "metric": "stride_freq",
+            "from": 3.5,
+            "to": 4.15
           }
         ],
         "caveat": "assumes every prescribed block reaches its stated target and nothing else about the player changes"

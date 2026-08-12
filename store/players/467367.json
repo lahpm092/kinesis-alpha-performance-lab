@@ -11,13 +11,18 @@
   "label": "Tsukuba B"
  },
  "side": "home",
- "portrait": null,
- "portrait_why": "no camera window passed trajectory verification",
+ "portrait": "media/portraits/467367.png",
+ "portrait_why": null,
  "identity": {
   "method": "Bepro team sheet shipped with the dataset",
   "name_source": "team sheet",
   "note": null,
-  "verification": null
+  "verification": {
+   "windows": 4,
+   "median_err_px": 33.8,
+   "hit_rate": 0.84,
+   "delta_s": -92.0
+  }
  },
  "observed_minutes": 61.0,
  "minutes_by_half": {

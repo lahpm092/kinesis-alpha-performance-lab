@@ -17,7 +17,12 @@
   "method": "Bepro team sheet shipped with the dataset",
   "name_source": "team sheet",
   "note": null,
-  "verification": null
+  "verification": {
+   "windows": 2,
+   "median_err_px": 24.0,
+   "hit_rate": 0.873,
+   "delta_s": -91.1
+  }
  },
  "observed_minutes": 61.0,
  "minutes_by_half": {

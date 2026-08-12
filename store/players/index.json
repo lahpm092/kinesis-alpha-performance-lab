@@ -26,8 +26,8 @@
   "minutes": 69.0,
   "v_max": 6.5769,
   "distance_p90": 13813.7487,
-  "portrait": null,
-  "published": 15
+  "portrait": "media/portraits/467249.png",
+  "published": 23
  },
  {
   "id": "467256",
@@ -41,8 +41,8 @@
   "minutes": 69.0,
   "v_max": 6.2793,
   "distance_p90": 11793.9672,
-  "portrait": null,
-  "published": 15
+  "portrait": "media/portraits/467256.png",
+  "published": 23
  },
  {
   "id": "467258",
@@ -56,8 +56,8 @@
   "minutes": 69.0,
   "v_max": 6.2981,
   "distance_p90": 14194.3646,
-  "portrait": null,
-  "published": 15
+  "portrait": "media/portraits/467258.png",
+  "published": 23
  },
  {
   "id": "467247",
@@ -101,7 +101,7 @@
   "minutes": 61.0,
   "v_max": 6.637,
   "distance_p90": 12957.591,
-  "portrait": null,
+  "portrait": "media/portraits/467327.png",
   "published": 15
  },
  {
@@ -116,7 +116,7 @@
   "minutes": 61.0,
   "v_max": 6.5015,
   "distance_p90": 12854.4261,
-  "portrait": null,
+  "portrait": "media/portraits/467351.png",
   "published": 15
  },
  {
@@ -131,7 +131,7 @@
   "minutes": 61.0,
   "v_max": 6.1675,
   "distance_p90": 14039.1801,
-  "portrait": null,
+  "portrait": "media/portraits/467367.png",
   "published": 15
  },
  {
@@ -146,8 +146,8 @@
   "minutes": 60.9,
   "v_max": 6.3978,
   "distance_p90": 14011.155,
-  "portrait": null,
-  "published": 15
+  "portrait": "media/portraits/467372.png",
+  "published": 22
  },
  {
   "id": "467353",
@@ -161,8 +161,8 @@
   "minutes": 46.9,
   "v_max": 6.6764,
   "distance_p90": 12719.1643,
-  "portrait": null,
-  "published": 15
+  "portrait": "media/portraits/467353.png",
+  "published": 23
  },
  {
   "id": "467239",
@@ -176,7 +176,7 @@
   "minutes": 45.0,
   "v_max": 6.2838,
   "distance_p90": 11003.1364,
-  "portrait": null,
+  "portrait": "media/portraits/467239.png",
   "published": 15
  },
  {
@@ -191,7 +191,7 @@
   "minutes": 45.0,
   "v_max": 6.6661,
   "distance_p90": 13483.8505,
-  "portrait": null,
+  "portrait": "media/portraits/467244.png",
   "published": 15
  },
  {
@@ -236,7 +236,7 @@
   "minutes": 45.0,
   "v_max": 6.3944,
   "distance_p90": 12345.7864,
-  "portrait": null,
+  "portrait": "media/portraits/467257.png",
   "published": 15
  },
  {
@@ -251,7 +251,7 @@
   "minutes": 45.0,
   "v_max": 6.4379,
   "distance_p90": 12212.9149,
-  "portrait": null,
+  "portrait": "media/portraits/467260.png",
   "published": 15
  },
  {
@@ -266,7 +266,7 @@
   "minutes": 45.0,
   "v_max": 7.4577,
   "distance_p90": 12218.0122,
-  "portrait": null,
+  "portrait": "media/portraits/467331.png",
   "published": 15
  },
  {
@@ -281,7 +281,7 @@
   "minutes": 45.0,
   "v_max": 7.3933,
   "distance_p90": 12547.0842,
-  "portrait": null,
+  "portrait": "media/portraits/467337.png",
   "published": 15
  },
  {
@@ -326,7 +326,7 @@
   "minutes": 45.0,
   "v_max": 6.0071,
   "distance_p90": 11051.3139,
-  "portrait": null,
+  "portrait": "media/portraits/467469.png",
   "published": 15
  },
  {
@@ -341,8 +341,8 @@
   "minutes": 44.9,
   "v_max": 7.2561,
   "distance_p90": 12864.2741,
-  "portrait": null,
-  "published": 15
+  "portrait": "media/portraits/467238.png",
+  "published": 23
  },
  {
   "id": "467241",
@@ -386,8 +386,8 @@
   "minutes": 44.9,
   "v_max": 6.2866,
   "distance_p90": 12088.5513,
-  "portrait": null,
-  "published": 15
+  "portrait": "media/portraits/467251.png",
+  "published": 23
  },
  {
   "id": "467259",
@@ -416,7 +416,7 @@
   "minutes": 44.9,
   "v_max": 6.539,
   "distance_p90": 13213.3781,
-  "portrait": null,
+  "portrait": "media/portraits/467262.png",
   "published": 15
  },
  {
@@ -491,8 +491,8 @@
   "minutes": 36.4,
   "v_max": 6.6594,
   "distance_p90": 12694.8872,
-  "portrait": null,
-  "published": 15
+  "portrait": "media/portraits/467369.png",
+  "published": 23
  },
  {
   "id": "467350",
@@ -506,8 +506,8 @@
   "minutes": 30.1,
   "v_max": 7.1952,
   "distance_p90": 13630.718,
-  "portrait": null,
-  "published": 15
+  "portrait": "media/portraits/467350.png",
+  "published": 23
  },
  {
   "id": "467318",

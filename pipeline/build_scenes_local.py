@@ -113,6 +113,20 @@ def main():
             if cdur < 8:
                 continue
             name = f"scene_{src['half']}_L{src['name']}_{c}"
+            if (OUTS / f"{name}.json").exists():
+                continue
+            mt0_probe = vt0 + delta_p
+            n_in_band = 0
+            for q, (t, xy) in tracks.items():
+                m = (t >= mt0_probe - 2) & (t <= mt0_probe + cdur + 2)
+                if m.sum() < 40:
+                    continue
+                py = bw.to_img(xy[m][::10])
+                if Y_EVAL[0] < float(np.median(py[:, 1])) < Y_EVAL[1]:
+                    n_in_band += 1
+            if n_in_band == 0:
+                print(f"{name}: no tracked players in band, skipped", flush=True)
+                continue
             dest = OUTV / f"{name}.mp4"
             if not dest.exists():
                 i0 = int((vt0 - src["video_t0"]) * src["fps"])
@@ -150,11 +164,16 @@ def main():
                     continue
                 sel = xy[m]
                 tm = t[m]
-                v_all = np.linalg.norm(np.gradient(sel, tm, axis=0), axis=1)
+                from scipy.signal import butter, filtfilt
+                if len(tm) > 40:
+                    b_, a_ = butter(4, 1.5 / 12.5, "low")
+                    vf = np.linalg.norm(np.gradient(filtfilt(b_, a_, sel, axis=0), tm, axis=0), axis=1)
+                else:
+                    vf = np.zeros(1)
                 w = {"half": src["half"], "k": f"L{src['name']}_{c}", "kind": "scene-local",
                      "fps": src["fps"],
                      "run": {"half": src["half"], "t0": round(mt0, 2), "t1": round(mt0 + cdur, 2),
-                             "v_peak": round(float(np.nanmax(v_all)), 2)},
+                             "v_peak": round(float(np.nanmax(vf)), 2)},
                      "clip": dest.name, "rect": list(BAND), "vt0": round(vt0, 2),
                      "frames": nframes, "delta": round(delta, 2),
                      "median_err_px": round(med, 1), "hit_rate": round(hitrate, 3),

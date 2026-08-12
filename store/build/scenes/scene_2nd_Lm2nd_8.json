@@ -1,0 +1,139 @@
+{
+ "name": "scene_2nd_Lm2nd_8",
+ "vt0": 176.0,
+ "fps": 12.5,
+ "players": {
+  "467239": {
+   "median_err_px": 228.4,
+   "hit_rate": 0.06,
+   "verified": false,
+   "n_boxes": 0
+  },
+  "467244": {
+   "median_err_px": 125.1,
+   "hit_rate": 0.22,
+   "verified": false,
+   "n_boxes": 0
+  },
+  "467246": {
+   "median_err_px": 168.5,
+   "hit_rate": 0.09,
+   "verified": false,
+   "n_boxes": 0
+  },
+  "467247": {
+   "median_err_px": 30.9,
+   "hit_rate": 0.85,
+   "verified": true,
+   "n_boxes": 129
+  },
+  "467248": {
+   "median_err_px": 98.0,
+   "hit_rate": 0.1,
+   "verified": false,
+   "n_boxes": 0
+  },
+  "467249": {
+   "median_err_px": 80.3,
+   "hit_rate": 0.38,
+   "verified": false,
+   "n_boxes": 0
+  },
+  "467252": {
+   "median_err_px": 66.0,
+   "hit_rate": 0.53,
+   "verified": false,
+   "n_boxes": 0
+  },
+  "467256": {
+   "median_err_px": 51.8,
+   "hit_rate": 0.6,
+   "verified": true,
+   "n_boxes": 112
+  },
+  "467257": {
+   "median_err_px": 252.1,
+   "hit_rate": 0.04,
+   "verified": false,
+   "n_boxes": 0
+  },
+  "467258": {
+   "median_err_px": 97.1,
+   "hit_rate": 0.32,
+   "verified": false,
+   "n_boxes": 0
+  },
+  "467260": {
+   "median_err_px": 77.7,
+   "hit_rate": 0.36,
+   "verified": false,
+   "n_boxes": 0
+  },
+  "467324": {
+   "median_err_px": 206.7,
+   "hit_rate": 0.04,
+   "verified": false,
+   "n_boxes": 0
+  },
+  "467327": {
+   "median_err_px": 106.5,
+   "hit_rate": 0.29,
+   "verified": false,
+   "n_boxes": 0
+  },
+  "467331": {
+   "median_err_px": 254.2,
+   "hit_rate": 0.17,
+   "verified": false,
+   "n_boxes": 0
+  },
+  "467337": {
+   "median_err_px": 65.1,
+   "hit_rate": 0.51,
+   "verified": false,
+   "n_boxes": 0
+  },
+  "467349": {
+   "median_err_px": 312.4,
+   "hit_rate": 0.02,
+   "verified": false,
+   "n_boxes": 0
+  },
+  "467351": {
+   "median_err_px": 79.8,
+   "hit_rate": 0.38,
+   "verified": false,
+   "n_boxes": 0
+  },
+  "467353": {
+   "median_err_px": 258.1,
+   "hit_rate": 0.04,
+   "verified": false,
+   "n_boxes": 0
+  },
+  "467367": {
+   "median_err_px": 61.6,
+   "hit_rate": 0.55,
+   "verified": false,
+   "n_boxes": 0
+  },
+  "467372": {
+   "median_err_px": 112.1,
+   "hit_rate": 0.3,
+   "verified": false,
+   "n_boxes": 0
+  },
+  "467468": {
+   "median_err_px": 95.2,
+   "hit_rate": 0.33,
+   "verified": false,
+   "n_boxes": 0
+  },
+  "467469": {
+   "median_err_px": 256.1,
+   "hit_rate": 0.04,
+   "verified": false,
+   "n_boxes": 0
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "pid": "467247",
+ "windows": [],
+ "metrics": {
+  "contact_ratio": {
+   "v": null,
+   "u": "%",
+   "p": "derived",
+   "n": "25 fps cannot resolve ground contact"
+  },
+  "knee_valgus_cod": {
+   "v": null,
+   "u": "deg",
+   "p": "measured",
+   "n": "frontal-plane angles need a second camera axis"
+  },
+  "plant_shin_angle": {
+   "v": null,
+   "u": "deg",
+   "p": "measured",
+   "n": "frontal-plane angles need a second camera axis"
+  },
+  "stride_freq": {
+   "v": null,
+   "u": "Hz",
+   "p": "measured",
+   "n": "only 8 usable skeletons in the best window; 40 needed"
+  },
+  "stride_len": {
+   "v": null,
+   "u": "m",
+   "p": "derived",
+   "n": "only 8 usable skeletons in the best window; 40 needed"
+  },
+  "trunk_lean_accel": {
+   "v": null,
+   "u": "deg",
+   "p": "measured",
+   "n": "only 8 usable skeletons in the best window; 40 needed"
+  },
+  "trunk_lean_max": {
+   "v": null,
+   "u": "deg",
+   "p": "measured",
+   "n": "only 8 usable skeletons in the best window; 40 needed"
+  },
+  "knee_flex_swing": {
+   "v": null,
+   "u": "deg",
+   "p": "measured",
+   "n": "only 8 usable skeletons in the best window; 40 needed"
+  },
+  "knee_ext_vel": {
+   "v": null,
+   "u": "deg/s",
+   "p": "measured",
+   "n": "only 8 usable skeletons in the best window; 40 needed"
+  },
+  "hip_ext_vel": {
+   "v": null,
+   "u": "deg/s",
+   "p": "measured",
+   "n": "only 8 usable skeletons in the best window; 40 needed"
+  },
+  "hip_rom": {
+   "v": null,
+   "u": "deg",
+   "p": "measured",
+   "n": "only 8 usable skeletons in the best window; 40 needed"
+  },
+  "gait_asymmetry": {
+   "v": null,
+   "u": "%",
+   "p": "derived",
+   "n": "only 8 usable skeletons in the best window; 40 needed"
+  }
+ },
+ "strips": null,
+ "note": "pose attempted and refused: only 8 usable skeletons in the best window; 40 needed"
+}

@@ -232,7 +232,7 @@ main { max-width: var(--maxw); margin: 0 auto; padding: clamp(26px, 4vh, 48px) v
 }
 .pcard .ph::after { content: ""; position: absolute; inset: 0; pointer-events: none;
   background: radial-gradient(120% 90% at 50% 40%, transparent 55%, rgba(0,0,0,0.35)); }
-.pcard .ph img { width: auto; height: 92%; object-fit: contain;
+.pcard .ph img { width: auto; height: 92%; max-width: 94%; object-fit: contain;
   filter: sepia(0.35) saturate(0.85) contrast(1.03);
   image-rendering: auto; }
 .pcard .ph .noimg {
@@ -275,7 +275,7 @@ main { max-width: var(--maxw); margin: 0 auto; padding: clamp(26px, 4vh, 48px) v
 }
 .plate::after { content: ""; position: absolute; inset: 0; pointer-events: none;
   background: radial-gradient(120% 90% at 50% 40%, transparent 55%, rgba(0,0,0,0.38)); }
-.plate img { height: 94%; width: auto; object-fit: contain; filter: sepia(0.35) saturate(0.85) contrast(1.03); }
+.plate img { height: 94%; width: auto; max-width: 94%; object-fit: contain; filter: sepia(0.35) saturate(0.85) contrast(1.03); }
 .plate .slug {
   position: absolute; right: 10px; bottom: 8px; z-index: 2;
   font-family: var(--mono); font-variant-numeric: tabular-nums;
