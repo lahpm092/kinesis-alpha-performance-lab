@@ -22,7 +22,20 @@
    "median_err_px": 22.8,
    "hit_rate": 0.845,
    "delta_s": -90.6
+  },
+  "shirt_check": {
+   "verdict": "inconclusive",
+   "sheet_reads": 0,
+   "digit_reads": 1,
+   "frames_checked": 127,
+   "rival": null
   }
+ },
+ "photo": {
+  "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/19014/67412997764363aa3b3e6e.jpg",
+  "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+  "matched_by": "kanji name 釆山 匠 next to photo",
+  "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
  },
  "observed_minutes": 45.05,
  "minutes_by_half": {
@@ -3518,8 +3531,66 @@
   "note": "Official archived roster confirms the rare surname reading ウネヤマ タクミ and position GK. His individual profile page (id 16055) was never archived; targeted searches found no other coverage.",
   "method": "name+club web search; identity from the dataset team sheet, never from images"
  },
+ "analytics_api": {
+  "api": "transfermarkt.com (website + ceapi JSON)",
+  "matched_name": " / Takumi Uneyama",
+  "confidence_reason": "Exact kanji native name on Transfermarkt profile matches roster name_ja, and the profile sits inside the Transfermarkt \"Tsukuba Univ.\" (club id 10711) squad — name+club context match. TM: entered Tsukuba 2020-04-01 and moved to Kamakura International FC on 2024-04-13 (free) — exactly matching the roster note that he was a 4th-year GK in 2023 who graduated March 2024. Net-new fact: he kept playing after graduation.",
+  "source_urls": [
+   "https://www.transfermarkt.com/takumi-uneyama/profil/spieler/1021116",
+   "https://www.transfermarkt.com/ceapi/transferHistory/list/1021116",
+   "https://www.transfermarkt.com/tsukuba-univ-/kader/verein/10711/saison_id/2023/plus/1"
+  ],
+  "facts": {
+   "birth_date": {
+    "value": "21/09/2001 (dd/mm/yyyy)",
+    "url": "https://www.transfermarkt.com/takumi-uneyama/profil/spieler/1021116"
+   },
+   "height": {
+    "value": "1,77 m",
+    "url": "https://www.transfermarkt.com/takumi-uneyama/profil/spieler/1021116"
+   },
+   "current_club_tm": {
+    "value": "Kamakura International FC",
+    "url": "https://www.transfermarkt.com/takumi-uneyama/profil/spieler/1021116"
+   },
+   "name_native_tm": {
+    "value": "釆山 匠",
+    "url": "https://www.transfermarkt.com/takumi-uneyama/profil/spieler/1021116"
+   },
+   "transfer_history": {
+    "value": [
+     {
+      "date": "2024-04-13",
+      "from": "Tsukuba Univ.",
+      "to": "Kamakura Int FC",
+      "fee": "free transfer",
+      "marketValue": "-"
+     },
+     {
+      "date": "2020-04-01",
+      "from": "High School (J)",
+      "to": "Tsukuba Univ.",
+      "fee": "free transfer",
+      "marketValue": "-"
+     }
+    ],
+    "url": "https://www.transfermarkt.com/ceapi/transferHistory/list/1021116"
+   },
+   "market_value": {
+    "value": "none assigned (typical for Japanese university players)",
+    "url": "https://www.transfermarkt.com/takumi-uneyama/profil/spieler/1021116"
+   },
+   "transfermarkt_id": {
+    "value": "1021116",
+    "url": "https://www.transfermarkt.com/takumi-uneyama/profil/spieler/1021116"
+   }
+  }
+ },
  "biomech_strips": null,
  "pose_windows": [],
+ "biomech_source": null,
+ "biomech_compare": null,
+ "ground_plane": null,
  "confidence": {
   "level": "medium",
   "minutes": 45.05,

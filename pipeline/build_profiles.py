@@ -45,7 +45,19 @@ def main():
 
         M = dict(kin["metrics"])
 
-        bio = maybe(BUILD / "biomech" / f"{pid}.json")
+        # prefer the SAM 3D Body pass; fall back to the RTMPose 2D pass
+        bio3 = maybe(BUILD / "biomech3d" / f"{pid}.json")
+        bio2 = maybe(BUILD / "biomech" / f"{pid}.json")
+        bio = None
+        if bio3 and bio3.get("strips"):
+            bio = bio3
+        elif bio2 and bio2.get("strips"):
+            bio = bio2
+        else:
+            bio = bio3 or bio2
+        biomech_source = bio.get("source") if bio else None
+        biomech_compare = bio3.get("compare_2d") if bio3 else None
+        ground_plane = bio3.get("ground_plane") if bio3 else None
         if bio and bio.get("metrics"):
             M.update(bio["metrics"])
             strips = bio.get("strips")
@@ -60,6 +72,11 @@ def main():
         wins = maybe(BUILD / "windows" / f"{pid}.json")
         portrait = None
         portrait_why = "no camera window passed trajectory verification"
+        num_pre = maybe(BUILD / "numbers" / f"{pid}.json")
+        if num_pre and num_pre.get("window_flags"):
+            portrait_why = ("the trajectory-verified window failed the shirt-number "
+                            "identity check (a different number is legible on the back) "
+                            "and is quarantined")
         pfile = STORE / "media" / "portraits" / f"{pid}.png"
         if pfile.exists():
             portrait = f"media/portraits/{pid}.png"
@@ -74,6 +91,30 @@ def main():
 
         ev = maybe(BUILD / "events" / f"{pid}.json")
         pub = maybe(BUILD / "public" / f"{pid}.json")
+
+        # shirt-number OCR evidence (never renames; evidence only)
+        num = maybe(BUILD / "numbers" / f"{pid}.json")
+        shirt_check = None
+        if num:
+            shirt_check = {"verdict": num["verdict"], "sheet_reads": num["sheet_reads"],
+                           "digit_reads": num["n_digit_reads"],
+                           "frames_checked": num["frames_checked"],
+                           "rival": num.get("rival")}
+
+        # archived roster photo (matched by printed name text, never by face)
+        photos = maybe(BUILD / "photos" / "roster_photos.json") or {}
+        ph = photos.get(pid)
+        photo = None
+        if ph and ph.get("photo_url"):
+            photo = {"url": ph["photo_url"], "page_url": ph.get("page_url"),
+                     "matched_by": ph.get("matched_by"),
+                     "source": "official club roster (tsukubashukyu.com), Wayback snapshot"}
+
+        # free analytics-API record
+        apis = maybe(BUILD / "public" / "api_enrichment.json") or {}
+        api_rec = apis.get("players", {}).get(pid) if isinstance(apis, dict) else None
+        if api_rec and api_rec.get("not_found"):
+            api_rec = {"not_found": True, "queried": api_rec.get("queried")}
 
         bands = {k: schema.band(k, m.get("v")) for k, m in M.items()}
         bands = {k: b for k, b in bands.items() if b}
@@ -93,15 +134,19 @@ def main():
                 "name_source": "team sheet" if name else None,
                 "note": None if name else "this substitute is not on the published team sheet; known only by shirt number",
                 "verification": verification,
+                "shirt_check": shirt_check,
             },
+            "photo": photo,
             "observed_minutes": minutes,
             "minutes_by_half": kin["minutes_by_half"],
             "halves_observed": kin["halves_observed"],
             "metrics": M, "bands": bands,
             "zones_m": kin["zones_m"], "heat": kin["heat"], "avg_pos": kin["avg_pos"],
             "top_runs": kin["top_runs"], "speed_series": kin["speed_series"],
-            "events": ev, "public": pub,
+            "events": ev, "public": pub, "analytics_api": api_rec,
             "biomech_strips": strips, "pose_windows": windows,
+            "biomech_source": biomech_source, "biomech_compare": biomech_compare,
+            "ground_plane": ground_plane,
             "confidence": {"level": conf, "minutes": minutes,
                            "why": f"{minutes:.0f} min of one match; ceilings pool upward with more footage"},
             "coverage": {"published": published, "total": len(M)},
@@ -114,6 +159,7 @@ def main():
             "minutes": round(minutes, 1),
             "v_max": (M["v_max"]["v"]), "distance_p90": M["distance_p90"]["v"],
             "portrait": portrait, "published": published,
+            "photo": photo["url"] if photo else None,
         })
     index.sort(key=lambda r: -r["minutes"])
     json.dump(index, open(STORE / "players" / "index.json", "w"), indent=1, ensure_ascii=False)

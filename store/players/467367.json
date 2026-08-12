@@ -22,7 +22,24 @@
    "median_err_px": 33.8,
    "hit_rate": 0.84,
    "delta_s": -92.0
+  },
+  "shirt_check": {
+   "verdict": "inconclusive",
+   "sheet_reads": 0,
+   "digit_reads": 2,
+   "frames_checked": 130,
+   "rival": {
+    "s": "1",
+    "n": 1,
+    "w": 0.5
+   }
   }
+ },
+ "photo": {
+  "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/user/22332/108354617642ea2635f9bb.jpg",
+  "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+  "matched_by": "kanji name 木元 亨輔 next to photo",
+  "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
  },
  "observed_minutes": 61.0,
  "minutes_by_half": {
@@ -4612,8 +4629,21 @@
   "note": "Identity from the official club profile page; kana キモト キョウスケ matches.",
   "method": "name+club web search; identity from the dataset team sheet, never from images"
  },
+ "analytics_api": {
+  "not_found": true,
+  "queried": [
+   "wikidata-sparql: ja label \"木元亨輔\" / \"木元 亨輔\" (occupation footballer)",
+   "ja.wikipedia REST summary: 木元亨輔",
+   "thesportsdb searchplayers: Kyosuke Kimoto",
+   "transfermarkt-api.fly.dev /players/search/Kyosuke Kimoto (endpoint returned 500)",
+   "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Kyosuke Kimoto\")"
+  ]
+ },
  "biomech_strips": null,
  "pose_windows": [],
+ "biomech_source": null,
+ "biomech_compare": null,
+ "ground_plane": null,
  "confidence": {
   "level": "high",
   "minutes": 61.0,

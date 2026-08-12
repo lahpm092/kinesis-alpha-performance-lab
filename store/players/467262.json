@@ -22,7 +22,20 @@
    "median_err_px": 10.9,
    "hit_rate": 0.926,
    "delta_s": 10.1
+  },
+  "shirt_check": {
+   "verdict": "inconclusive",
+   "sheet_reads": 0,
+   "digit_reads": 6,
+   "frames_checked": 130,
+   "rival": null
   }
+ },
+ "photo": {
+  "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/22143/1529486939642f7a90ce96b.jpg",
+  "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+  "matched_by": "kanji name 津田 蒼太 next to photo",
+  "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
  },
  "observed_minutes": 44.92,
  "minutes_by_half": {
@@ -3638,8 +3651,21 @@
   "note": "High school named only as 'local combined middle-high school' in the blog, so previous_team stays null.",
   "method": "name+club web search; identity from the dataset team sheet, never from images"
  },
+ "analytics_api": {
+  "not_found": true,
+  "queried": [
+   "wikidata-sparql: ja label \"津田蒼太\" / \"津田 蒼太\" (occupation footballer)",
+   "ja.wikipedia REST summary: 津田蒼太",
+   "thesportsdb searchplayers: Sota Tsuda",
+   "transfermarkt-api.fly.dev /players/search/Sota Tsuda (endpoint returned 500)",
+   "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Sota Tsuda\")"
+  ]
+ },
  "biomech_strips": null,
  "pose_windows": [],
+ "biomech_source": null,
+ "biomech_compare": null,
+ "ground_plane": null,
  "confidence": {
   "level": "medium",
   "minutes": 44.92,

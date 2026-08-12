@@ -119,21 +119,38 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     report = {}
     only = set(sys.argv[1].split(",")) if len(sys.argv) > 1 else None
+    roster = json.load(open(ROOT / "store" / "roster.json"))
+    shirts = {str(e.get("shirt")) for e in roster.values() if e.get("shirt")}
     for wf in sorted(WIN.glob("4*.json")):
         pid = wf.stem
         if only and pid not in only:
             continue
         if (OUT / f"{pid}.png").exists():
             continue
-        wins = [w for w in json.load(open(wf))["windows"] if w.get("verified") and w.get("boxes")]
+        sheet = str(roster.get(pid, {}).get("shirt"))
+        nf = ROOT / "store" / "build" / "numbers" / f"{pid}.json"
+        banned, reads_map = set(), {}
+        if nf.exists():
+            num = json.load(open(nf))
+            banned = {x["clip"] for x in num.get("window_flags", [])}
+            for r in num.get("reads", []):
+                reads_map[(r["clip"], r["i"])] = r["s"]
+        wins = [w for w in json.load(open(wf))["windows"]
+                if w.get("verified") and w.get("boxes") and w["clip"] not in banned]
         if not wins:
             continue
-        # every candidate frame from every verified window, biggest boxes first
+        # every candidate frame from every verified window; a frame whose crop
+        # OCR-read a DIFFERENT rostered number is the wrong body - drop it; a
+        # frame that read the sheet number is identity-certain - put it first
         cands = []
         for w in wins:
             for b in w["boxes"]:
+                tag = reads_map.get((w["clip"], b["i"]))
+                if tag and tag != sheet and tag in shirts:
+                    continue
                 x0, y0, x1, y1 = b["box"]
-                cands.append((w, b, (y1 - y0) * b["score"]))
+                score = (y1 - y0) * b["score"] * (40.0 if tag == sheet else 1.0)
+                cands.append((w, b, score))
         cands.sort(key=lambda c: -c[2])
         picked = []
         seen_i = set()

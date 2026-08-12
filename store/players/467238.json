@@ -22,7 +22,20 @@
    "median_err_px": 41.3,
    "hit_rate": 0.794,
    "delta_s": 10.0
+  },
+  "shirt_check": {
+   "verdict": "illegible",
+   "sheet_reads": 0,
+   "digit_reads": 1,
+   "frames_checked": 130,
+   "rival": null
   }
+ },
+ "photo": {
+  "url": "https://web.archive.org/web/20250427055346im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/user/25316/68018941668019725d1da1.jpg",
+  "page_url": "https://web.archive.org/web/20250427055346/https://www.tsukubashukyu.com/player",
+  "matched_by": "kanji name 戸塚 絢心 next to photo (photo from 2025-04-27 roster snapshot; the image file on the 2023 snapshot was never archived)",
+  "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
  },
  "observed_minutes": 44.92,
  "minutes_by_half": {
@@ -3653,6 +3666,54 @@
   "note": "Dataset position CF matches club FW. Height/weight/birth date from gekisaka profile; school/team history from the archived official club profile.",
   "method": "name+club web search; identity from the dataset team sheet, never from images"
  },
+ "analytics_api": {
+  "api": "transfermarkt.com (website + ceapi JSON)",
+  "matched_name": " / Kenshin Tozuka",
+  "confidence_reason": "Exact kanji native name on Transfermarkt profile matches roster name_ja, and the profile sits inside the Transfermarkt \"Tsukuba Univ.\" (club id 10711) squad — name+club context match. TM youth club \"Zelvia U18\" independently matches the roster career note (FC町田ゼルビアユース), and the 2023-04-01 Tsukuba entry matches his 2023 intake.",
+  "source_urls": [
+   "https://www.transfermarkt.com/kenshin-tozuka/profil/spieler/915921",
+   "https://www.transfermarkt.com/ceapi/transferHistory/list/915921",
+   "https://www.transfermarkt.com/tsukuba-univ-/kader/verein/10711/saison_id/2023/plus/1"
+  ],
+  "facts": {
+   "birth_date": {
+    "value": "17/07/2004 (dd/mm/yyyy)",
+    "url": "https://www.transfermarkt.com/kenshin-tozuka/profil/spieler/915921"
+   },
+   "height": {
+    "value": "1,85 m",
+    "url": "https://www.transfermarkt.com/kenshin-tozuka/profil/spieler/915921"
+   },
+   "current_club_tm": {
+    "value": "Tsukuba University",
+    "url": "https://www.transfermarkt.com/kenshin-tozuka/profil/spieler/915921"
+   },
+   "name_native_tm": {
+    "value": "戸塚 絢心",
+    "url": "https://www.transfermarkt.com/kenshin-tozuka/profil/spieler/915921"
+   },
+   "transfer_history": {
+    "value": [
+     {
+      "date": "2023-04-01",
+      "from": "Zelvia U18",
+      "to": "Tsukuba Univ.",
+      "fee": "free transfer",
+      "marketValue": "-"
+     }
+    ],
+    "url": "https://www.transfermarkt.com/ceapi/transferHistory/list/915921"
+   },
+   "market_value": {
+    "value": "none assigned (typical for Japanese university players)",
+    "url": "https://www.transfermarkt.com/kenshin-tozuka/profil/spieler/915921"
+   },
+   "transfermarkt_id": {
+    "value": "915921",
+    "url": "https://www.transfermarkt.com/kenshin-tozuka/profil/spieler/915921"
+   }
+  }
+ },
  "biomech_strips": {
   "t": [
    0.08,
@@ -6474,6 +6535,9 @@
    "v_peak": 17.0
   }
  ],
+ "biomech_source": "RTMPose-x halpe26 over a trajectory-verified window",
+ "biomech_compare": null,
+ "ground_plane": null,
  "confidence": {
   "level": "medium",
   "minutes": 44.92,

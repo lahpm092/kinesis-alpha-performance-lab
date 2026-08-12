@@ -22,7 +22,20 @@
    "median_err_px": 24.0,
    "hit_rate": 0.873,
    "delta_s": -91.1
+  },
+  "shirt_check": {
+   "verdict": "illegible",
+   "sheet_reads": 0,
+   "digit_reads": 0,
+   "frames_checked": 80,
+   "rival": null
   }
+ },
+ "photo": {
+  "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/28230/119663104864a65f22bc417.jpg",
+  "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+  "matched_by": "kanji name 安食 優斗 next to photo",
+  "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
  },
  "observed_minutes": 61.0,
  "minutes_by_half": {
@@ -4611,8 +4624,63 @@
   "note": "A soccer-history.com profile for the same name at Sapporo Otani exists but returned HTTP 403 and was not used. Hokkaido background implies hometown but it is not stated, so null.",
   "method": "name+club web search; identity from the dataset team sheet, never from images"
  },
+ "analytics_api": {
+  "api": "transfermarkt.com (website + ceapi JSON)",
+  "matched_name": " / Yuto Ajiki",
+  "confidence_reason": "Exact kanji native name on Transfermarkt profile matches roster name_ja, and the profile sits inside the Transfermarkt \"Tsukuba Univ.\" (club id 10711) squad — name+club context match. Rare name; Hokkaido birthplace and 2023-04-01 Tsukuba entry match the roster career note (Sapporo Otani, 2023 intake). Caveat: TM writes the previous school as \"Muroran Ohtani\" where the official club profile says 札幌大谷 (Sapporo Otani) — both Hokkaido Otani schools; TM appears imprecise.",
+  "source_urls": [
+   "https://www.transfermarkt.com/yuto-ajiki/profil/spieler/1319681",
+   "https://www.transfermarkt.com/ceapi/transferHistory/list/1319681",
+   "https://www.transfermarkt.com/tsukuba-univ-/kader/verein/10711/saison_id/2023/plus/1"
+  ],
+  "facts": {
+   "birth_date": {
+    "value": "24/04/2004 (dd/mm/yyyy)",
+    "url": "https://www.transfermarkt.com/yuto-ajiki/profil/spieler/1319681"
+   },
+   "height": {
+    "value": "1,72 m",
+    "url": "https://www.transfermarkt.com/yuto-ajiki/profil/spieler/1319681"
+   },
+   "birth_place": {
+    "value": "Hokkaido Prefecture",
+    "url": "https://www.transfermarkt.com/yuto-ajiki/profil/spieler/1319681"
+   },
+   "current_club_tm": {
+    "value": "Tsukuba University",
+    "url": "https://www.transfermarkt.com/yuto-ajiki/profil/spieler/1319681"
+   },
+   "name_native_tm": {
+    "value": "安食 優斗",
+    "url": "https://www.transfermarkt.com/yuto-ajiki/profil/spieler/1319681"
+   },
+   "transfer_history": {
+    "value": [
+     {
+      "date": "2023-04-01",
+      "from": "Muroran Ohtani",
+      "to": "Tsukuba Univ.",
+      "fee": "free transfer",
+      "marketValue": "-"
+     }
+    ],
+    "url": "https://www.transfermarkt.com/ceapi/transferHistory/list/1319681"
+   },
+   "market_value": {
+    "value": "none assigned (typical for Japanese university players)",
+    "url": "https://www.transfermarkt.com/yuto-ajiki/profil/spieler/1319681"
+   },
+   "transfermarkt_id": {
+    "value": "1319681",
+    "url": "https://www.transfermarkt.com/yuto-ajiki/profil/spieler/1319681"
+   }
+  }
+ },
  "biomech_strips": null,
  "pose_windows": [],
+ "biomech_source": null,
+ "biomech_compare": null,
+ "ground_plane": null,
  "confidence": {
   "level": "high",
   "minutes": 61.0,

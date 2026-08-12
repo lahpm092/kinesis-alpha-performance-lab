@@ -17,7 +17,14 @@
   "method": "Bepro team sheet shipped with the dataset",
   "name_source": "team sheet",
   "note": null,
-  "verification": null
+  "verification": null,
+  "shirt_check": null
+ },
+ "photo": {
+  "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/user/19591/355079025624a914d78a06.jpg",
+  "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+  "matched_by": "kanji name 小林 遼生 next to photo",
+  "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
  },
  "observed_minutes": 28.92,
  "minutes_by_half": {
@@ -2690,8 +2697,21 @@
   "note": "Gekisaka page matches on name, university, position, and era, so identity is considered secure.",
   "method": "name+club web search; identity from the dataset team sheet, never from images"
  },
+ "analytics_api": {
+  "not_found": true,
+  "queried": [
+   "wikidata-sparql: ja label \"小林遼生\" / \"小林 遼生\" (occupation footballer)",
+   "ja.wikipedia REST summary: 小林遼生",
+   "thesportsdb searchplayers: Ryosei Kobayashi",
+   "transfermarkt-api.fly.dev /players/search/Ryosei Kobayashi (endpoint returned 500)",
+   "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Ryosei Kobayashi\")"
+  ]
+ },
  "biomech_strips": null,
  "pose_windows": [],
+ "biomech_source": null,
+ "biomech_compare": null,
+ "ground_plane": null,
  "confidence": {
   "level": "low",
   "minutes": 28.92,

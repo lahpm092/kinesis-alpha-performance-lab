@@ -22,7 +22,20 @@
    "median_err_px": 30.3,
    "hit_rate": 0.943,
    "delta_s": 10.3
+  },
+  "shirt_check": {
+   "verdict": "illegible",
+   "sheet_reads": 0,
+   "digit_reads": 0,
+   "frames_checked": 130,
+   "rival": null
   }
+ },
+ "photo": {
+  "url": "https://web.archive.org/web/20250427055346im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/user/25302/1701279726680197b5a7faf.jpg",
+  "page_url": "https://web.archive.org/web/20250427055346/https://www.tsukubashukyu.com/player",
+  "matched_by": "kanji name 小川 遼也 next to photo (photo from 2025-04-27 roster snapshot; the image file on the 2023 snapshot was never archived)",
+  "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
  },
  "observed_minutes": 36.4,
  "minutes_by_half": {
@@ -3616,6 +3629,72 @@
   "note": "Not to be confused with the professional 小川諒也 (FC Tokyo); different kanji and career. All facts from the Tsukuba club's own profile page.",
   "method": "name+club web search; identity from the dataset team sheet, never from images"
  },
+ "analytics_api": {
+  "api": "transfermarkt.com (website + ceapi JSON)",
+  "matched_name": " / Ryoya Ogawa",
+  "confidence_reason": "Exact kanji native name on Transfermarkt profile matches roster name_ja, and the profile sits inside the Transfermarkt \"Tsukuba Univ.\" (club id 10711) squad — name+club context match. TM: Kataller Toyama youth → Tsukuba (2023-04-01 per TM; club profile implies 2024 intake — one-year discrepancy on entry, identity unaffected), born Toyama 2004 matching the Kataller youth path, and a signed future transfer to Fagiano Okayama on 2027-01-01. The TheSportsDB hit \"Ryoya Ogawa, Kashima Antlers, b.1996\" is a different player (小川諒也) and was rejected.",
+  "source_urls": [
+   "https://www.transfermarkt.com/ryoya-ogawa/profil/spieler/915596",
+   "https://www.transfermarkt.com/ceapi/transferHistory/list/915596",
+   "https://www.transfermarkt.com/tsukuba-univ-/kader/verein/10711/saison_id/2023/plus/1"
+  ],
+  "facts": {
+   "birth_date": {
+    "value": "21/05/2004 (dd/mm/yyyy)",
+    "url": "https://www.transfermarkt.com/ryoya-ogawa/profil/spieler/915596"
+   },
+   "height": {
+    "value": "1,84 m",
+    "url": "https://www.transfermarkt.com/ryoya-ogawa/profil/spieler/915596"
+   },
+   "birth_place": {
+    "value": "Toyama Prefecture",
+    "url": "https://www.transfermarkt.com/ryoya-ogawa/profil/spieler/915596"
+   },
+   "current_club_tm": {
+    "value": "Tsukuba University",
+    "url": "https://www.transfermarkt.com/ryoya-ogawa/profil/spieler/915596"
+   },
+   "name_native_tm": {
+    "value": "小川 遼也",
+    "url": "https://www.transfermarkt.com/ryoya-ogawa/profil/spieler/915596"
+   },
+   "transfer_history": {
+    "value": [
+     {
+      "date": "2027-01-01",
+      "from": "Tsukuba Univ.",
+      "to": "Fagiano Okayama",
+      "fee": "free transfer",
+      "marketValue": "-"
+     },
+     {
+      "date": "2023-04-01",
+      "from": "Kataller U18",
+      "to": "Tsukuba Univ.",
+      "fee": "free transfer",
+      "marketValue": "-"
+     },
+     {
+      "date": "2020-04-01",
+      "from": "Kataller Jg.",
+      "to": "Kataller U18",
+      "fee": "-",
+      "marketValue": "-"
+     }
+    ],
+    "url": "https://www.transfermarkt.com/ceapi/transferHistory/list/915596"
+   },
+   "market_value": {
+    "value": "none assigned (typical for Japanese university players)",
+    "url": "https://www.transfermarkt.com/ryoya-ogawa/profil/spieler/915596"
+   },
+   "transfermarkt_id": {
+    "value": "915596",
+    "url": "https://www.transfermarkt.com/ryoya-ogawa/profil/spieler/915596"
+   }
+  }
+ },
  "biomech_strips": {
   "t": [
    0.08,
@@ -6437,6 +6516,9 @@
    "v_peak": 15.64
   }
  ],
+ "biomech_source": "RTMPose-x halpe26 over a trajectory-verified window",
+ "biomech_compare": null,
+ "ground_plane": null,
  "confidence": {
   "level": "medium",
   "minutes": 36.4,

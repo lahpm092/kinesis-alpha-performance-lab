@@ -1,0 +1,30 @@
+{
+ "pid": "467367",
+ "team_sheet": "8",
+ "verdict": "inconclusive",
+ "frames_checked": 130,
+ "n_digit_reads": 2,
+ "sheet_reads": 0,
+ "sheet_weight": 0.0,
+ "rival": {
+  "s": "1",
+  "n": 1,
+  "w": 0.5
+ },
+ "window_flags": [],
+ "reads": [
+  {
+   "s": "3",
+   "conf": 0.9,
+   "clip": "scene_2nd_Lm2nd_4.mp4",
+   "i": 244
+  },
+  {
+   "s": "1",
+   "conf": 0.5,
+   "clip": "scene_2nd_Lm2nd_4.mp4",
+   "i": 260
+  }
+ ],
+ "partial_reads": 0
+}

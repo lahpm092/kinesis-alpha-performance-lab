@@ -17,7 +17,14 @@
   "method": "Bepro team sheet shipped with the dataset",
   "name_source": "team sheet",
   "note": null,
-  "verification": null
+  "verification": null,
+  "shirt_check": null
+ },
+ "photo": {
+  "url": "https://web.archive.org/web/20250427055346im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/user/25322/232580411680196b259c0f.jpg",
+  "page_url": "https://web.archive.org/web/20250427055346/https://www.tsukubashukyu.com/player",
+  "matched_by": "kanji name 松村 駿佑 next to photo (photo from 2025-04-27 roster snapshot; the image file on the 2023 snapshot was never archived)",
+  "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
  },
  "observed_minutes": 44.92,
  "minutes_by_half": {
@@ -3634,8 +3641,59 @@
   "note": "Tokushima background implies hometown but it is not stated on any source, so hometown is null.",
   "method": "name+club web search; identity from the dataset team sheet, never from images"
  },
+ "analytics_api": {
+  "api": "transfermarkt.com (website + ceapi JSON)",
+  "matched_name": " / Shunsuke Matsumura",
+  "confidence_reason": "Exact kanji native name on Transfermarkt profile matches roster name_ja, and the profile sits inside the Transfermarkt \"Tsukuba Univ.\" (club id 10711) squad — name+club context match. TM youth club \"Vortis U18\" independently matches the roster career note (徳島ヴォルティスU-18) and the 2023-04-01 entry matches his 2023 intake.",
+  "source_urls": [
+   "https://www.transfermarkt.com/shunsuke-matsumura/profil/spieler/936331",
+   "https://www.transfermarkt.com/ceapi/transferHistory/list/936331",
+   "https://www.transfermarkt.com/tsukuba-univ-/kader/verein/10711/saison_id/2023/plus/1"
+  ],
+  "facts": {
+   "birth_date": {
+    "value": "18/07/2004 (dd/mm/yyyy)",
+    "url": "https://www.transfermarkt.com/shunsuke-matsumura/profil/spieler/936331"
+   },
+   "height": {
+    "value": "1,69 m",
+    "url": "https://www.transfermarkt.com/shunsuke-matsumura/profil/spieler/936331"
+   },
+   "current_club_tm": {
+    "value": "Tsukuba University",
+    "url": "https://www.transfermarkt.com/shunsuke-matsumura/profil/spieler/936331"
+   },
+   "name_native_tm": {
+    "value": "松村 駿佑",
+    "url": "https://www.transfermarkt.com/shunsuke-matsumura/profil/spieler/936331"
+   },
+   "transfer_history": {
+    "value": [
+     {
+      "date": "2023-04-01",
+      "from": "Vortis U18",
+      "to": "Tsukuba Univ.",
+      "fee": "free transfer",
+      "marketValue": "-"
+     }
+    ],
+    "url": "https://www.transfermarkt.com/ceapi/transferHistory/list/936331"
+   },
+   "market_value": {
+    "value": "none assigned (typical for Japanese university players)",
+    "url": "https://www.transfermarkt.com/shunsuke-matsumura/profil/spieler/936331"
+   },
+   "transfermarkt_id": {
+    "value": "936331",
+    "url": "https://www.transfermarkt.com/shunsuke-matsumura/profil/spieler/936331"
+   }
+  }
+ },
  "biomech_strips": null,
  "pose_windows": [],
+ "biomech_source": null,
+ "biomech_compare": null,
+ "ground_plane": null,
  "confidence": {
   "level": "medium",
   "minutes": 44.92,

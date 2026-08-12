@@ -22,7 +22,20 @@
    "median_err_px": 31.6,
    "hit_rate": 0.885,
    "delta_s": -91.6
+  },
+  "shirt_check": {
+   "verdict": "illegible",
+   "sheet_reads": 0,
+   "digit_reads": 0,
+   "frames_checked": 125,
+   "rival": null
   }
+ },
+ "photo": {
+  "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/user/22337/2126246677642ea1b9d928d.jpg",
+  "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+  "matched_by": "kanji name 山田 雄大 next to photo",
+  "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
  },
  "observed_minutes": 60.99,
  "minutes_by_half": {
@@ -4615,8 +4628,21 @@
   "note": "山田雄大 is a common name (professional players share it); every fact here is taken solely from the Tsukuba club's own profile page, so there is no cross-person contamination.",
   "method": "name+club web search; identity from the dataset team sheet, never from images"
  },
+ "analytics_api": {
+  "not_found": true,
+  "queried": [
+   "wikidata-sparql: ja label \"山田雄大\" / \"山田 雄大\" (occupation footballer)",
+   "ja.wikipedia REST summary: 山田雄大",
+   "thesportsdb searchplayers: Yudai Yamada",
+   "transfermarkt-api.fly.dev /players/search/Yudai Yamada (endpoint returned 500)",
+   "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Yudai Yamada\")"
+  ]
+ },
  "biomech_strips": null,
  "pose_windows": [],
+ "biomech_source": null,
+ "biomech_compare": null,
+ "ground_plane": null,
  "confidence": {
   "level": "high",
   "minutes": 60.99,

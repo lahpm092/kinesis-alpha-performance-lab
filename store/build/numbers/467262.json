@@ -1,0 +1,50 @@
+{
+ "pid": "467262",
+ "team_sheet": "46",
+ "verdict": "inconclusive",
+ "frames_checked": 130,
+ "n_digit_reads": 6,
+ "sheet_reads": 0,
+ "sheet_weight": 0.0,
+ "rival": null,
+ "window_flags": [],
+ "reads": [
+  {
+   "s": "0",
+   "conf": 0.84,
+   "clip": "scene_1st_Lalt1_0.mp4",
+   "i": 226
+  },
+  {
+   "s": "6",
+   "conf": 0.52,
+   "clip": "scene_1st_Lalt1_0.mp4",
+   "i": 234
+  },
+  {
+   "s": "3",
+   "conf": 0.41,
+   "clip": "scene_1st_Lalt1_0.mp4",
+   "i": 396
+  },
+  {
+   "s": "0",
+   "conf": 0.38,
+   "clip": "scene_1st_Lalt1_0.mp4",
+   "i": 400
+  },
+  {
+   "s": "4",
+   "conf": 0.41,
+   "clip": "scene_1st_Lalt1_0.mp4",
+   "i": 628
+  },
+  {
+   "s": "0",
+   "conf": 0.63,
+   "clip": "scene_1st_Lalt1_0.mp4",
+   "i": 676
+  }
+ ],
+ "partial_reads": 2
+}

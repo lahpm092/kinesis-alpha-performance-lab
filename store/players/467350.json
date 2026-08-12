@@ -22,7 +22,20 @@
    "median_err_px": 29.7,
    "hit_rate": 0.674,
    "delta_s": 10.1
+  },
+  "shirt_check": {
+   "verdict": "illegible",
+   "sheet_reads": 0,
+   "digit_reads": 0,
+   "frames_checked": 130,
+   "rival": null
   }
+ },
+ "photo": {
+  "url": "https://web.archive.org/web/20250427055346im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/user/25378/11886107636801939749c5a.jpg",
+  "page_url": "https://web.archive.org/web/20250427055346/https://www.tsukubashukyu.com/player",
+  "matched_by": "kanji name 小林 俊瑛 next to photo (photo from 2025-04-27 roster snapshot; the image file on the 2023 snapshot was never archived)",
+  "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
  },
  "observed_minutes": 30.11,
  "minutes_by_half": {
@@ -3641,6 +3654,65 @@
   "note": "Identity from the official club profile page; kana コバヤシ シュンエイ matches the romanized name.",
   "method": "name+club web search; identity from the dataset team sheet, never from images"
  },
+ "analytics_api": {
+  "api": "transfermarkt.com (website + ceapi JSON)",
+  "matched_name": " / Shunei Kobayashi",
+  "confidence_reason": "Exact kanji native name on Transfermarkt profile matches roster name_ja, and the profile sits inside the Transfermarkt \"Tsukuba Univ.\" (club id 10711) squad — name+club context match. TM: Kumamoto Ozu HS → Tsukuba (2023-04-01 per TM; club profile implies 2024 intake — one-year discrepancy on entry, identity unaffected), and a signed future transfer to Tegevajaro Miyazaki (J3) on 2027-01-01. Height 1.91 m, FW — consistent with the roster CF.",
+  "source_urls": [
+   "https://www.transfermarkt.com/shunei-kobayashi/profil/spieler/1025003",
+   "https://www.transfermarkt.com/ceapi/transferHistory/list/1025003",
+   "https://www.transfermarkt.com/tsukuba-univ-/kader/verein/10711/saison_id/2023/plus/1"
+  ],
+  "facts": {
+   "birth_date": {
+    "value": "01/06/2004 (dd/mm/yyyy)",
+    "url": "https://www.transfermarkt.com/shunei-kobayashi/profil/spieler/1025003"
+   },
+   "height": {
+    "value": "1,91 m",
+    "url": "https://www.transfermarkt.com/shunei-kobayashi/profil/spieler/1025003"
+   },
+   "birth_place": {
+    "value": "Kanagawa Prefecture",
+    "url": "https://www.transfermarkt.com/shunei-kobayashi/profil/spieler/1025003"
+   },
+   "current_club_tm": {
+    "value": "Tsukuba University",
+    "url": "https://www.transfermarkt.com/shunei-kobayashi/profil/spieler/1025003"
+   },
+   "name_native_tm": {
+    "value": "小林 俊瑛",
+    "url": "https://www.transfermarkt.com/shunei-kobayashi/profil/spieler/1025003"
+   },
+   "transfer_history": {
+    "value": [
+     {
+      "date": "2027-01-01",
+      "from": "Tsukuba Univ.",
+      "to": "Teg. Miyazaki",
+      "fee": "free transfer",
+      "marketValue": "-"
+     },
+     {
+      "date": "2023-04-01",
+      "from": "Kumamoto Ozu HS",
+      "to": "Tsukuba Univ.",
+      "fee": "free transfer",
+      "marketValue": "-"
+     }
+    ],
+    "url": "https://www.transfermarkt.com/ceapi/transferHistory/list/1025003"
+   },
+   "market_value": {
+    "value": "none assigned (typical for Japanese university players)",
+    "url": "https://www.transfermarkt.com/shunei-kobayashi/profil/spieler/1025003"
+   },
+   "transfermarkt_id": {
+    "value": "1025003",
+    "url": "https://www.transfermarkt.com/shunei-kobayashi/profil/spieler/1025003"
+   }
+  }
+ },
  "biomech_strips": {
   "t": [
    0.0,
@@ -6470,6 +6542,9 @@
    "v_peak": 15.64
   }
  ],
+ "biomech_source": "RTMPose-x halpe26 over a trajectory-verified window",
+ "biomech_compare": null,
+ "ground_plane": null,
  "confidence": {
   "level": "medium",
   "minutes": 30.11,

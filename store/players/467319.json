@@ -17,7 +17,14 @@
   "method": "Bepro team sheet shipped with the dataset",
   "name_source": "team sheet",
   "note": null,
-  "verification": null
+  "verification": null,
+  "shirt_check": null
+ },
+ "photo": {
+  "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/user/22341/959463536642ea1419a1b8.jpg",
+  "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+  "matched_by": "kanji name 鈴木 遼 next to photo",
+  "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
  },
  "observed_minutes": 37.37,
  "minutes_by_half": {
@@ -3185,8 +3192,93 @@
   "note": "Position shifted MF→DF between the two sources; both are recorded. Name reading ハルカ matches the dataset's romanization.",
   "method": "name+club web search; identity from the dataset team sheet, never from images"
  },
+ "analytics_api": {
+  "api": "Wikidata SPARQL + ko.wikipedia + transfermarkt.com + J.League Data Site",
+  "matched_name": "鈴木 遼 / SUZUKI Haruka",
+  "confidence_reason": "Wikidata Q140289908 (en label \"Haruka Suzuki\", ja 鈴木遼, occupation footballer) carries J.League id 71472 and Transfermarkt id 1273081. TM transfer history shows Shohei HS → Tsukuba Univ. (2022) → Zweigen Kanazawa (2026-04-16, free), exactly matching the roster career note (Shohei HS, 2022 intake, 4th-year DF in 2025); birthplace Miyagi is consistent with his Vegalta Sendai junior-youth spell.",
+  "source_urls": [
+   "https://www.wikidata.org/wiki/Q140289908",
+   "https://ko.wikipedia.org/wiki/%EC%8A%A4%EC%A6%88%ED%82%A4_%ED%95%98%EB%A3%A8%EC%B9%B4",
+   "https://data.j-league.or.jp/SFIX04/?player_id=71472",
+   "https://www.transfermarkt.com/haruka-suzuki/profil/spieler/1273081",
+   "https://www.transfermarkt.com/ceapi/transferHistory/list/1273081",
+   "https://www.transfermarkt.com/tsukuba-univ-/kader/verein/10711/saison_id/2023/plus/1"
+  ],
+  "facts": {
+   "birth_date": {
+    "value": "2004-02-21",
+    "url": "https://data.j-league.or.jp/SFIX04/?player_id=71472"
+   },
+   "birth_place": {
+    "value": "Miyagi Prefecture",
+    "url": "https://data.j-league.or.jp/SFIX04/?player_id=71472"
+   },
+   "height_weight": {
+    "value": "178 cm / 73 kg",
+    "url": "https://data.j-league.or.jp/SFIX04/?player_id=71472"
+   },
+   "position": {
+    "value": "DF (J.League registration); Transfermarkt lists Left Midfield",
+    "url": "https://data.j-league.or.jp/SFIX04/?player_id=71472"
+   },
+   "current_club": {
+    "value": "Zweigen Kanazawa (J3), shirt 28, joined 2026-04-16 on a free transfer",
+    "url": "https://www.transfermarkt.com/haruka-suzuki/profil/spieler/1273081"
+   },
+   "jleague_debut": {
+    "value": "2026-04-29 (J2/J3 Hyakunen Kosou League matchday 13)",
+    "url": "https://data.j-league.or.jp/SFIX04/?player_id=71472"
+   },
+   "pro_appearances": {
+    "value": "4 apps, 0 goals as of 2026-08 (3 in 2026-special Hyakunen Kosou + 1 in 2026/27 J3)",
+    "url": "https://data.j-league.or.jp/SFIX04/?player_id=71472"
+   },
+   "transfer_history": {
+    "value": [
+     {
+      "date": "2026-04-16",
+      "from": "Tsukuba Univ.",
+      "to": "Zweig. Kanazawa",
+      "fee": "free transfer",
+      "marketValue": "-"
+     },
+     {
+      "date": "2022-04-01",
+      "from": "Shohei HS",
+      "to": "Tsukuba Univ.",
+      "fee": "free transfer",
+      "marketValue": "-"
+     }
+    ],
+    "url": "https://www.transfermarkt.com/ceapi/transferHistory/list/1273081"
+   },
+   "market_value": {
+    "value": "none assigned",
+    "url": "https://www.transfermarkt.com/haruka-suzuki/profil/spieler/1273081"
+   },
+   "wikidata_qid": {
+    "value": "Q140289908",
+    "url": "https://www.wikidata.org/wiki/Q140289908"
+   },
+   "jleague_player_id": {
+    "value": "71472",
+    "url": "https://data.j-league.or.jp/SFIX04/?player_id=71472"
+   },
+   "transfermarkt_id": {
+    "value": "1273081",
+    "url": "https://www.transfermarkt.com/haruka-suzuki/profil/spieler/1273081"
+   },
+   "soccerway_id": {
+    "value": "675662",
+    "url": "https://www.wikidata.org/wiki/Q140289908"
+   }
+  }
+ },
  "biomech_strips": null,
  "pose_windows": [],
+ "biomech_source": null,
+ "biomech_compare": null,
+ "ground_plane": null,
  "confidence": {
   "level": "medium",
   "minutes": 37.37,

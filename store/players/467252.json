@@ -17,7 +17,14 @@
   "method": "Bepro team sheet shipped with the dataset",
   "name_source": "team sheet",
   "note": null,
-  "verification": null
+  "verification": null,
+  "shirt_check": null
+ },
+ "photo": {
+  "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/user/19647/1642488405623e7f1fe42a4.jpg",
+  "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+  "matched_by": "kanji name 三浦 護人 next to photo",
+  "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
  },
  "observed_minutes": 45.05,
  "minutes_by_half": {
@@ -3648,8 +3655,21 @@
   "note": "Dataset position RB consistent with roster DF. Distinct from 三浦大和, a different Miura in the same club. Official detail page (id 19647) never archived.",
   "method": "name+club web search; identity from the dataset team sheet, never from images"
  },
+ "analytics_api": {
+  "not_found": true,
+  "queried": [
+   "wikidata-sparql: ja label \"三浦護人\" / \"三浦 護人\" (occupation footballer)",
+   "ja.wikipedia REST summary: 三浦護人",
+   "thesportsdb searchplayers: Morito Miura",
+   "transfermarkt-api.fly.dev /players/search/Morito Miura (endpoint returned 500)",
+   "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Morito Miura\")"
+  ]
+ },
  "biomech_strips": null,
  "pose_windows": [],
+ "biomech_source": null,
+ "biomech_compare": null,
+ "ground_plane": null,
  "confidence": {
   "level": "medium",
   "minutes": 45.05,

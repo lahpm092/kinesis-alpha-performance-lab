@@ -17,8 +17,10 @@
   "method": "Bepro team sheet shipped with the dataset",
   "name_source": null,
   "note": "this substitute is not on the published team sheet; known only by shirt number",
-  "verification": null
+  "verification": null,
+  "shirt_check": null
  },
+ "photo": null,
  "observed_minutes": 21.06,
  "minutes_by_half": {
   "2nd": 21.06
@@ -2041,8 +2043,15 @@
   }
  },
  "public": null,
+ "analytics_api": {
+  "not_found": true,
+  "queried": []
+ },
  "biomech_strips": null,
  "pose_windows": [],
+ "biomech_source": null,
+ "biomech_compare": null,
+ "ground_plane": null,
  "confidence": {
   "level": "low",
   "minutes": 21.06,

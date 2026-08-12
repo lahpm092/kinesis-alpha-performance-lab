@@ -22,8 +22,16 @@
    "median_err_px": 38.2,
    "hit_rate": 0.754,
    "delta_s": -80.4
+  },
+  "shirt_check": {
+   "verdict": "illegible",
+   "sheet_reads": 0,
+   "digit_reads": 0,
+   "frames_checked": 130,
+   "rival": null
   }
  },
+ "photo": null,
  "observed_minutes": 45.05,
  "minutes_by_half": {
   "2nd": 45.05
@@ -3547,8 +3555,15 @@
   }
  },
  "public": null,
+ "analytics_api": {
+  "not_found": true,
+  "queried": []
+ },
  "biomech_strips": null,
  "pose_windows": [],
+ "biomech_source": null,
+ "biomech_compare": null,
+ "ground_plane": null,
  "confidence": {
   "level": "medium",
   "minutes": 45.05,

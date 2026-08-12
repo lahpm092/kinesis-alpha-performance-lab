@@ -95,6 +95,8 @@ export async function renderMatch(_, { data, core }) {
       "the exact instruments the training plans price out."),
     el("div", "kv", el("span", "", "a_peak · d_peak · τ · F0 · V0 · Pmax · d_capacity · accel/90"),
       el("span", "why", "null with the reason on every profile — absence is data")),
+    el("div", "kv", el("span", "", "and one identity"),
+      el("span", "why", "shirt-number OCR caught the tracker swapping two bodies in an aerial duel — a body tracked as #13 wearing a legible #40; those windows are quarantined and the profile carries the flag")),
   );
 
   const align = match.align?.["1st"];

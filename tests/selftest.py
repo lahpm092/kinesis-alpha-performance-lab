@@ -94,6 +94,29 @@ def main():
         pub = p.get("public")
         if pub and pub.get("found"):
             check(f"public.sources.{p['id']}", len(pub.get("sources", [])) > 0, "found without a source")
+        ph = p.get("photo")
+        if ph:
+            check(f"photo.shape.{p['id']}",
+                  str(ph.get("url", "")).startswith("https://web.archive.org/")
+                  and bool(ph.get("page_url")) and bool(ph.get("matched_by")),
+                  "photo without archived url / page / match basis")
+        sc = p.get("identity", {}).get("shirt_check")
+        if sc:
+            check(f"shirtcheck.verdict.{p['id']}",
+                  sc["verdict"] in ("confirmed", "illegible", "inconclusive", "mismatch"),
+                  str(sc.get("verdict")))
+            if sc["verdict"] == "confirmed":
+                check(f"shirtcheck.evidence.{p['id']}", sc.get("sheet_reads", 0) >= 2,
+                      "confirmed on fewer than 2 reads")
+        api = p.get("analytics_api")
+        if api and not api.get("not_found"):
+            check(f"api.sources.{p['id']}", len(api.get("source_urls", [])) > 0,
+                  "api record without a source URL")
+        cmp3 = p.get("biomech_compare")
+        if cmp3:
+            for k, v in cmp3.items():
+                check(f"compare2d.shape.{p['id']}.{k}",
+                      isinstance(v, dict) and "sam3d" in v and "rtmpose_2d" in v)
 
     ids = {r["id"] for r in index}
     val = json.load(open(STORE / "valuation.json"))
@@ -110,6 +133,24 @@ def main():
         b = json.load(open(bf))
         if b.get("strips"):
             check(f"biomech.window.{bf.stem}", b["windows"][0]["n_poses"] >= 40)
+    bio3dir = STORE / "build" / "biomech3d"
+    for bf in (list(bio3dir.glob("4*.json")) if bio3dir.exists() else []):
+        b = json.load(open(bf))
+        if b.get("strips"):
+            check(f"biomech3d.window.{bf.stem}", b["windows"][0]["n_poses"] >= 25)
+        gp = b.get("ground_plane")
+        if gp:
+            check(f"biomech3d.ground.{bf.stem}",
+                  0.35 <= gp["inlier_frac"] <= 1.0 and gp["tilt_vs_camera_deg"] <= 35)
+    numdir = STORE / "build" / "numbers"
+    for nf in (list(numdir.glob("4*.json")) if numdir.exists() else []):
+        n = json.load(open(nf))
+        check(f"numbers.verdict.{nf.stem}",
+              n["verdict"] in ("confirmed", "illegible", "inconclusive", "mismatch"))
+        if n["verdict"] == "mismatch":
+            check(f"numbers.mismatch.flagged.{nf.stem}",
+                  len(n.get("window_flags", [])) > 0 or n.get("rival") is not None,
+                  "mismatch without evidence")
 
     print(f"\n{CHECKS[0]} checks, {len(FAILS)} failures "
           f"({n_published} published, {n_null} withheld-with-reason, {n_rejected} rejected)")

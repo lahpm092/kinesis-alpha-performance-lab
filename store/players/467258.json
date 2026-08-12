@@ -22,7 +22,24 @@
    "median_err_px": 49.6,
    "hit_rate": 0.603,
    "delta_s": 10.1
+  },
+  "shirt_check": {
+   "verdict": "confirmed",
+   "sheet_reads": 6,
+   "digit_reads": 12,
+   "frames_checked": 130,
+   "rival": {
+    "s": "65",
+    "n": 2,
+    "w": 1.3
+   }
   }
+ },
+ "photo": {
+  "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/22131/309026234642f7cfe15a5e.jpg",
+  "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+  "matched_by": "kanji name 佐々木 蓮 next to photo",
+  "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
  },
  "observed_minutes": 68.95,
  "minutes_by_half": {
@@ -5094,6 +5111,16 @@
   "note": "Blog gives career narrative but no hometown/school; no gekisaka or federation record clearly matching this person was found.",
   "method": "name+club web search; identity from the dataset team sheet, never from images"
  },
+ "analytics_api": {
+  "not_found": true,
+  "queried": [
+   "wikidata-sparql: ja label \"佐々木蓮\" / \"佐々木 蓮\" (occupation footballer)",
+   "ja.wikipedia REST summary: 佐々木蓮",
+   "thesportsdb searchplayers: Ren Sasaki",
+   "transfermarkt-api.fly.dev /players/search/Ren Sasaki (endpoint returned 500)",
+   "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Ren Sasaki\")"
+  ]
+ },
  "biomech_strips": {
   "t": [
    0.08,
@@ -7915,6 +7942,9 @@
    "v_peak": 15.64
   }
  ],
+ "biomech_source": "RTMPose-x halpe26 over a trajectory-verified window",
+ "biomech_compare": null,
+ "ground_plane": null,
  "confidence": {
   "level": "high",
   "minutes": 68.95,

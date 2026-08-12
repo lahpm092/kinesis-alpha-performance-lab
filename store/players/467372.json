@@ -22,7 +22,20 @@
    "median_err_px": 17.7,
    "hit_rate": 0.98,
    "delta_s": 10.1
+  },
+  "shirt_check": {
+   "verdict": "illegible",
+   "sheet_reads": 0,
+   "digit_reads": 0,
+   "frames_checked": 130,
+   "rival": null
   }
+ },
+ "photo": {
+  "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/user/22339/448225486642ea186cec19.jpg",
+  "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+  "matched_by": "kanji name 佐野 健友 next to photo",
+  "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
  },
  "observed_minutes": 60.88,
  "minutes_by_half": {
@@ -4617,6 +4630,50 @@
   "note": "Identity from the official club profile page; kana サノ ケンスケ matches.",
   "method": "name+club web search; identity from the dataset team sheet, never from images"
  },
+ "analytics_api": {
+  "api": "transfermarkt.com (website + ceapi JSON)",
+  "matched_name": " / Kensuke Sano",
+  "confidence_reason": "Exact kanji native name on Transfermarkt profile matches roster name_ja, and the profile sits inside the Transfermarkt \"Tsukuba Univ.\" (club id 10711) squad — name+club context match. DOB 2003-09 fits his 2022 intake; TM records Tsukuba → Without Club on 2026-04-01, consistent with graduating March 2026 without a pro contract.",
+  "source_urls": [
+   "https://www.transfermarkt.com/kensuke-sano/profil/spieler/1411538",
+   "https://www.transfermarkt.com/ceapi/transferHistory/list/1411538",
+   "https://www.transfermarkt.com/tsukuba-univ-/kader/verein/10711/saison_id/2023/plus/1"
+  ],
+  "facts": {
+   "birth_date": {
+    "value": "07/09/2003 (dd/mm/yyyy)",
+    "url": "https://www.transfermarkt.com/kensuke-sano/profil/spieler/1411538"
+   },
+   "current_club_tm": {
+    "value": "Without Club",
+    "url": "https://www.transfermarkt.com/kensuke-sano/profil/spieler/1411538"
+   },
+   "name_native_tm": {
+    "value": "佐野 健友",
+    "url": "https://www.transfermarkt.com/kensuke-sano/profil/spieler/1411538"
+   },
+   "transfer_history": {
+    "value": [
+     {
+      "date": "2026-04-01",
+      "from": "Tsukuba Univ.",
+      "to": "Without Club",
+      "fee": "-",
+      "marketValue": "-"
+     }
+    ],
+    "url": "https://www.transfermarkt.com/ceapi/transferHistory/list/1411538"
+   },
+   "market_value": {
+    "value": "none assigned (typical for Japanese university players)",
+    "url": "https://www.transfermarkt.com/kensuke-sano/profil/spieler/1411538"
+   },
+   "transfermarkt_id": {
+    "value": "1411538",
+    "url": "https://www.transfermarkt.com/kensuke-sano/profil/spieler/1411538"
+   }
+  }
+ },
  "biomech_strips": {
   "t": [
    0.0,
@@ -7446,6 +7503,9 @@
    "v_peak": 15.64
   }
  ],
+ "biomech_source": "RTMPose-x halpe26 over a trajectory-verified window",
+ "biomech_compare": null,
+ "ground_plane": null,
  "confidence": {
   "level": "high",
   "minutes": 60.88,

@@ -17,7 +17,14 @@
   "method": "Bepro team sheet shipped with the dataset",
   "name_source": "team sheet",
   "note": null,
-  "verification": null
+  "verification": null,
+  "shirt_check": null
+ },
+ "photo": {
+  "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/22128/598431007642f7d7c1ac9b.jpg",
+  "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+  "matched_by": "kanji name 後藤 良磨 next to photo",
+  "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
  },
  "observed_minutes": 28.88,
  "minutes_by_half": {
@@ -2622,8 +2629,21 @@
   "note": "Searches beyond the roster surfaced only unrelated professional players surnamed 後藤, all discarded. 2023 4th-year status suggests the match is from the 2023 season.",
   "method": "name+club web search; identity from the dataset team sheet, never from images"
  },
+ "analytics_api": {
+  "not_found": true,
+  "queried": [
+   "wikidata-sparql: ja label \"後藤良磨\" / \"後藤 良磨\" (occupation footballer)",
+   "ja.wikipedia REST summary: 後藤良磨",
+   "thesportsdb searchplayers: Ryoma Goto",
+   "transfermarkt-api.fly.dev /players/search/Ryoma Goto (endpoint returned 500)",
+   "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Ryoma Goto\")"
+  ]
+ },
  "biomech_strips": null,
  "pose_windows": [],
+ "biomech_source": null,
+ "biomech_compare": null,
+ "ground_plane": null,
  "confidence": {
   "level": "low",
   "minutes": 28.88,

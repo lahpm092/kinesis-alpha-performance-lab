@@ -38,12 +38,62 @@ velocity vectors over 0.4 s windows + a ≥1.5 m path-deviation check that
 quantisation cannot fake): 28–365 turns/90, median 219, inside the published
 reference band.
 
+## The skeleton upgrade (SAM 3D Body)
+
+SAM 3D Body (dinov3 checkpoint) regresses the full MHR rig per frame on the
+trajectory-verified windows, on Apple Silicon MPS at **~1.0 s/frame** with
+the rig's float64 torchscript running on CPU. Angles are measured in 3D and
+cross-checked against the RTMPose 2D pass on the same windows — the profile
+shows both where both exist. The first cross-check told the expected story:
+2D knee flexion read 124.5° where 3D reads 92.3° (projection inflates
+flexion when the limb points at the camera); trunk lean agreed within 2°.
+The ground plane is RANSAC-fitted through each window's heel/toe cloud
+(inlier fractions 0.4–0.7, camera tilt ~12° — consistent with an elevated
+panorama rig) and unlocks two metrics 2D could not honestly measure:
+gravity-referenced trunk lean and shin angle at foot plant. Angular
+velocities stay floor estimates at 25 fps and are withheld outright on
+12.5 fps proxy windows.
+
+## The shirt-number cross-check
+
+EasyOCR reads digit candidates off the torso crop of every verified box
+(Apple Vision read zero digits on this footage — night lighting, small
+print). Reads are evidence, never a rename: a read counts only if its
+geometry sits centrally in the torso crop, a rival only if it is a number
+someone actually wears, and single digits contained in a two-digit sheet
+number count as partial reads of it. Outcome across 24 players with
+windows: 1 confirmed outright (#15, six exact reads), 4 inconclusive,
+18 illegible (backs rarely face the camera legibly in the available
+windows), and **1 mismatch that caught a real Bepro tracker identity swap**
+— the body tracked as #13 wears a high-confidence legible #40 through an
+aerial-duel window. Those windows are quarantined from portraits and
+biomechanics, the profile carries the flag, and two portraits whose frames
+coincided with rival reads were deleted and re-cut under the new rule
+(portrait frames that OCR-read a different rostered number are rejected;
+frames that read the sheet number are preferred).
+
+## Identity enrichment without faces
+
+- **Archived roster photos**: 54 of 60 players matched on the club's
+  archived official roster pages (2023 + 2025 Wayback snapshots) by the
+  printed kanji/phonetic name beside each photo; hotlinked with citation,
+  never redistributed. The 6 unmatched are the unnamed substitutes — face
+  matching would identify them and is refused by design.
+- **Open analytics APIs**: Transfermarkt's site + ceapi JSON (the club
+  "Tsukuba Univ." id 10711), Wikidata SPARQL, Wikipedia REST and the
+  J.League site produced 16 verified records (exact-kanji + club context),
+  including four players who turned professional. TheSportsDB returned only
+  same-name strangers — all rejected; Sofascore is bot-walled. 44 players
+  honestly not found: university squads live below the analytics APIs'
+  waterline, and the store says so per player.
+
 ## Store coverage (tests/selftest.py)
 
-3,816 checks, 0 failures at last run: 670 published values, 1,130
-withheld-with-reason, 2 rejected by plausibility limits. 45 profiles; 41
-named from the team sheet; 39 public records found (2 ambiguous, recorded as
-not-found); era pinned to the 2023 season by roster cross-checks.
+Re-run after the SAM 3D / OCR / photo / API integration — see the selftest
+output in CI for the current counts; every new block is under the same
+{v,u,p} + null-with-reason contract. 45 profiles; 41 named from the team
+sheet; 39 public records found (2 ambiguous, recorded as not-found); era
+pinned to the 2023 season by roster cross-checks.
 
 ## Footage economics
 
@@ -52,3 +102,11 @@ The Drive-hosted panoramas throttle hard after ~1 GB of range traffic
 the "mirror" Drive folder holds the same file ids. Hence the scene-batched
 extraction design (one near-side band crop serves 6–12 players) and the local
 fallbacks (`biomech_alt.mkv` native 28 s; `master_2nd.mkv` 3200 px 198 s).
+
+Measured again a day later: the quota resets to roughly **1.6 GB per day per
+IP**, then re-locks (64 MB ranges flow at 6.5 MB/s for ~4 minutes, after
+which even 64 KB ranges return the consent page). `pipeline/
+build_windows_full.py` is written for the day the full halves land on disk:
+it cuts targeted per-player windows (fastest runs, moving-away segments for
+shirt OCR, biggest-on-screen for portraits) straight from the local files —
+`./klab media` picks it up automatically.

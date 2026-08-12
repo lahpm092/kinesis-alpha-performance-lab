@@ -17,7 +17,14 @@
   "method": "Bepro team sheet shipped with the dataset",
   "name_source": "team sheet",
   "note": null,
-  "verification": null
+  "verification": null,
+  "shirt_check": null
+ },
+ "photo": {
+  "url": "https://web.archive.org/web/20250427055346im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/user/25346/158679577168019453dc557.jpg",
+  "page_url": "https://web.archive.org/web/20250427055346/https://www.tsukubashukyu.com/player",
+  "matched_by": "phonetic マツモト カズマ next to photo (roster prints kanji 松本 知真; handoff had 松本 和真) (photo from 2025-04-27 roster snapshot; the image file on the 2023 snapshot was never archived)",
+  "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
  },
  "observed_minutes": 44.92,
  "minutes_by_half": {
@@ -3636,8 +3643,21 @@
   "note": "No player named 松本和真 appears on any Tsukuba club roster 2023-2025. Two near-matches exist: 松本知真 (マツモト カズマ, DF — identical reading 'Matsumoto Kazuma', different given-name kanji 知真 vs 和真) and 岡本和真 (オカモト カズマ, DF — identical given name, different surname). The team-sheet name cannot be unambiguously mapped to either, so no facts are recorded.",
   "method": "name+club web search; identity from the dataset team sheet, never from images"
  },
+ "analytics_api": {
+  "not_found": true,
+  "queried": [
+   "wikidata-sparql: ja label \"松本和真\" / \"松本 和真\" (occupation footballer)",
+   "ja.wikipedia REST summary: 松本和真",
+   "thesportsdb searchplayers: Kazuma Matsumoto",
+   "transfermarkt-api.fly.dev /players/search/Kazuma Matsumoto (endpoint returned 500)",
+   "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Kazuma Matsumoto\")"
+  ]
+ },
  "biomech_strips": null,
  "pose_windows": [],
+ "biomech_source": null,
+ "biomech_compare": null,
+ "ground_plane": null,
  "confidence": {
   "level": "medium",
   "minutes": 44.92,

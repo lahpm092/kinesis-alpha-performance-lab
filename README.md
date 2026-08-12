@@ -29,9 +29,27 @@ Five views:
 |---|---|
 | **The match** | teams, mean-position pitch, the numbers of the night, and what this tracker cannot see |
 | **The squad** | 45 player cards — portraits are SAM 3 cutouts of the footage itself |
-| a profile | speed / volume / COD / space / technical panels, heatmap, sparkline, skeleton strips, public record with source URLs, price, priorities — and the ledger of absences |
+| a profile | speed / volume / COD / space / technical panels, heatmap, sparkline, **3D skeleton strips (SAM 3D Body)**, shirt-number verification, archived roster photo, open-API record, public record with source URLs, price, priorities — and the ledger of absences |
 | **The book** | every player priced as a developable asset; the assumptions are sliders and the book reprices live |
 | **The lab** | a 12-week block per player from cited protocols; instruments the lab lacks show **blocked, with the price** — the plan doubles as the capital case |
+
+## The skeleton stack
+
+Joint angles are measured by **SAM 3D Body** (Meta's MHR rig, monocular 3D
+per frame): angles live in 3D instead of the image plane, the ground plane is
+RANSAC-fitted through the heel/toe cloud so trunk lean references the actual
+pitch, and **RTMPose-x runs on the same windows as a cross-model check** —
+where both models measured, the profile shows both numbers side by side.
+Angular velocities remain floor estimates at 25 fps and are withheld
+entirely on 12.5 fps proxy windows; monocular depth is model-inferred and
+every metric's note says so.
+
+Identity has a third leg besides the team sheet and trajectory verification:
+**the shirt number is OCR-read off the player's back** in every verified
+frame and checked against the sheet. Reads are evidence, never a rename —
+one Bepro tracker identity swap (a body tracked as #13 wearing a legible
+#40 through an aerial duel) was caught exactly this way, and its windows are
+quarantined from portraits and biomechanics.
 
 ![A profile](docs/img/profile.png)
 ![The book](docs/img/book.png)
@@ -49,8 +67,10 @@ reasoning on every profile; `tests/selftest.py` (3,800+ checks) enforces it.
 
 Identity: names come only from the dataset's Bepro team sheet, bodies are
 matched by projected-trajectory verification (median error and detector
-agreement shown per profile), public-record facts each carry a source URL, and
-there is **no face recognition anywhere**.
+agreement shown per profile) and cross-checked against OCR shirt-number
+reads, public-record facts each carry a source URL, archived roster photos
+are matched by the printed name beside them, and there is **no face
+recognition anywhere**.
 
 ## Rebuild it yourself
 
@@ -62,9 +82,16 @@ the tracker/event files come with the dataset).
 
 ```bash
 ./klab build     # roster → events → kinematics → profiles → finance → training
-./klab media     # scenes (streamed crops) → SAM 3 portraits → RTMPose biomech
+./klab media     # scenes → windows → shirt OCR → SAM 3 portraits → RTMPose + SAM 3D Body biomech
 ./klab selftest
 ```
+
+The SAM 3D Body checkpoint (`model.ckpt` + `assets/mhr_model.pt`,
+[facebook/sam-3d-body-dinov3](https://huggingface.co/facebook/sam-3d-body-dinov3),
+SAM License) and the [sam-3d-body](https://github.com/facebookresearch/sam-3d-body)
+inference code are needed only for the media stage; paths are set at the top
+of `pipeline/build_biomech3d.py`. On Apple Silicon the model runs on MPS with
+the MHR rig on CPU (the rig's torchscript needs float64).
 
 `docs/STORE.md` is the artifact contract; `pipeline/*.py` are one stage each
 and restartable.

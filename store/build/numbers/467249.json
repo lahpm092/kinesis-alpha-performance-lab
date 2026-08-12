@@ -1,0 +1,84 @@
+{
+ "pid": "467249",
+ "team_sheet": "13",
+ "verdict": "mismatch",
+ "frames_checked": 130,
+ "n_digit_reads": 10,
+ "sheet_reads": 0,
+ "sheet_weight": 0.0,
+ "rival": {
+  "s": "40",
+  "n": 6,
+  "w": 5.53
+ },
+ "window_flags": [
+  {
+   "clip": "scene_1st_Lalt1_0.mp4",
+   "rival": "40",
+   "n": 6
+  }
+ ],
+ "reads": [
+  {
+   "s": "2",
+   "conf": 1.0,
+   "clip": "scene_1st_Lalt1_0.mp4",
+   "i": 238
+  },
+  {
+   "s": "2",
+   "conf": 0.98,
+   "clip": "scene_1st_Lalt1_0.mp4",
+   "i": 244
+  },
+  {
+   "s": "2",
+   "conf": 1.0,
+   "clip": "scene_1st_Lalt1_0.mp4",
+   "i": 252
+  },
+  {
+   "s": "40",
+   "conf": 1.0,
+   "clip": "scene_1st_Lalt1_0.mp4",
+   "i": 286
+  },
+  {
+   "s": "40",
+   "conf": 1.0,
+   "clip": "scene_1st_Lalt1_0.mp4",
+   "i": 400
+  },
+  {
+   "s": "40",
+   "conf": 0.81,
+   "clip": "scene_1st_Lalt1_0.mp4",
+   "i": 402
+  },
+  {
+   "s": "40",
+   "conf": 1.0,
+   "clip": "scene_1st_Lalt1_0.mp4",
+   "i": 404
+  },
+  {
+   "s": "40",
+   "conf": 0.99,
+   "clip": "scene_1st_Lalt1_0.mp4",
+   "i": 406
+  },
+  {
+   "s": "40",
+   "conf": 0.73,
+   "clip": "scene_1st_Lalt1_0.mp4",
+   "i": 408
+  },
+  {
+   "s": "46",
+   "conf": 0.5,
+   "clip": "scene_1st_Lalt1_0.mp4",
+   "i": 410
+  }
+ ],
+ "partial_reads": 0
+}

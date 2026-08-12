@@ -17,7 +17,14 @@
   "method": "Bepro team sheet shipped with the dataset",
   "name_source": "team sheet",
   "note": null,
-  "verification": null
+  "verification": null,
+  "shirt_check": null
+ },
+ "photo": {
+  "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/user/22352/1096529028642e9edfc7afc.jpg",
+  "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+  "matched_by": "kanji name 西村 大希 next to photo",
+  "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
  },
  "observed_minutes": 44.92,
  "minutes_by_half": {
@@ -3649,8 +3656,59 @@
   "note": "The club site itself uses two spellings: 西村 大希 on roster listings and 西村 太希 on his profile page; the kana ニシムラ タイキ is identical in both, so this is one person with a site-level spelling variance.",
   "method": "name+club web search; identity from the dataset team sheet, never from images"
  },
+ "analytics_api": {
+  "api": "transfermarkt.com (website + ceapi JSON)",
+  "matched_name": " / Taiki Nishimura",
+  "confidence_reason": "Exact kanji native name on Transfermarkt profile matches roster name_ja, and the profile sits inside the Transfermarkt \"Tsukuba Univ.\" (club id 10711) squad — name+club context match. Caveat: TM native name is written 西村 太希 while the official club roster writes 西村 大希 — one character differs (太/大), but romaji, university, cohort timing (departure 2026-04-01 after his 2022 intake) all align; treated as the same person with a transcription variant.",
+  "source_urls": [
+   "https://www.transfermarkt.com/taiki-nishimura/profil/spieler/1319687",
+   "https://www.transfermarkt.com/ceapi/transferHistory/list/1319687",
+   "https://www.transfermarkt.com/tsukuba-univ-/kader/verein/10711/saison_id/2023/plus/1"
+  ],
+  "facts": {
+   "birth_date": {
+    "value": "19/12/2003 (dd/mm/yyyy)",
+    "url": "https://www.transfermarkt.com/taiki-nishimura/profil/spieler/1319687"
+   },
+   "height": {
+    "value": "1,79 m",
+    "url": "https://www.transfermarkt.com/taiki-nishimura/profil/spieler/1319687"
+   },
+   "current_club_tm": {
+    "value": "Without Club",
+    "url": "https://www.transfermarkt.com/taiki-nishimura/profil/spieler/1319687"
+   },
+   "name_native_tm": {
+    "value": "西村 太希",
+    "url": "https://www.transfermarkt.com/taiki-nishimura/profil/spieler/1319687"
+   },
+   "transfer_history": {
+    "value": [
+     {
+      "date": "2026-04-01",
+      "from": "Tsukuba Univ.",
+      "to": "Without Club",
+      "fee": "-",
+      "marketValue": "-"
+     }
+    ],
+    "url": "https://www.transfermarkt.com/ceapi/transferHistory/list/1319687"
+   },
+   "market_value": {
+    "value": "none assigned (typical for Japanese university players)",
+    "url": "https://www.transfermarkt.com/taiki-nishimura/profil/spieler/1319687"
+   },
+   "transfermarkt_id": {
+    "value": "1319687",
+    "url": "https://www.transfermarkt.com/taiki-nishimura/profil/spieler/1319687"
+   }
+  }
+ },
  "biomech_strips": null,
  "pose_windows": [],
+ "biomech_source": null,
+ "biomech_compare": null,
+ "ground_plane": null,
  "confidence": {
   "level": "medium",
   "minutes": 44.92,

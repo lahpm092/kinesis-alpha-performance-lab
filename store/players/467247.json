@@ -22,7 +22,20 @@
    "median_err_px": 9.0,
    "hit_rate": 0.946,
    "delta_s": 10.7
+  },
+  "shirt_check": {
+   "verdict": "illegible",
+   "sheet_reads": 0,
+   "digit_reads": 0,
+   "frames_checked": 130,
+   "rival": null
   }
+ },
+ "photo": {
+  "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/user/22331/1352607258642ea28045006.jpg",
+  "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+  "matched_by": "kanji name 佐藤 瑠星 next to photo",
+  "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
  },
  "observed_minutes": 68.89,
  "minutes_by_half": {
@@ -5001,8 +5014,106 @@
   "note": "The most publicly documented player of the group (has a Wikipedia article). Identity unambiguous: single 佐藤瑠星 in the club, kanji and reading match.",
   "method": "name+club web search; identity from the dataset team sheet, never from images"
  },
+ "analytics_api": {
+  "api": "ja.wikipedia REST + Wikidata SPARQL + transfermarkt.com",
+  "matched_name": "佐藤 瑠星 / Ryusei Sato",
+  "confidence_reason": "Triple confirmation: jawiki article 佐藤瑠星 (Kumamoto-born GK, Montedio Yamagata) matches the roster career note (Kumamoto youth, Ozu HS, Urawa 2026 signing, Yamagata loan); Wikidata Q138419456 same entity; Transfermarkt native name 佐藤 瑠星 with transfer chain Kumamoto Ozu HS → Tsukuba Univ. → Urawa Reds → Montedio Yamagata (loan).",
+  "source_urls": [
+   "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E7%91%A0%E6%98%9F",
+   "https://www.wikidata.org/wiki/Q138419456",
+   "https://www.transfermarkt.com/ryusei-sato/profil/spieler/1018231",
+   "https://www.transfermarkt.com/ceapi/transferHistory/list/1018231",
+   "https://www.transfermarkt.com/tsukuba-univ-/kader/verein/10711/saison_id/2023/plus/1"
+  ],
+  "facts": {
+   "birth_date": {
+    "value": "2003-10-24",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E7%91%A0%E6%98%9F"
+   },
+   "birth_place": {
+    "value": "Kumamoto Prefecture",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E7%91%A0%E6%98%9F"
+   },
+   "height": {
+    "value": "190 cm (jawiki) / 1,91 m (Transfermarkt)",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E7%91%A0%E6%98%9F"
+   },
+   "weight": {
+    "value": "86 kg",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E7%91%A0%E6%98%9F"
+   },
+   "position": {
+    "value": "GK",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E7%91%A0%E6%98%9F"
+   },
+   "current_club": {
+    "value": "Montedio Yamagata (J2), shirt 34, developmental loan from Urawa Red Diamonds announced 2026-06-22",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E7%91%A0%E6%98%9F"
+   },
+   "career_path": {
+    "value": "Kumamoto Aqua SC → Koshi JHS → Ozu HS (Kumamoto) → University of Tsukuba (2022-04) → Urawa Reds (2026-02, free) → Montedio Yamagata (2026-07, loan until 2027-06-30)",
+    "url": "https://www.transfermarkt.com/ceapi/transferHistory/list/1018231"
+   },
+   "honours": {
+    "value": "Kanto University League Best XI; key figure in 2024 Emperor's Cup giant-killing of Machida Zelvia",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E7%91%A0%E6%98%9F"
+   },
+   "pro_appearances": {
+    "value": "0 league apps for Urawa Reds and Montedio Yamagata as of jawiki stats update 2026-06-12",
+    "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E7%91%A0%E6%98%9F"
+   },
+   "transfer_history": {
+    "value": [
+     {
+      "date": "2027-06-30",
+      "from": "Monte. Yamagata",
+      "to": "Urawa Reds",
+      "fee": "End of loan",
+      "marketValue": "-"
+     },
+     {
+      "date": "2026-07-01",
+      "from": "Urawa Reds",
+      "to": "Monte. Yamagata",
+      "fee": "loan transfer",
+      "marketValue": "-"
+     },
+     {
+      "date": "2026-02-01",
+      "from": "Tsukuba Univ.",
+      "to": "Urawa Reds",
+      "fee": "free transfer",
+      "marketValue": "-"
+     },
+     {
+      "date": "2022-04-01",
+      "from": "Kumamoto Ozu HS",
+      "to": "Tsukuba Univ.",
+      "fee": "free transfer",
+      "marketValue": "-"
+     }
+    ],
+    "url": "https://www.transfermarkt.com/ceapi/transferHistory/list/1018231"
+   },
+   "market_value": {
+    "value": "none assigned",
+    "url": "https://www.transfermarkt.com/ryusei-sato/profil/spieler/1018231"
+   },
+   "wikidata_qid": {
+    "value": "Q138419456",
+    "url": "https://www.wikidata.org/wiki/Q138419456"
+   },
+   "transfermarkt_id": {
+    "value": "1018231",
+    "url": "https://www.transfermarkt.com/ryusei-sato/profil/spieler/1018231"
+   }
+  }
+ },
  "biomech_strips": null,
  "pose_windows": [],
+ "biomech_source": null,
+ "biomech_compare": null,
+ "ground_plane": null,
  "confidence": {
   "level": "high",
   "minutes": 68.89,
