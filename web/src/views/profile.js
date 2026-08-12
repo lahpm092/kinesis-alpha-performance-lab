@@ -10,7 +10,7 @@ const GROUPS = {
   cod: ["cod_count_p90", "cod_speed_loss", "cod_deficit", "cod_asymmetry"],
   spatial: ["nn_dist_mean", "approach_speed_p95", "space_gain_p90", "teammate_spread", "pitch_area"],
   gait: ["stride_freq", "stride_len", "contact_ratio", "gait_asymmetry"],
-  joint: ["knee_flex_swing", "knee_ext_vel", "hip_ext_vel", "hip_rom", "trunk_lean_accel", "trunk_lean_max"],
+  joint: ["knee_flex_swing", "knee_ext_vel", "hip_ext_vel", "hip_rom", "trunk_lean_accel", "trunk_lean_max", "plant_shin_angle"],
 };
 
 export async function renderProfile(pid, { data, core }) {
@@ -40,6 +40,12 @@ export async function renderProfile(pid, { data, core }) {
   if (p.identity.verification) {
     chips.append(chip(`camera-verified · ${p.identity.verification.median_err_px}px`, "sage"));
   }
+  if (p.identity.shirt_check?.verdict === "confirmed") {
+    chips.append(chip("shirt № read off the back · matches", "sage"));
+  }
+  if (p.identity.kit_audit) {
+    chips.append(chip("camera windows failed the kit audit", "fail"));
+  }
   if (!p.name) chips.append(chip("name not on the published sheet", "fail"));
 
   put(out,
@@ -61,6 +67,20 @@ export async function renderProfile(pid, { data, core }) {
       el("div", "why", p.portrait_why || "no verified camera window")));
   }
 
+  const sc = p.identity.shirt_check;
+  let shirtRow = null;
+  if (sc) {
+    if (sc.verdict === "confirmed") {
+      shirtRow = el("div", "kv", el("span", "", "shirt number"),
+        el("b", "", `#${p.shirt} read in ${sc.sheet_reads} frames`, el("span", "u", "ocr")));
+    } else if (sc.verdict === "mismatch") {
+      shirtRow = el("div", "kv", el("span", "", "shirt number"),
+        el("span", "why", `OCR keeps reading #${sc.rival?.s} where the sheet says #${p.shirt} — flagged, not renamed`));
+    } else {
+      shirtRow = el("div", "kv", el("span", "", "shirt number"),
+        el("span", "why", `number illegible in ${sc.frames_checked} checked frames (night footage, small print)`));
+    }
+  }
   const idPanel = panel("identity", chip("measured", "dim"),
     el("div", "kv", el("span", "", "method"), el("span", "why", p.identity.method)),
     p.identity.verification
@@ -69,8 +89,24 @@ export async function renderProfile(pid, { data, core }) {
         el("div", "kv", el("span", "", "trajectory error"), el("b", "", fmt(p.identity.verification.median_err_px, 0), el("span", "u", "px median"))),
         el("div", "kv", el("span", "", "detector agreement"), el("b", "", fmt(p.identity.verification.hit_rate * 100, 0), el("span", "u", "%"))))
       : el("div", "kv", el("span", "", "camera check"), el("span", "why", "no verified window yet — identity rests on the team sheet alone")),
+    shirtRow,
+    p.identity.kit_audit
+      ? el("div", "kv", el("span", "", "kit audit"), el("span", "why", p.identity.kit_audit
+          + " — media from those windows is withheld; the tracker metrics stand on the vendor data"))
+      : null,
     p.identity.note ? el("div", "kv", el("span", "", "note"), el("span", "why", p.identity.note)) : null,
   );
+
+  let photoCard = null;
+  if (p.photo) {
+    const img = el("img");
+    img.src = p.photo.url; img.alt = (p.display || "") + " — official roster photo";
+    img.loading = "lazy";
+    const a = Object.assign(el("a", "", "official club roster · wayback ↗"),
+      { href: p.photo.page_url || p.photo.url, target: "_blank", rel: "noreferrer" });
+    photoCard = el("div", "plate plate--photo", img,
+      el("span", "slug", a));
+  }
 
   const pub = p.public;
   const pubKids = [];
@@ -98,7 +134,45 @@ export async function renderProfile(pid, { data, core }) {
   }
   const pubPanel = panel("public record", chip(pub && pub.found ? "sourced" : "none found", pub && pub.found ? "accent" : "dim"), ...pubKids);
 
-  const left = el("div", "grid", plate, idPanel, pubPanel);
+  /* free analytics APIs (transfermarkt / wikidata / wikipedia) */
+  const api = p.analytics_api;
+  let apiPanel = null;
+  if (api && !api.not_found) {
+    const kids = [];
+    if (api.matched_name) kids.push(el("div", "kv", el("span", "", "matched as"),
+      el("span", "why", String(api.matched_name).trim().replace(/^\/\s*/, ""))));
+    const facts = api.facts || {};
+    for (const [k, v] of Object.entries(facts)) {
+      if (v == null) continue;
+      const label = k.replace(/_tm$/, "").replace(/_/g, " ");
+      const raw = typeof v === "object" && !Array.isArray(v) ? (v.value ?? v.v) : v;
+      if (raw == null || raw === "") continue;
+      if (Array.isArray(raw)) {
+        for (const t of raw.slice(0, 6)) {
+          if (t && typeof t === "object" && (t.from || t.to)) {
+            kids.push(el("div", "kv", el("span", "", t.date || label),
+              el("span", "why", `${t.from || "?"} → ${t.to || "?"}` +
+                (t.fee && t.fee !== "-" ? ` · ${t.fee}` : ""))));
+          }
+        }
+        continue;
+      }
+      kids.push(el("div", "kv", el("span", "", label),
+        String(raw).length > 20 ? el("span", "why", String(raw)) : el("b", "", String(raw))));
+    }
+    for (const u of (api.source_urls || []).slice(0, 3)) {
+      const host = (() => { try { return new URL(u).hostname.replace("www.", ""); } catch { return u; } })();
+      kids.push(el("div", "kv", el("span", "", "source"),
+        el("span", "why", Object.assign(el("a", "", host + " ↗"), { href: u, target: "_blank", rel: "noreferrer" }))));
+    }
+    apiPanel = panel("analytics record · open APIs", chip("sourced", "accent"), ...kids);
+  } else if (api?.not_found) {
+    apiPanel = panel("analytics record · open APIs", chip("none found", "dim"),
+      el("div", "kv", el("span", "", "coverage"),
+        el("span", "why", "queried Transfermarkt, Wikidata, Wikipedia and TheSportsDB by name and club; no verifiable record — expected for a university squad")));
+  }
+
+  const left = el("div", "grid", plate, photoCard, idPanel, pubPanel, apiPanel);
   left.style.gap = "14px";
 
   /* ------------------------------------------------ right column */
@@ -167,10 +241,27 @@ export async function renderProfile(pid, { data, core }) {
 
   let bioPanel;
   if (p.biomech_strips) {
-    bioPanel = panel("skeleton · rtmpose on a verified window", chip("measured", "dim"),
+    const is3d = /sam 3d/i.test(p.biomech_source || "");
+    const cmp = p.biomech_compare;
+    const cmpKids = [];
+    if (is3d && cmp && Object.keys(cmp).length) {
+      cmpKids.push(el("div", "strip-lab", "same window, both skeleton models — agreement is the check"));
+      for (const [k, v] of Object.entries(cmp)) {
+        cmpKids.push(el("div", "kv", el("span", "", g(k)),
+          el("b", "", `${fmt(v.sam3d, 1)}`, el("span", "u", ` 3d · 2d ${fmt(v.rtmpose_2d, 1)}`))));
+      }
+    }
+    bioPanel = panel(is3d ? "skeleton · sam 3d body on a verified window"
+                          : "skeleton · rtmpose on a verified window",
+      chip(is3d ? "measured · 3d" : "measured", "dim"),
+      is3d && p.ground_plane
+        ? el("div", "strip-lab",
+          `angles measured in 3d; ground plane fitted through the foot points (${Math.round(p.ground_plane.inlier_frac * 100)}% inliers)`)
+        : null,
       el("div", "strip-lab", "joint angles through the window"),
       stripsChart(p.biomech_strips, ["kneeL", "kneeR", "hipL", "hipR", "trunk"]),
       ...GROUPS.gait.concat(GROUPS.joint).map((k) => M[k] && M[k].v != null ? metricRow(g(k), M[k], p.bands[k]) : null).filter(Boolean),
+      ...cmpKids,
     );
   } else {
     bioPanel = panel("skeleton", chip("pending", "dim"),

@@ -20,7 +20,8 @@ case "${1:-serve}" in
       echo "== $s"; "$PY" "pipeline/$s.py" || exit 1
     done ;;
   media) shift
-    for s in build_scenes build_portraits build_biomech build_profiles build_finance build_training; do
+    for s in build_scenes build_windows_full build_numbers build_portraits \
+             build_biomech build_biomech3d build_profiles build_finance build_training; do
       echo "== $s"; "$PY" "pipeline/$s.py" $@ || exit 1
     done ;;
   selftest) shift; exec "$PY" tests/selftest.py "$@" ;;

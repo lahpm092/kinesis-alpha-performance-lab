@@ -281,6 +281,11 @@ main { max-width: var(--maxw); margin: 0 auto; padding: clamp(26px, 4vh, 48px) v
   font-family: var(--mono); font-variant-numeric: tabular-nums;
   font-size: 8.5px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--fg-3);
 }
+.plate--photo { aspect-ratio: auto; max-height: 240px; align-items: center; }
+.plate--photo img { height: auto; width: 100%; max-height: 240px; object-fit: cover; object-position: top;
+  filter: sepia(0.30) saturate(0.85) contrast(1.02) brightness(0.98); }
+.plate--photo .slug a { color: var(--fg-3); text-decoration: none; }
+.plate--photo .slug a:hover { color: var(--accent); }
 .plate .noimg-why {
   position: absolute; inset: 0; display: flex; flex-direction: column; gap: 12px;
   align-items: center; justify-content: center; padding: 22px; text-align: center;

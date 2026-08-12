@@ -1,0 +1,11 @@
+{
+ "method": "visual kit audit of the boxes each biomech/portrait window actually used, against the team sheet's side (away C1 = white, home B = blue, GKs distinct; established by six consecutive legible '15' reads on pid 467258's tracked back). Only normally-exposed, unambiguous wrong-kit cases fail; overexposed windows keep their trajectory-verification standing.",
+ "failed": {
+  "467239": "the window's boxes show a blue-kitted body where the sheet says white (#48 away)",
+  "467256": "the window's boxes centre a blue-kitted body where the sheet says white (#44 away)",
+  "467331": "the window's boxes show white-kitted bodies where the sheet says blue (#6 home)",
+  "467337": "the window's boxes show white-kitted bodies where the sheet says blue (#10 home); OCR also read a neighbouring #8",
+  "467469": "the window's boxes show white-kitted bodies where the sheet says blue (#46 home)"
+ },
+ "passed_note": "all other biomech windows show the expected kit or are too overexposed to contradict it"
+}

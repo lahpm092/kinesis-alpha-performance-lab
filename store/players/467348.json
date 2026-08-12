@@ -17,7 +17,15 @@
   "method": "Bepro team sheet shipped with the dataset",
   "name_source": "team sheet",
   "note": null,
-  "verification": null
+  "verification": null,
+  "shirt_check": null,
+  "kit_audit": null
+ },
+ "photo": {
+  "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/24474/1623021070642ea3bbdb887.jpg",
+  "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+  "matched_by": "kanji name 浦部 舜 next to photo",
+  "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
  },
  "observed_minutes": 44.92,
  "minutes_by_half": {
@@ -3634,8 +3642,55 @@
   "note": "The Shinshu University entry in his official チーム遍歴 indicates a transfer/re-entry path, unusual but stated on the club's own page.",
   "method": "name+club web search; identity from the dataset team sheet, never from images"
  },
+ "analytics_api": {
+  "api": "transfermarkt.com (website + ceapi JSON)",
+  "matched_name": " / Shun Urabe",
+  "confidence_reason": "Exact kanji native name on Transfermarkt profile matches roster name_ja, and the profile sits inside the Transfermarkt \"Tsukuba Univ.\" (club id 10711) squad — name+club context match. Caveat: TM shows only Tsukuba Univ. → Without Club on 2024-04-01, while the official club roster still lists him in 2025 — the TM record appears stale/incomplete; identity itself is solid via exact kanji + club.",
+  "source_urls": [
+   "https://www.transfermarkt.com/shun-urabe/profil/spieler/1273082",
+   "https://www.transfermarkt.com/ceapi/transferHistory/list/1273082",
+   "https://www.transfermarkt.com/tsukuba-univ-/kader/verein/10711/saison_id/2023/plus/1"
+  ],
+  "facts": {
+   "birth_date": {
+    "value": "25/05/2001 (dd/mm/yyyy)",
+    "url": "https://www.transfermarkt.com/shun-urabe/profil/spieler/1273082"
+   },
+   "current_club_tm": {
+    "value": "Without Club",
+    "url": "https://www.transfermarkt.com/shun-urabe/profil/spieler/1273082"
+   },
+   "name_native_tm": {
+    "value": "浦部 舜",
+    "url": "https://www.transfermarkt.com/shun-urabe/profil/spieler/1273082"
+   },
+   "transfer_history": {
+    "value": [
+     {
+      "date": "2024-04-01",
+      "from": "Tsukuba Univ.",
+      "to": "Without Club",
+      "fee": "-",
+      "marketValue": "-"
+     }
+    ],
+    "url": "https://www.transfermarkt.com/ceapi/transferHistory/list/1273082"
+   },
+   "market_value": {
+    "value": "none assigned (typical for Japanese university players)",
+    "url": "https://www.transfermarkt.com/shun-urabe/profil/spieler/1273082"
+   },
+   "transfermarkt_id": {
+    "value": "1273082",
+    "url": "https://www.transfermarkt.com/shun-urabe/profil/spieler/1273082"
+   }
+  }
+ },
  "biomech_strips": null,
  "pose_windows": [],
+ "biomech_source": null,
+ "biomech_compare": null,
+ "ground_plane": null,
  "confidence": {
   "level": "medium",
   "minutes": 44.92,

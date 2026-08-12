@@ -1,0 +1,1382 @@
+{
+ "apis_tested": [
+  {
+   "name": "Wikidata SPARQL",
+   "base_url": "https://query.wikidata.org/sparql",
+   "free": true,
+   "notes": "Works, no key. Queried ja labels (with/without space) filtered to occupation=association football player. Found 2 roster players with items (佐藤瑠星 Q138419456, 鈴木遼 Q140289908) plus 竹内崇人 Q133756369 via a reverse query on footballers educated at University of Tsukuba (Q743615). Items for JP university players are sparse but carry external ids (J.League, Transfermarkt, Soccerway)."
+  },
+  {
+   "name": "Wikipedia REST API (ja/ko) + MediaWiki Action API",
+   "base_url": "https://ja.wikipedia.org/api/rest_v1/page/summary/",
+   "free": true,
+   "notes": "Works, no key. jawiki articles exist for exactly 2 roster players (佐藤瑠星, 竹内崇人) with full infoboxes (DOB, height, clubs, appearance stats); kowiki additionally covers 鈴木遼. All other kanji-title lookups were 404 or same-name strangers (a kabuki actor, a TV talent)."
+  },
+  {
+   "name": "TheSportsDB (free key 123)",
+   "base_url": "https://www.thesportsdb.com/api/v1/json/123/searchplayers.php",
+   "free": true,
+   "notes": "Works, no signup (public key 123), but has essentially zero coverage of Japanese university football. All 54 romaji searches returned null or same-name strangers (volleyball player, Kashima/Sint-Truiden pros); 0 genuine matches."
+  },
+  {
+   "name": "Transfermarkt unofficial REST API",
+   "base_url": "https://transfermarkt-api.fly.dev",
+   "free": true,
+   "notes": "Free and keyless in principle, and /docs serves 200, but every /players/search/{name} call returned \"500 Internal Server Error\" on 2026-08-12 (tested repeatedly, plus vercel mirror: 402). Unusable at test time; replaced by transfermarkt.com itself."
+  },
+  {
+   "name": "Transfermarkt website + ceapi JSON endpoints",
+   "base_url": "https://www.transfermarkt.com (/ceapi/transferHistory/list/{id}, /ceapi/marketValueDevelopment/graph/{id})",
+   "free": true,
+   "notes": "No key needed; ceapi endpoints return clean JSON. The decisive source: Transfermarkt lists \"Tsukuba Univ.\" as club id 10711, and its squad pages (2020-2026, 64 players) yielded 16 verified roster matches by exact kanji native name + club context, including transfer histories and three J-League moves the roster did not know about (Zweigen Kanazawa, Fagiano Okayama, Tegevajaro Miyazaki). No market values assigned to any of them."
+  },
+  {
+   "name": "Sofascore unofficial API",
+   "base_url": "https://api.sofascore.com",
+   "free": false,
+   "notes": "Returns 403 to non-browser clients (bot protection) — not usable as a free API."
+  },
+  {
+   "name": "J.League Data Site",
+   "base_url": "https://data.j-league.or.jp/SFIX04/?player_id={id}",
+   "free": true,
+   "notes": "Free, no key, but HTML pages rather than JSON. Used (via the J.League player id found on Wikidata) to verify Haruka Suzuki (id 71472: Kanazawa DF, b.2004-02-21 Miyagi, 178cm/73kg, J3 debut 2026-04-29, 4 apps)."
+  }
+ ],
+ "players": {
+  "467238": {
+   "api": "transfermarkt.com (website + ceapi JSON)",
+   "matched_name": " / Kenshin Tozuka",
+   "confidence_reason": "Exact kanji native name on Transfermarkt profile matches roster name_ja, and the profile sits inside the Transfermarkt \"Tsukuba Univ.\" (club id 10711) squad — name+club context match. TM youth club \"Zelvia U18\" independently matches the roster career note (FC町田ゼルビアユース), and the 2023-04-01 Tsukuba entry matches his 2023 intake.",
+   "source_urls": [
+    "https://www.transfermarkt.com/kenshin-tozuka/profil/spieler/915921",
+    "https://www.transfermarkt.com/ceapi/transferHistory/list/915921",
+    "https://www.transfermarkt.com/tsukuba-univ-/kader/verein/10711/saison_id/2023/plus/1"
+   ],
+   "facts": {
+    "birth_date": {
+     "value": "17/07/2004 (dd/mm/yyyy)",
+     "url": "https://www.transfermarkt.com/kenshin-tozuka/profil/spieler/915921"
+    },
+    "height": {
+     "value": "1,85 m",
+     "url": "https://www.transfermarkt.com/kenshin-tozuka/profil/spieler/915921"
+    },
+    "current_club_tm": {
+     "value": "Tsukuba University",
+     "url": "https://www.transfermarkt.com/kenshin-tozuka/profil/spieler/915921"
+    },
+    "name_native_tm": {
+     "value": "戸塚 絢心",
+     "url": "https://www.transfermarkt.com/kenshin-tozuka/profil/spieler/915921"
+    },
+    "transfer_history": {
+     "value": [
+      {
+       "date": "2023-04-01",
+       "from": "Zelvia U18",
+       "to": "Tsukuba Univ.",
+       "fee": "free transfer",
+       "marketValue": "-"
+      }
+     ],
+     "url": "https://www.transfermarkt.com/ceapi/transferHistory/list/915921"
+    },
+    "market_value": {
+     "value": "none assigned (typical for Japanese university players)",
+     "url": "https://www.transfermarkt.com/kenshin-tozuka/profil/spieler/915921"
+    },
+    "transfermarkt_id": {
+     "value": "915921",
+     "url": "https://www.transfermarkt.com/kenshin-tozuka/profil/spieler/915921"
+    }
+   }
+  },
+  "467242": {
+   "api": "transfermarkt.com (website + ceapi JSON)",
+   "matched_name": " / Yuta Hanaoka",
+   "confidence_reason": "Exact kanji native name on Transfermarkt profile matches roster name_ja, and the profile sits inside the Transfermarkt \"Tsukuba Univ.\" (club id 10711) squad — name+club context match. 2023-04-01 entry into Tsukuba matches a 2023-intake student; roster had no prior sources for this player, so this is a net-new enrichment.",
+   "source_urls": [
+    "https://www.transfermarkt.com/yuta-hanaoka/profil/spieler/1319680",
+    "https://www.transfermarkt.com/ceapi/transferHistory/list/1319680",
+    "https://www.transfermarkt.com/tsukuba-univ-/kader/verein/10711/saison_id/2023/plus/1"
+   ],
+   "facts": {
+    "birth_date": {
+     "value": "26/09/2004 (dd/mm/yyyy)",
+     "url": "https://www.transfermarkt.com/yuta-hanaoka/profil/spieler/1319680"
+    },
+    "height": {
+     "value": "1,87 m",
+     "url": "https://www.transfermarkt.com/yuta-hanaoka/profil/spieler/1319680"
+    },
+    "birth_place": {
+     "value": "Nagano Prefecture",
+     "url": "https://www.transfermarkt.com/yuta-hanaoka/profil/spieler/1319680"
+    },
+    "current_club_tm": {
+     "value": "Tsukuba University",
+     "url": "https://www.transfermarkt.com/yuta-hanaoka/profil/spieler/1319680"
+    },
+    "name_native_tm": {
+     "value": "花岡 優太",
+     "url": "https://www.transfermarkt.com/yuta-hanaoka/profil/spieler/1319680"
+    },
+    "transfer_history": {
+     "value": [
+      {
+       "date": "2023-04-01",
+       "from": "High School (J)",
+       "to": "Tsukuba Univ.",
+       "fee": "free transfer",
+       "marketValue": "-"
+      }
+     ],
+     "url": "https://www.transfermarkt.com/ceapi/transferHistory/list/1319680"
+    },
+    "market_value": {
+     "value": "none assigned (typical for Japanese university players)",
+     "url": "https://www.transfermarkt.com/yuta-hanaoka/profil/spieler/1319680"
+    },
+    "transfermarkt_id": {
+     "value": "1319680",
+     "url": "https://www.transfermarkt.com/yuta-hanaoka/profil/spieler/1319680"
+    }
+   }
+  },
+  "467247": {
+   "api": "ja.wikipedia REST + Wikidata SPARQL + transfermarkt.com",
+   "matched_name": "佐藤 瑠星 / Ryusei Sato",
+   "confidence_reason": "Triple confirmation: jawiki article 佐藤瑠星 (Kumamoto-born GK, Montedio Yamagata) matches the roster career note (Kumamoto youth, Ozu HS, Urawa 2026 signing, Yamagata loan); Wikidata Q138419456 same entity; Transfermarkt native name 佐藤 瑠星 with transfer chain Kumamoto Ozu HS → Tsukuba Univ. → Urawa Reds → Montedio Yamagata (loan).",
+   "source_urls": [
+    "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E7%91%A0%E6%98%9F",
+    "https://www.wikidata.org/wiki/Q138419456",
+    "https://www.transfermarkt.com/ryusei-sato/profil/spieler/1018231",
+    "https://www.transfermarkt.com/ceapi/transferHistory/list/1018231",
+    "https://www.transfermarkt.com/tsukuba-univ-/kader/verein/10711/saison_id/2023/plus/1"
+   ],
+   "facts": {
+    "birth_date": {
+     "value": "2003-10-24",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E7%91%A0%E6%98%9F"
+    },
+    "birth_place": {
+     "value": "Kumamoto Prefecture",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E7%91%A0%E6%98%9F"
+    },
+    "height": {
+     "value": "190 cm (jawiki) / 1,91 m (Transfermarkt)",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E7%91%A0%E6%98%9F"
+    },
+    "weight": {
+     "value": "86 kg",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E7%91%A0%E6%98%9F"
+    },
+    "position": {
+     "value": "GK",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E7%91%A0%E6%98%9F"
+    },
+    "current_club": {
+     "value": "Montedio Yamagata (J2), shirt 34, developmental loan from Urawa Red Diamonds announced 2026-06-22",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E7%91%A0%E6%98%9F"
+    },
+    "career_path": {
+     "value": "Kumamoto Aqua SC → Koshi JHS → Ozu HS (Kumamoto) → University of Tsukuba (2022-04) → Urawa Reds (2026-02, free) → Montedio Yamagata (2026-07, loan until 2027-06-30)",
+     "url": "https://www.transfermarkt.com/ceapi/transferHistory/list/1018231"
+    },
+    "honours": {
+     "value": "Kanto University League Best XI; key figure in 2024 Emperor's Cup giant-killing of Machida Zelvia",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E7%91%A0%E6%98%9F"
+    },
+    "pro_appearances": {
+     "value": "0 league apps for Urawa Reds and Montedio Yamagata as of jawiki stats update 2026-06-12",
+     "url": "https://ja.wikipedia.org/wiki/%E4%BD%90%E8%97%A4%E7%91%A0%E6%98%9F"
+    },
+    "transfer_history": {
+     "value": [
+      {
+       "date": "2027-06-30",
+       "from": "Monte. Yamagata",
+       "to": "Urawa Reds",
+       "fee": "End of loan",
+       "marketValue": "-"
+      },
+      {
+       "date": "2026-07-01",
+       "from": "Urawa Reds",
+       "to": "Monte. Yamagata",
+       "fee": "loan transfer",
+       "marketValue": "-"
+      },
+      {
+       "date": "2026-02-01",
+       "from": "Tsukuba Univ.",
+       "to": "Urawa Reds",
+       "fee": "free transfer",
+       "marketValue": "-"
+      },
+      {
+       "date": "2022-04-01",
+       "from": "Kumamoto Ozu HS",
+       "to": "Tsukuba Univ.",
+       "fee": "free transfer",
+       "marketValue": "-"
+      }
+     ],
+     "url": "https://www.transfermarkt.com/ceapi/transferHistory/list/1018231"
+    },
+    "market_value": {
+     "value": "none assigned",
+     "url": "https://www.transfermarkt.com/ryusei-sato/profil/spieler/1018231"
+    },
+    "wikidata_qid": {
+     "value": "Q138419456",
+     "url": "https://www.wikidata.org/wiki/Q138419456"
+    },
+    "transfermarkt_id": {
+     "value": "1018231",
+     "url": "https://www.transfermarkt.com/ryusei-sato/profil/spieler/1018231"
+    }
+   }
+  },
+  "467248": {
+   "api": "transfermarkt.com (website + ceapi JSON)",
+   "matched_name": " / Kaisei Ueda",
+   "confidence_reason": "Exact kanji native name on Transfermarkt profile matches roster name_ja, and the profile sits inside the Transfermarkt \"Tsukuba Univ.\" (club id 10711) squad — name+club context match. TM youth club \"Zweigen U18\" independently matches the roster career note (ツエーゲン金沢U-18) and the 2023-04-01 entry matches his 2023 intake.",
+   "source_urls": [
+    "https://www.transfermarkt.com/kaisei-ueda/profil/spieler/910049",
+    "https://www.transfermarkt.com/ceapi/transferHistory/list/910049",
+    "https://www.transfermarkt.com/tsukuba-univ-/kader/verein/10711/saison_id/2023/plus/1"
+   ],
+   "facts": {
+    "birth_date": {
+     "value": "22/08/2004 (dd/mm/yyyy)",
+     "url": "https://www.transfermarkt.com/kaisei-ueda/profil/spieler/910049"
+    },
+    "height": {
+     "value": "1,74 m",
+     "url": "https://www.transfermarkt.com/kaisei-ueda/profil/spieler/910049"
+    },
+    "current_club_tm": {
+     "value": "Tsukuba University",
+     "url": "https://www.transfermarkt.com/kaisei-ueda/profil/spieler/910049"
+    },
+    "name_native_tm": {
+     "value": "上多 快生",
+     "url": "https://www.transfermarkt.com/kaisei-ueda/profil/spieler/910049"
+    },
+    "transfer_history": {
+     "value": [
+      {
+       "date": "2023-04-01",
+       "from": "Zweigen U18",
+       "to": "Tsukuba Univ.",
+       "fee": "free transfer",
+       "marketValue": "-"
+      }
+     ],
+     "url": "https://www.transfermarkt.com/ceapi/transferHistory/list/910049"
+    },
+    "market_value": {
+     "value": "none assigned (typical for Japanese university players)",
+     "url": "https://www.transfermarkt.com/kaisei-ueda/profil/spieler/910049"
+    },
+    "transfermarkt_id": {
+     "value": "910049",
+     "url": "https://www.transfermarkt.com/kaisei-ueda/profil/spieler/910049"
+    }
+   }
+  },
+  "467259": {
+   "api": "transfermarkt.com (website + ceapi JSON)",
+   "matched_name": " / Shunsuke Matsumura",
+   "confidence_reason": "Exact kanji native name on Transfermarkt profile matches roster name_ja, and the profile sits inside the Transfermarkt \"Tsukuba Univ.\" (club id 10711) squad — name+club context match. TM youth club \"Vortis U18\" independently matches the roster career note (徳島ヴォルティスU-18) and the 2023-04-01 entry matches his 2023 intake.",
+   "source_urls": [
+    "https://www.transfermarkt.com/shunsuke-matsumura/profil/spieler/936331",
+    "https://www.transfermarkt.com/ceapi/transferHistory/list/936331",
+    "https://www.transfermarkt.com/tsukuba-univ-/kader/verein/10711/saison_id/2023/plus/1"
+   ],
+   "facts": {
+    "birth_date": {
+     "value": "18/07/2004 (dd/mm/yyyy)",
+     "url": "https://www.transfermarkt.com/shunsuke-matsumura/profil/spieler/936331"
+    },
+    "height": {
+     "value": "1,69 m",
+     "url": "https://www.transfermarkt.com/shunsuke-matsumura/profil/spieler/936331"
+    },
+    "current_club_tm": {
+     "value": "Tsukuba University",
+     "url": "https://www.transfermarkt.com/shunsuke-matsumura/profil/spieler/936331"
+    },
+    "name_native_tm": {
+     "value": "松村 駿佑",
+     "url": "https://www.transfermarkt.com/shunsuke-matsumura/profil/spieler/936331"
+    },
+    "transfer_history": {
+     "value": [
+      {
+       "date": "2023-04-01",
+       "from": "Vortis U18",
+       "to": "Tsukuba Univ.",
+       "fee": "free transfer",
+       "marketValue": "-"
+      }
+     ],
+     "url": "https://www.transfermarkt.com/ceapi/transferHistory/list/936331"
+    },
+    "market_value": {
+     "value": "none assigned (typical for Japanese university players)",
+     "url": "https://www.transfermarkt.com/shunsuke-matsumura/profil/spieler/936331"
+    },
+    "transfermarkt_id": {
+     "value": "936331",
+     "url": "https://www.transfermarkt.com/shunsuke-matsumura/profil/spieler/936331"
+    }
+   }
+  },
+  "467319": {
+   "api": "Wikidata SPARQL + ko.wikipedia + transfermarkt.com + J.League Data Site",
+   "matched_name": "鈴木 遼 / SUZUKI Haruka",
+   "confidence_reason": "Wikidata Q140289908 (en label \"Haruka Suzuki\", ja 鈴木遼, occupation footballer) carries J.League id 71472 and Transfermarkt id 1273081. TM transfer history shows Shohei HS → Tsukuba Univ. (2022) → Zweigen Kanazawa (2026-04-16, free), exactly matching the roster career note (Shohei HS, 2022 intake, 4th-year DF in 2025); birthplace Miyagi is consistent with his Vegalta Sendai junior-youth spell.",
+   "source_urls": [
+    "https://www.wikidata.org/wiki/Q140289908",
+    "https://ko.wikipedia.org/wiki/%EC%8A%A4%EC%A6%88%ED%82%A4_%ED%95%98%EB%A3%A8%EC%B9%B4",
+    "https://data.j-league.or.jp/SFIX04/?player_id=71472",
+    "https://www.transfermarkt.com/haruka-suzuki/profil/spieler/1273081",
+    "https://www.transfermarkt.com/ceapi/transferHistory/list/1273081",
+    "https://www.transfermarkt.com/tsukuba-univ-/kader/verein/10711/saison_id/2023/plus/1"
+   ],
+   "facts": {
+    "birth_date": {
+     "value": "2004-02-21",
+     "url": "https://data.j-league.or.jp/SFIX04/?player_id=71472"
+    },
+    "birth_place": {
+     "value": "Miyagi Prefecture",
+     "url": "https://data.j-league.or.jp/SFIX04/?player_id=71472"
+    },
+    "height_weight": {
+     "value": "178 cm / 73 kg",
+     "url": "https://data.j-league.or.jp/SFIX04/?player_id=71472"
+    },
+    "position": {
+     "value": "DF (J.League registration); Transfermarkt lists Left Midfield",
+     "url": "https://data.j-league.or.jp/SFIX04/?player_id=71472"
+    },
+    "current_club": {
+     "value": "Zweigen Kanazawa (J3), shirt 28, joined 2026-04-16 on a free transfer",
+     "url": "https://www.transfermarkt.com/haruka-suzuki/profil/spieler/1273081"
+    },
+    "jleague_debut": {
+     "value": "2026-04-29 (J2/J3 Hyakunen Kosou League matchday 13)",
+     "url": "https://data.j-league.or.jp/SFIX04/?player_id=71472"
+    },
+    "pro_appearances": {
+     "value": "4 apps, 0 goals as of 2026-08 (3 in 2026-special Hyakunen Kosou + 1 in 2026/27 J3)",
+     "url": "https://data.j-league.or.jp/SFIX04/?player_id=71472"
+    },
+    "transfer_history": {
+     "value": [
+      {
+       "date": "2026-04-16",
+       "from": "Tsukuba Univ.",
+       "to": "Zweig. Kanazawa",
+       "fee": "free transfer",
+       "marketValue": "-"
+      },
+      {
+       "date": "2022-04-01",
+       "from": "Shohei HS",
+       "to": "Tsukuba Univ.",
+       "fee": "free transfer",
+       "marketValue": "-"
+      }
+     ],
+     "url": "https://www.transfermarkt.com/ceapi/transferHistory/list/1273081"
+    },
+    "market_value": {
+     "value": "none assigned",
+     "url": "https://www.transfermarkt.com/haruka-suzuki/profil/spieler/1273081"
+    },
+    "wikidata_qid": {
+     "value": "Q140289908",
+     "url": "https://www.wikidata.org/wiki/Q140289908"
+    },
+    "jleague_player_id": {
+     "value": "71472",
+     "url": "https://data.j-league.or.jp/SFIX04/?player_id=71472"
+    },
+    "transfermarkt_id": {
+     "value": "1273081",
+     "url": "https://www.transfermarkt.com/haruka-suzuki/profil/spieler/1273081"
+    },
+    "soccerway_id": {
+     "value": "675662",
+     "url": "https://www.wikidata.org/wiki/Q140289908"
+    }
+   }
+  },
+  "467324": {
+   "api": "transfermarkt.com (website + ceapi JSON)",
+   "matched_name": " / Yuto Ajiki",
+   "confidence_reason": "Exact kanji native name on Transfermarkt profile matches roster name_ja, and the profile sits inside the Transfermarkt \"Tsukuba Univ.\" (club id 10711) squad — name+club context match. Rare name; Hokkaido birthplace and 2023-04-01 Tsukuba entry match the roster career note (Sapporo Otani, 2023 intake). Caveat: TM writes the previous school as \"Muroran Ohtani\" where the official club profile says 札幌大谷 (Sapporo Otani) — both Hokkaido Otani schools; TM appears imprecise.",
+   "source_urls": [
+    "https://www.transfermarkt.com/yuto-ajiki/profil/spieler/1319681",
+    "https://www.transfermarkt.com/ceapi/transferHistory/list/1319681",
+    "https://www.transfermarkt.com/tsukuba-univ-/kader/verein/10711/saison_id/2023/plus/1"
+   ],
+   "facts": {
+    "birth_date": {
+     "value": "24/04/2004 (dd/mm/yyyy)",
+     "url": "https://www.transfermarkt.com/yuto-ajiki/profil/spieler/1319681"
+    },
+    "height": {
+     "value": "1,72 m",
+     "url": "https://www.transfermarkt.com/yuto-ajiki/profil/spieler/1319681"
+    },
+    "birth_place": {
+     "value": "Hokkaido Prefecture",
+     "url": "https://www.transfermarkt.com/yuto-ajiki/profil/spieler/1319681"
+    },
+    "current_club_tm": {
+     "value": "Tsukuba University",
+     "url": "https://www.transfermarkt.com/yuto-ajiki/profil/spieler/1319681"
+    },
+    "name_native_tm": {
+     "value": "安食 優斗",
+     "url": "https://www.transfermarkt.com/yuto-ajiki/profil/spieler/1319681"
+    },
+    "transfer_history": {
+     "value": [
+      {
+       "date": "2023-04-01",
+       "from": "Muroran Ohtani",
+       "to": "Tsukuba Univ.",
+       "fee": "free transfer",
+       "marketValue": "-"
+      }
+     ],
+     "url": "https://www.transfermarkt.com/ceapi/transferHistory/list/1319681"
+    },
+    "market_value": {
+     "value": "none assigned (typical for Japanese university players)",
+     "url": "https://www.transfermarkt.com/yuto-ajiki/profil/spieler/1319681"
+    },
+    "transfermarkt_id": {
+     "value": "1319681",
+     "url": "https://www.transfermarkt.com/yuto-ajiki/profil/spieler/1319681"
+    }
+   }
+  },
+  "467327": {
+   "api": "transfermarkt.com (website + ceapi JSON)",
+   "matched_name": " / Yuta Komatsu",
+   "confidence_reason": "Exact kanji native name on Transfermarkt profile matches roster name_ja, and the profile sits inside the Transfermarkt \"Tsukuba Univ.\" (club id 10711) squad — name+club context match. DOB 2003-08 fits his 2022 intake; TM records Tsukuba → Without Club on 2026-04-01, consistent with graduating March 2026 without a pro contract.",
+   "source_urls": [
+    "https://www.transfermarkt.com/yuta-komatsu/profil/spieler/1319684",
+    "https://www.transfermarkt.com/ceapi/transferHistory/list/1319684",
+    "https://www.transfermarkt.com/tsukuba-univ-/kader/verein/10711/saison_id/2023/plus/1"
+   ],
+   "facts": {
+    "birth_date": {
+     "value": "17/08/2003 (dd/mm/yyyy)",
+     "url": "https://www.transfermarkt.com/yuta-komatsu/profil/spieler/1319684"
+    },
+    "height": {
+     "value": "1,69 m",
+     "url": "https://www.transfermarkt.com/yuta-komatsu/profil/spieler/1319684"
+    },
+    "current_club_tm": {
+     "value": "Without Club",
+     "url": "https://www.transfermarkt.com/yuta-komatsu/profil/spieler/1319684"
+    },
+    "name_native_tm": {
+     "value": "小松 悠太",
+     "url": "https://www.transfermarkt.com/yuta-komatsu/profil/spieler/1319684"
+    },
+    "transfer_history": {
+     "value": [
+      {
+       "date": "2026-04-01",
+       "from": "Tsukuba Univ.",
+       "to": "Without Club",
+       "fee": "-",
+       "marketValue": "-"
+      }
+     ],
+     "url": "https://www.transfermarkt.com/ceapi/transferHistory/list/1319684"
+    },
+    "market_value": {
+     "value": "none assigned (typical for Japanese university players)",
+     "url": "https://www.transfermarkt.com/yuta-komatsu/profil/spieler/1319684"
+    },
+    "transfermarkt_id": {
+     "value": "1319684",
+     "url": "https://www.transfermarkt.com/yuta-komatsu/profil/spieler/1319684"
+    }
+   }
+  },
+  "467340": {
+   "api": "Wikidata SPARQL + ja.wikipedia REST + transfermarkt.com",
+   "matched_name": "竹内 崇人 / TAKEUCHI Takato",
+   "confidence_reason": "Triple confirmation: Wikidata Q133756369 explicitly lists 筑波大学蹴球部 (University of Tsukuba Football Club) among his teams plus educated-at University of Tsukuba; jawiki article agrees (Tsukuba 2021-2024 → SC Sagamihara); TM native name 竹内 崇人 with Tsukuba Univ. → SC Sagamihara 2025-02-01 free transfer. DOB 2002-05-29 fits the 2021-intake cohort.",
+   "source_urls": [
+    "https://www.wikidata.org/wiki/Q133756369",
+    "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%86%85%E5%B4%87%E4%BA%BA",
+    "https://www.transfermarkt.com/takato-takeuchi/profil/spieler/1018230",
+    "https://www.transfermarkt.com/ceapi/transferHistory/list/1018230",
+    "https://www.transfermarkt.com/tsukuba-univ-/kader/verein/10711/saison_id/2023/plus/1"
+   ],
+   "facts": {
+    "birth_date": {
+     "value": "2002-05-29",
+     "url": "https://www.wikidata.org/wiki/Q133756369"
+    },
+    "birth_place": {
+     "value": "Kanagawa Prefecture",
+     "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%86%85%E5%B4%87%E4%BA%BA"
+    },
+    "height_weight": {
+     "value": "178 cm / 74 kg (jawiki; TM lists 1,77 m)",
+     "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%86%85%E5%B4%87%E4%BA%BA"
+    },
+    "position": {
+     "value": "MF, right-footed",
+     "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%86%85%E5%B4%87%E4%BA%BA"
+    },
+    "current_club": {
+     "value": "SC Sagamihara (J.League), shirt 17",
+     "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%86%85%E5%B4%87%E4%BA%BA"
+    },
+    "career_path": {
+     "value": "Azamino FC → Tokyu S Reyes FC → Sanfrecce Hiroshima Youth (Yoshida HS, 2018-2020) → University of Tsukuba (2021-2024) → SC Sagamihara (2025-, free)",
+     "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%86%85%E5%B4%87%E4%BA%BA"
+    },
+    "jleague_debut": {
+     "value": "2025-02-22, J3 matchday 2 vs Tochigi SC",
+     "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%86%85%E5%B4%87%E4%BA%BA"
+    },
+    "pro_appearances": {
+     "value": "48 apps / 3 goals all comps for SC Sagamihara as of 2026-08-01 (2025 J3: 24 league apps; 2026 J2-J3 Hyakunen Kosou: 16 apps, 2 goals)",
+     "url": "https://ja.wikipedia.org/wiki/%E7%AB%B9%E5%86%85%E5%B4%87%E4%BA%BA"
+    },
+    "transfer_history": {
+     "value": [
+      {
+       "date": "2025-02-01",
+       "from": "Tsukuba Univ.",
+       "to": "SC Sagamihara",
+       "fee": "free transfer",
+       "marketValue": "-"
+      },
+      {
+       "date": "2021-04-01",
+       "from": "Sanfrecce U18",
+       "to": "Tsukuba Univ.",
+       "fee": "free transfer",
+       "marketValue": "-"
+      }
+     ],
+     "url": "https://www.transfermarkt.com/ceapi/transferHistory/list/1018230"
+    },
+    "market_value": {
+     "value": "none assigned",
+     "url": "https://www.transfermarkt.com/takato-takeuchi/profil/spieler/1018230"
+    },
+    "wikidata_qid": {
+     "value": "Q133756369",
+     "url": "https://www.wikidata.org/wiki/Q133756369"
+    },
+    "transfermarkt_id": {
+     "value": "1018230",
+     "url": "https://www.transfermarkt.com/takato-takeuchi/profil/spieler/1018230"
+    }
+   }
+  },
+  "467341": {
+   "api": "transfermarkt.com (website + ceapi JSON)",
+   "matched_name": " / Mizuki Suzuki",
+   "confidence_reason": "Exact kanji native name on Transfermarkt profile matches roster name_ja, and the profile sits inside the Transfermarkt \"Tsukuba Univ.\" (club id 10711) squad — name+club context match. TM: Shimizu S-Pulse U18 → Tsukuba 2020-04-01, retired 2024-04-01 — consistent with a 2020-intake player (b. 2001) who was a 4th-year in the 2023 match and graduated March 2024. Roster previously had no sources for him.",
+   "source_urls": [
+    "https://www.transfermarkt.com/mizuki-suzuki/profil/spieler/668605",
+    "https://www.transfermarkt.com/ceapi/transferHistory/list/668605",
+    "https://www.transfermarkt.com/tsukuba-univ-/kader/verein/10711/saison_id/2023/plus/1"
+   ],
+   "facts": {
+    "birth_date": {
+     "value": "22/06/2001 (dd/mm/yyyy)",
+     "url": "https://www.transfermarkt.com/mizuki-suzuki/profil/spieler/668605"
+    },
+    "height": {
+     "value": "1,78 m",
+     "url": "https://www.transfermarkt.com/mizuki-suzuki/profil/spieler/668605"
+    },
+    "current_club_tm": {
+     "value": "Retired",
+     "url": "https://www.transfermarkt.com/mizuki-suzuki/profil/spieler/668605"
+    },
+    "name_native_tm": {
+     "value": "鈴木 瑞生",
+     "url": "https://www.transfermarkt.com/mizuki-suzuki/profil/spieler/668605"
+    },
+    "transfer_history": {
+     "value": [
+      {
+       "date": "2024-04-01",
+       "from": "Tsukuba Univ.",
+       "to": "Retired",
+       "fee": "-",
+       "marketValue": "-"
+      },
+      {
+       "date": "2020-04-01",
+       "from": "S-Pulse U18",
+       "to": "Tsukuba Univ.",
+       "fee": "free transfer",
+       "marketValue": "-"
+      }
+     ],
+     "url": "https://www.transfermarkt.com/ceapi/transferHistory/list/668605"
+    },
+    "market_value": {
+     "value": "none assigned (typical for Japanese university players)",
+     "url": "https://www.transfermarkt.com/mizuki-suzuki/profil/spieler/668605"
+    },
+    "transfermarkt_id": {
+     "value": "668605",
+     "url": "https://www.transfermarkt.com/mizuki-suzuki/profil/spieler/668605"
+    }
+   }
+  },
+  "467343": {
+   "api": "transfermarkt.com (website + ceapi JSON)",
+   "matched_name": " / Taiki Nishimura",
+   "confidence_reason": "Exact kanji native name on Transfermarkt profile matches roster name_ja, and the profile sits inside the Transfermarkt \"Tsukuba Univ.\" (club id 10711) squad — name+club context match. Caveat: TM native name is written 西村 太希 while the official club roster writes 西村 大希 — one character differs (太/大), but romaji, university, cohort timing (departure 2026-04-01 after his 2022 intake) all align; treated as the same person with a transcription variant.",
+   "source_urls": [
+    "https://www.transfermarkt.com/taiki-nishimura/profil/spieler/1319687",
+    "https://www.transfermarkt.com/ceapi/transferHistory/list/1319687",
+    "https://www.transfermarkt.com/tsukuba-univ-/kader/verein/10711/saison_id/2023/plus/1"
+   ],
+   "facts": {
+    "birth_date": {
+     "value": "19/12/2003 (dd/mm/yyyy)",
+     "url": "https://www.transfermarkt.com/taiki-nishimura/profil/spieler/1319687"
+    },
+    "height": {
+     "value": "1,79 m",
+     "url": "https://www.transfermarkt.com/taiki-nishimura/profil/spieler/1319687"
+    },
+    "current_club_tm": {
+     "value": "Without Club",
+     "url": "https://www.transfermarkt.com/taiki-nishimura/profil/spieler/1319687"
+    },
+    "name_native_tm": {
+     "value": "西村 太希",
+     "url": "https://www.transfermarkt.com/taiki-nishimura/profil/spieler/1319687"
+    },
+    "transfer_history": {
+     "value": [
+      {
+       "date": "2026-04-01",
+       "from": "Tsukuba Univ.",
+       "to": "Without Club",
+       "fee": "-",
+       "marketValue": "-"
+      }
+     ],
+     "url": "https://www.transfermarkt.com/ceapi/transferHistory/list/1319687"
+    },
+    "market_value": {
+     "value": "none assigned (typical for Japanese university players)",
+     "url": "https://www.transfermarkt.com/taiki-nishimura/profil/spieler/1319687"
+    },
+    "transfermarkt_id": {
+     "value": "1319687",
+     "url": "https://www.transfermarkt.com/taiki-nishimura/profil/spieler/1319687"
+    }
+   }
+  },
+  "467348": {
+   "api": "transfermarkt.com (website + ceapi JSON)",
+   "matched_name": " / Shun Urabe",
+   "confidence_reason": "Exact kanji native name on Transfermarkt profile matches roster name_ja, and the profile sits inside the Transfermarkt \"Tsukuba Univ.\" (club id 10711) squad — name+club context match. Caveat: TM shows only Tsukuba Univ. → Without Club on 2024-04-01, while the official club roster still lists him in 2025 — the TM record appears stale/incomplete; identity itself is solid via exact kanji + club.",
+   "source_urls": [
+    "https://www.transfermarkt.com/shun-urabe/profil/spieler/1273082",
+    "https://www.transfermarkt.com/ceapi/transferHistory/list/1273082",
+    "https://www.transfermarkt.com/tsukuba-univ-/kader/verein/10711/saison_id/2023/plus/1"
+   ],
+   "facts": {
+    "birth_date": {
+     "value": "25/05/2001 (dd/mm/yyyy)",
+     "url": "https://www.transfermarkt.com/shun-urabe/profil/spieler/1273082"
+    },
+    "current_club_tm": {
+     "value": "Without Club",
+     "url": "https://www.transfermarkt.com/shun-urabe/profil/spieler/1273082"
+    },
+    "name_native_tm": {
+     "value": "浦部 舜",
+     "url": "https://www.transfermarkt.com/shun-urabe/profil/spieler/1273082"
+    },
+    "transfer_history": {
+     "value": [
+      {
+       "date": "2024-04-01",
+       "from": "Tsukuba Univ.",
+       "to": "Without Club",
+       "fee": "-",
+       "marketValue": "-"
+      }
+     ],
+     "url": "https://www.transfermarkt.com/ceapi/transferHistory/list/1273082"
+    },
+    "market_value": {
+     "value": "none assigned (typical for Japanese university players)",
+     "url": "https://www.transfermarkt.com/shun-urabe/profil/spieler/1273082"
+    },
+    "transfermarkt_id": {
+     "value": "1273082",
+     "url": "https://www.transfermarkt.com/shun-urabe/profil/spieler/1273082"
+    }
+   }
+  },
+  "467349": {
+   "api": "transfermarkt.com (website + ceapi JSON)",
+   "matched_name": " / Takumi Uneyama",
+   "confidence_reason": "Exact kanji native name on Transfermarkt profile matches roster name_ja, and the profile sits inside the Transfermarkt \"Tsukuba Univ.\" (club id 10711) squad — name+club context match. TM: entered Tsukuba 2020-04-01 and moved to Kamakura International FC on 2024-04-13 (free) — exactly matching the roster note that he was a 4th-year GK in 2023 who graduated March 2024. Net-new fact: he kept playing after graduation.",
+   "source_urls": [
+    "https://www.transfermarkt.com/takumi-uneyama/profil/spieler/1021116",
+    "https://www.transfermarkt.com/ceapi/transferHistory/list/1021116",
+    "https://www.transfermarkt.com/tsukuba-univ-/kader/verein/10711/saison_id/2023/plus/1"
+   ],
+   "facts": {
+    "birth_date": {
+     "value": "21/09/2001 (dd/mm/yyyy)",
+     "url": "https://www.transfermarkt.com/takumi-uneyama/profil/spieler/1021116"
+    },
+    "height": {
+     "value": "1,77 m",
+     "url": "https://www.transfermarkt.com/takumi-uneyama/profil/spieler/1021116"
+    },
+    "current_club_tm": {
+     "value": "Kamakura International FC",
+     "url": "https://www.transfermarkt.com/takumi-uneyama/profil/spieler/1021116"
+    },
+    "name_native_tm": {
+     "value": "釆山 匠",
+     "url": "https://www.transfermarkt.com/takumi-uneyama/profil/spieler/1021116"
+    },
+    "transfer_history": {
+     "value": [
+      {
+       "date": "2024-04-13",
+       "from": "Tsukuba Univ.",
+       "to": "Kamakura Int FC",
+       "fee": "free transfer",
+       "marketValue": "-"
+      },
+      {
+       "date": "2020-04-01",
+       "from": "High School (J)",
+       "to": "Tsukuba Univ.",
+       "fee": "free transfer",
+       "marketValue": "-"
+      }
+     ],
+     "url": "https://www.transfermarkt.com/ceapi/transferHistory/list/1021116"
+    },
+    "market_value": {
+     "value": "none assigned (typical for Japanese university players)",
+     "url": "https://www.transfermarkt.com/takumi-uneyama/profil/spieler/1021116"
+    },
+    "transfermarkt_id": {
+     "value": "1021116",
+     "url": "https://www.transfermarkt.com/takumi-uneyama/profil/spieler/1021116"
+    }
+   }
+  },
+  "467350": {
+   "api": "transfermarkt.com (website + ceapi JSON)",
+   "matched_name": " / Shunei Kobayashi",
+   "confidence_reason": "Exact kanji native name on Transfermarkt profile matches roster name_ja, and the profile sits inside the Transfermarkt \"Tsukuba Univ.\" (club id 10711) squad — name+club context match. TM: Kumamoto Ozu HS → Tsukuba (2023-04-01 per TM; club profile implies 2024 intake — one-year discrepancy on entry, identity unaffected), and a signed future transfer to Tegevajaro Miyazaki (J3) on 2027-01-01. Height 1.91 m, FW — consistent with the roster CF.",
+   "source_urls": [
+    "https://www.transfermarkt.com/shunei-kobayashi/profil/spieler/1025003",
+    "https://www.transfermarkt.com/ceapi/transferHistory/list/1025003",
+    "https://www.transfermarkt.com/tsukuba-univ-/kader/verein/10711/saison_id/2023/plus/1"
+   ],
+   "facts": {
+    "birth_date": {
+     "value": "01/06/2004 (dd/mm/yyyy)",
+     "url": "https://www.transfermarkt.com/shunei-kobayashi/profil/spieler/1025003"
+    },
+    "height": {
+     "value": "1,91 m",
+     "url": "https://www.transfermarkt.com/shunei-kobayashi/profil/spieler/1025003"
+    },
+    "birth_place": {
+     "value": "Kanagawa Prefecture",
+     "url": "https://www.transfermarkt.com/shunei-kobayashi/profil/spieler/1025003"
+    },
+    "current_club_tm": {
+     "value": "Tsukuba University",
+     "url": "https://www.transfermarkt.com/shunei-kobayashi/profil/spieler/1025003"
+    },
+    "name_native_tm": {
+     "value": "小林 俊瑛",
+     "url": "https://www.transfermarkt.com/shunei-kobayashi/profil/spieler/1025003"
+    },
+    "transfer_history": {
+     "value": [
+      {
+       "date": "2027-01-01",
+       "from": "Tsukuba Univ.",
+       "to": "Teg. Miyazaki",
+       "fee": "free transfer",
+       "marketValue": "-"
+      },
+      {
+       "date": "2023-04-01",
+       "from": "Kumamoto Ozu HS",
+       "to": "Tsukuba Univ.",
+       "fee": "free transfer",
+       "marketValue": "-"
+      }
+     ],
+     "url": "https://www.transfermarkt.com/ceapi/transferHistory/list/1025003"
+    },
+    "market_value": {
+     "value": "none assigned (typical for Japanese university players)",
+     "url": "https://www.transfermarkt.com/shunei-kobayashi/profil/spieler/1025003"
+    },
+    "transfermarkt_id": {
+     "value": "1025003",
+     "url": "https://www.transfermarkt.com/shunei-kobayashi/profil/spieler/1025003"
+    }
+   }
+  },
+  "467369": {
+   "api": "transfermarkt.com (website + ceapi JSON)",
+   "matched_name": " / Ryoya Ogawa",
+   "confidence_reason": "Exact kanji native name on Transfermarkt profile matches roster name_ja, and the profile sits inside the Transfermarkt \"Tsukuba Univ.\" (club id 10711) squad — name+club context match. TM: Kataller Toyama youth → Tsukuba (2023-04-01 per TM; club profile implies 2024 intake — one-year discrepancy on entry, identity unaffected), born Toyama 2004 matching the Kataller youth path, and a signed future transfer to Fagiano Okayama on 2027-01-01. The TheSportsDB hit \"Ryoya Ogawa, Kashima Antlers, b.1996\" is a different player (小川諒也) and was rejected.",
+   "source_urls": [
+    "https://www.transfermarkt.com/ryoya-ogawa/profil/spieler/915596",
+    "https://www.transfermarkt.com/ceapi/transferHistory/list/915596",
+    "https://www.transfermarkt.com/tsukuba-univ-/kader/verein/10711/saison_id/2023/plus/1"
+   ],
+   "facts": {
+    "birth_date": {
+     "value": "21/05/2004 (dd/mm/yyyy)",
+     "url": "https://www.transfermarkt.com/ryoya-ogawa/profil/spieler/915596"
+    },
+    "height": {
+     "value": "1,84 m",
+     "url": "https://www.transfermarkt.com/ryoya-ogawa/profil/spieler/915596"
+    },
+    "birth_place": {
+     "value": "Toyama Prefecture",
+     "url": "https://www.transfermarkt.com/ryoya-ogawa/profil/spieler/915596"
+    },
+    "current_club_tm": {
+     "value": "Tsukuba University",
+     "url": "https://www.transfermarkt.com/ryoya-ogawa/profil/spieler/915596"
+    },
+    "name_native_tm": {
+     "value": "小川 遼也",
+     "url": "https://www.transfermarkt.com/ryoya-ogawa/profil/spieler/915596"
+    },
+    "transfer_history": {
+     "value": [
+      {
+       "date": "2027-01-01",
+       "from": "Tsukuba Univ.",
+       "to": "Fagiano Okayama",
+       "fee": "free transfer",
+       "marketValue": "-"
+      },
+      {
+       "date": "2023-04-01",
+       "from": "Kataller U18",
+       "to": "Tsukuba Univ.",
+       "fee": "free transfer",
+       "marketValue": "-"
+      },
+      {
+       "date": "2020-04-01",
+       "from": "Kataller Jg.",
+       "to": "Kataller U18",
+       "fee": "-",
+       "marketValue": "-"
+      }
+     ],
+     "url": "https://www.transfermarkt.com/ceapi/transferHistory/list/915596"
+    },
+    "market_value": {
+     "value": "none assigned (typical for Japanese university players)",
+     "url": "https://www.transfermarkt.com/ryoya-ogawa/profil/spieler/915596"
+    },
+    "transfermarkt_id": {
+     "value": "915596",
+     "url": "https://www.transfermarkt.com/ryoya-ogawa/profil/spieler/915596"
+    }
+   }
+  },
+  "467372": {
+   "api": "transfermarkt.com (website + ceapi JSON)",
+   "matched_name": " / Kensuke Sano",
+   "confidence_reason": "Exact kanji native name on Transfermarkt profile matches roster name_ja, and the profile sits inside the Transfermarkt \"Tsukuba Univ.\" (club id 10711) squad — name+club context match. DOB 2003-09 fits his 2022 intake; TM records Tsukuba → Without Club on 2026-04-01, consistent with graduating March 2026 without a pro contract.",
+   "source_urls": [
+    "https://www.transfermarkt.com/kensuke-sano/profil/spieler/1411538",
+    "https://www.transfermarkt.com/ceapi/transferHistory/list/1411538",
+    "https://www.transfermarkt.com/tsukuba-univ-/kader/verein/10711/saison_id/2023/plus/1"
+   ],
+   "facts": {
+    "birth_date": {
+     "value": "07/09/2003 (dd/mm/yyyy)",
+     "url": "https://www.transfermarkt.com/kensuke-sano/profil/spieler/1411538"
+    },
+    "current_club_tm": {
+     "value": "Without Club",
+     "url": "https://www.transfermarkt.com/kensuke-sano/profil/spieler/1411538"
+    },
+    "name_native_tm": {
+     "value": "佐野 健友",
+     "url": "https://www.transfermarkt.com/kensuke-sano/profil/spieler/1411538"
+    },
+    "transfer_history": {
+     "value": [
+      {
+       "date": "2026-04-01",
+       "from": "Tsukuba Univ.",
+       "to": "Without Club",
+       "fee": "-",
+       "marketValue": "-"
+      }
+     ],
+     "url": "https://www.transfermarkt.com/ceapi/transferHistory/list/1411538"
+    },
+    "market_value": {
+     "value": "none assigned (typical for Japanese university players)",
+     "url": "https://www.transfermarkt.com/kensuke-sano/profil/spieler/1411538"
+    },
+    "transfermarkt_id": {
+     "value": "1411538",
+     "url": "https://www.transfermarkt.com/kensuke-sano/profil/spieler/1411538"
+    }
+   }
+  },
+  "176476": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"長坂拓紀\" / \"長坂 拓紀\" (occupation footballer)",
+    "ja.wikipedia REST summary: 長坂拓紀",
+    "thesportsdb searchplayers: Hiroki Nagasaka",
+    "transfermarkt-api.fly.dev /players/search/Hiroki Nagasaka (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Hiroki Nagasaka\")"
+   ]
+  },
+  "176477": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"家田航輔\" / \"家田 航輔\" (occupation footballer)",
+    "ja.wikipedia REST summary: 家田航輔",
+    "thesportsdb searchplayers: Kosuke Ieta",
+    "transfermarkt-api.fly.dev /players/search/Kosuke Ieta (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Kosuke Ieta\")"
+   ]
+  },
+  "467236": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"福田龍星\" / \"福田 龍星\" (occupation footballer)",
+    "ja.wikipedia REST summary: 福田龍星",
+    "thesportsdb searchplayers: Ryusei Fukuda",
+    "transfermarkt-api.fly.dev /players/search/Ryusei Fukuda (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Ryusei Fukuda\")"
+   ]
+  },
+  "467237": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"黒田陽輝\" / \"黒田 陽輝\" (occupation footballer)",
+    "ja.wikipedia REST summary: 黒田陽輝",
+    "thesportsdb searchplayers: Haruki Kuroda",
+    "transfermarkt-api.fly.dev /players/search/Haruki Kuroda (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Haruki Kuroda\")"
+   ]
+  },
+  "467239": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"稲垣勇太\" / \"稲垣 勇太\" (occupation footballer)",
+    "ja.wikipedia REST summary: 稲垣勇太",
+    "thesportsdb searchplayers: Yuta Inagaki",
+    "transfermarkt-api.fly.dev /players/search/Yuta Inagaki (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Yuta Inagaki\")"
+   ]
+  },
+  "467240": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"熊木拓也\" / \"熊木 拓也\" (occupation footballer)",
+    "ja.wikipedia REST summary: 熊木拓也",
+    "thesportsdb searchplayers: Takuya Kumaki",
+    "transfermarkt-api.fly.dev /players/search/Takuya Kumaki (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Takuya Kumaki\")"
+   ]
+  },
+  "467241": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"松本和真\" / \"松本 和真\" (occupation footballer)",
+    "ja.wikipedia REST summary: 松本和真",
+    "thesportsdb searchplayers: Kazuma Matsumoto",
+    "transfermarkt-api.fly.dev /players/search/Kazuma Matsumoto (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Kazuma Matsumoto\")"
+   ]
+  },
+  "467243": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"番場英杜\" / \"番場 英杜\" (occupation footballer)",
+    "ja.wikipedia REST summary: 番場英杜",
+    "thesportsdb searchplayers: Eito Bamba",
+    "transfermarkt-api.fly.dev /players/search/Eito Bamba (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Eito Bamba\")"
+   ]
+  },
+  "467244": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"大石優希\" / \"大石 優希\" (occupation footballer)",
+    "ja.wikipedia REST summary: 大石優希",
+    "thesportsdb searchplayers: Yuki Oishi",
+    "transfermarkt-api.fly.dev /players/search/Yuki Oishi (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Yuki Oishi\")"
+   ]
+  },
+  "467246": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"長岡優\" / \"長岡 優\" (occupation footballer)",
+    "ja.wikipedia REST summary: 長岡優",
+    "thesportsdb searchplayers: Yu Nagaoka",
+    "transfermarkt-api.fly.dev /players/search/Yu Nagaoka (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Yu Nagaoka\")"
+   ],
+   "notes": "TheSportsDB returned \"Miyu Nagaoka\" (women's volleyball, b.1991) — wrong sport/person, rejected."
+  },
+  "467249": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"芦村亮人\" / \"芦村 亮人\" (occupation footballer)",
+    "ja.wikipedia REST summary: 芦村亮人",
+    "thesportsdb searchplayers: Ryoto Ashimura",
+    "transfermarkt-api.fly.dev /players/search/Ryoto Ashimura (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Ryoto Ashimura\")"
+   ]
+  },
+  "467250": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"柳澤優斗\" / \"柳澤 優斗\" (occupation footballer)",
+    "ja.wikipedia REST summary: 柳澤優斗",
+    "thesportsdb searchplayers: Yuto Yanagisawa",
+    "transfermarkt-api.fly.dev /players/search/Yuto Yanagisawa (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Yuto Yanagisawa\")"
+   ]
+  },
+  "467251": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"伊藤鯨\" / \"伊藤 鯨\" (occupation footballer)",
+    "ja.wikipedia REST summary: 伊藤鯨",
+    "thesportsdb searchplayers: Ryo Ito",
+    "transfermarkt-api.fly.dev /players/search/Ryo Ito (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Ryo Ito\")"
+   ],
+   "notes": "TheSportsDB returned \"Ryotaro Ito\" (Sint-Truiden, b.1998) — different name, rejected."
+  },
+  "467252": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"三浦護人\" / \"三浦 護人\" (occupation footballer)",
+    "ja.wikipedia REST summary: 三浦護人",
+    "thesportsdb searchplayers: Morito Miura",
+    "transfermarkt-api.fly.dev /players/search/Morito Miura (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Morito Miura\")"
+   ],
+   "notes": "Transfermarkt Tsukuba squad contains \"Masato Miura\" (三浦 雅人, b.2000) — different kanji/person from 三浦 護人, rejected."
+  },
+  "467253": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"坂本智亮\" / \"坂本 智亮\" (occupation footballer)",
+    "ja.wikipedia REST summary: 坂本智亮",
+    "thesportsdb searchplayers: Tomoaki Sakamoto",
+    "transfermarkt-api.fly.dev /players/search/Tomoaki Sakamoto (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Tomoaki Sakamoto\")"
+   ]
+  },
+  "467254": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"川北健人\" / \"川北 健人\" (occupation footballer)",
+    "ja.wikipedia REST summary: 川北健人",
+    "thesportsdb searchplayers: Kento Kawakita",
+    "transfermarkt-api.fly.dev /players/search/Kento Kawakita (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Kento Kawakita\")"
+   ]
+  },
+  "467255": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"宗政玲桜\" / \"宗政 玲桜\" (occupation footballer)",
+    "ja.wikipedia REST summary: 宗政玲桜",
+    "thesportsdb searchplayers: Reo Munemasa",
+    "transfermarkt-api.fly.dev /players/search/Reo Munemasa (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Reo Munemasa\")"
+   ]
+  },
+  "467256": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"田中翼\" / \"田中 翼\" (occupation footballer)",
+    "ja.wikipedia REST summary: 田中翼",
+    "thesportsdb searchplayers: Tsubasa Tanaka",
+    "transfermarkt-api.fly.dev /players/search/Tsubasa Tanaka (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Tsubasa Tanaka\")"
+   ]
+  },
+  "467257": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"長野峻己\" / \"長野 峻己\" (occupation footballer)",
+    "ja.wikipedia REST summary: 長野峻己",
+    "thesportsdb searchplayers: Takaki Nagano",
+    "transfermarkt-api.fly.dev /players/search/Takaki Nagano (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Takaki Nagano\")"
+   ]
+  },
+  "467258": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"佐々木蓮\" / \"佐々木 蓮\" (occupation footballer)",
+    "ja.wikipedia REST summary: 佐々木蓮",
+    "thesportsdb searchplayers: Ren Sasaki",
+    "transfermarkt-api.fly.dev /players/search/Ren Sasaki (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Ren Sasaki\")"
+   ],
+   "notes": "jawiki 佐々木蓮 is a former TV talent (七海れん), not a footballer — rejected."
+  },
+  "467260": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"宮澤壮太\" / \"宮澤 壮太\" (occupation footballer)",
+    "ja.wikipedia REST summary: 宮澤壮太",
+    "thesportsdb searchplayers: Sota Miyazawa",
+    "transfermarkt-api.fly.dev /players/search/Sota Miyazawa (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Sota Miyazawa\")"
+   ]
+  },
+  "467261": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"馬場理彰\" / \"馬場 理彰\" (occupation footballer)",
+    "ja.wikipedia REST summary: 馬場理彰",
+    "thesportsdb searchplayers: Toshiaki Baba",
+    "transfermarkt-api.fly.dev /players/search/Toshiaki Baba (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Toshiaki Baba\")"
+   ]
+  },
+  "467262": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"津田蒼太\" / \"津田 蒼太\" (occupation footballer)",
+    "ja.wikipedia REST summary: 津田蒼太",
+    "thesportsdb searchplayers: Sota Tsuda",
+    "transfermarkt-api.fly.dev /players/search/Sota Tsuda (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Sota Tsuda\")"
+   ]
+  },
+  "467263": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"大森正心\" / \"大森 正心\" (occupation footballer)",
+    "ja.wikipedia REST summary: 大森正心",
+    "thesportsdb searchplayers: Masamune Omori",
+    "transfermarkt-api.fly.dev /players/search/Masamune Omori (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Masamune Omori\")"
+   ]
+  },
+  "467318": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"小林遼生\" / \"小林 遼生\" (occupation footballer)",
+    "ja.wikipedia REST summary: 小林遼生",
+    "thesportsdb searchplayers: Ryosei Kobayashi",
+    "transfermarkt-api.fly.dev /players/search/Ryosei Kobayashi (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Ryosei Kobayashi\")"
+   ]
+  },
+  "467321": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"水口こう大\" / \"水口 こう大\" (occupation footballer)",
+    "ja.wikipedia REST summary: 水口こう大",
+    "thesportsdb searchplayers: Kodai Mizuguchi",
+    "transfermarkt-api.fly.dev /players/search/Kodai Mizuguchi (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Kodai Mizuguchi\")"
+   ]
+  },
+  "467330": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"後藤良磨\" / \"後藤 良磨\" (occupation footballer)",
+    "ja.wikipedia REST summary: 後藤良磨",
+    "thesportsdb searchplayers: Ryoma Goto",
+    "transfermarkt-api.fly.dev /players/search/Ryoma Goto (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Ryoma Goto\")"
+   ]
+  },
+  "467331": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"津村岳杜\" / \"津村 岳杜\" (occupation footballer)",
+    "ja.wikipedia REST summary: 津村岳杜",
+    "thesportsdb searchplayers: Gakuto Tsumura",
+    "transfermarkt-api.fly.dev /players/search/Gakuto Tsumura (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Gakuto Tsumura\")"
+   ]
+  },
+  "467335": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"湯浅雅紀\" / \"湯浅 雅紀\" (occupation footballer)",
+    "ja.wikipedia REST summary: 湯浅雅紀",
+    "thesportsdb searchplayers: Masaki Yuasa",
+    "transfermarkt-api.fly.dev /players/search/Masaki Yuasa (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Masaki Yuasa\")"
+   ]
+  },
+  "467337": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"松村耕平\" / \"松村 耕平\" (occupation footballer)",
+    "ja.wikipedia REST summary: 松村耕平",
+    "thesportsdb searchplayers: Kohei Matsumura",
+    "transfermarkt-api.fly.dev /players/search/Kohei Matsumura (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Kohei Matsumura\")"
+   ]
+  },
+  "467338": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"大西純平\" / \"大西 純平\" (occupation footballer)",
+    "ja.wikipedia REST summary: 大西純平",
+    "thesportsdb searchplayers: Jumpei Onishi",
+    "transfermarkt-api.fly.dev /players/search/Jumpei Onishi (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Jumpei Onishi\")"
+   ]
+  },
+  "467345": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"中村優太\" / \"中村 優太\" (occupation footballer)",
+    "ja.wikipedia REST summary: 中村優太",
+    "thesportsdb searchplayers: Yuta Nakamura",
+    "transfermarkt-api.fly.dev /players/search/Yuta Nakamura (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Yuta Nakamura\")"
+   ],
+   "notes": "jawiki 中村優太 is the kabuki actor Nakamura Kotaro VI — rejected."
+  },
+  "467347": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"宮林優壮\" / \"宮林 優壮\" (occupation footballer)",
+    "ja.wikipedia REST summary: 宮林優壮",
+    "thesportsdb searchplayers: Yuso Miyabayashi",
+    "transfermarkt-api.fly.dev /players/search/Yuso Miyabayashi (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Yuso Miyabayashi\")"
+   ]
+  },
+  "467351": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"山田雄大\" / \"山田 雄大\" (occupation footballer)",
+    "ja.wikipedia REST summary: 山田雄大",
+    "thesportsdb searchplayers: Yudai Yamada",
+    "transfermarkt-api.fly.dev /players/search/Yudai Yamada (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Yudai Yamada\")"
+   ]
+  },
+  "467353": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"三井翔太\" / \"三井 翔太\" (occupation footballer)",
+    "ja.wikipedia REST summary: 三井翔太",
+    "thesportsdb searchplayers: Shota Mitsui",
+    "transfermarkt-api.fly.dev /players/search/Shota Mitsui (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Shota Mitsui\")"
+   ]
+  },
+  "467357": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"森田雄大\" / \"森田 雄大\" (occupation footballer)",
+    "ja.wikipedia REST summary: 森田雄大",
+    "thesportsdb searchplayers: Yudai Morita",
+    "transfermarkt-api.fly.dev /players/search/Yudai Morita (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Yudai Morita\")"
+   ]
+  },
+  "467360": {
+   "not_found": true,
+   "queried": [
+    "thesportsdb searchplayers: Isshin Oida",
+    "transfermarkt-api.fly.dev /players/search/Isshin Oida (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Isshin Oida\")"
+   ]
+  },
+  "467367": {
+   "not_found": true,
+   "queried": [
+    "wikidata-sparql: ja label \"木元亨輔\" / \"木元 亨輔\" (occupation footballer)",
+    "ja.wikipedia REST summary: 木元亨輔",
+    "thesportsdb searchplayers: Kyosuke Kimoto",
+    "transfermarkt-api.fly.dev /players/search/Kyosuke Kimoto (endpoint returned 500)",
+    "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Kyosuke Kimoto\")"
+   ]
+  },
+  "467449": {
+   "not_found": true,
+   "queried": [],
+   "notes": "No name available in the roster (unidentified tracker id); no API query possible."
+  },
+  "467467": {
+   "not_found": true,
+   "queried": [],
+   "notes": "No name available in the roster (unidentified tracker id); no API query possible."
+  },
+  "467468": {
+   "not_found": true,
+   "queried": [],
+   "notes": "No name available in the roster (unidentified tracker id); no API query possible."
+  },
+  "467469": {
+   "not_found": true,
+   "queried": [],
+   "notes": "No name available in the roster (unidentified tracker id); no API query possible."
+  },
+  "467470": {
+   "not_found": true,
+   "queried": [],
+   "notes": "No name available in the roster (unidentified tracker id); no API query possible."
+  },
+  "467481": {
+   "not_found": true,
+   "queried": [],
+   "notes": "No name available in the roster (unidentified tracker id); no API query possible."
+  }
+ }
+}

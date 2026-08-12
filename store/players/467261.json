@@ -17,7 +17,15 @@
   "method": "Bepro team sheet shipped with the dataset",
   "name_source": "team sheet",
   "note": null,
-  "verification": null
+  "verification": null,
+  "shirt_check": null,
+  "kit_audit": null
+ },
+ "photo": {
+  "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/19042/115383197064313684efa99.jpg",
+  "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+  "matched_by": "kanji name 馬場 理彰 next to photo",
+  "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
  },
  "observed_minutes": 20.95,
  "minutes_by_half": {
@@ -2175,8 +2183,21 @@
   "note": "Three web searches found no page beyond the archived club roster; results for the unrelated professional 馬場晴也 were discarded. 2023 4th-year status suggests the match is from the 2023 season.",
   "method": "name+club web search; identity from the dataset team sheet, never from images"
  },
+ "analytics_api": {
+  "not_found": true,
+  "queried": [
+   "wikidata-sparql: ja label \"馬場理彰\" / \"馬場 理彰\" (occupation footballer)",
+   "ja.wikipedia REST summary: 馬場理彰",
+   "thesportsdb searchplayers: Toshiaki Baba",
+   "transfermarkt-api.fly.dev /players/search/Toshiaki Baba (endpoint returned 500)",
+   "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Toshiaki Baba\")"
+  ]
+ },
  "biomech_strips": null,
  "pose_windows": [],
+ "biomech_source": null,
+ "biomech_compare": null,
+ "ground_plane": null,
  "confidence": {
   "level": "low",
   "minutes": 20.95,

@@ -17,7 +17,15 @@
   "method": "Bepro team sheet shipped with the dataset",
   "name_source": "team sheet",
   "note": null,
-  "verification": null
+  "verification": null,
+  "shirt_check": null,
+  "kit_audit": null
+ },
+ "photo": {
+  "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/28242/177405293564ab97457fcbe.jpg",
+  "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+  "matched_by": "kanji name 長岡 優 next to photo",
+  "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
  },
  "observed_minutes": 45.05,
  "minutes_by_half": {
@@ -3654,8 +3662,21 @@
   "note": "Dataset lists RW, but both the official club profile and gekisaka list him as DF — position discrepancy noted, identity is from the name match on the team sheet.",
   "method": "name+club web search; identity from the dataset team sheet, never from images"
  },
+ "analytics_api": {
+  "not_found": true,
+  "queried": [
+   "wikidata-sparql: ja label \"長岡優\" / \"長岡 優\" (occupation footballer)",
+   "ja.wikipedia REST summary: 長岡優",
+   "thesportsdb searchplayers: Yu Nagaoka",
+   "transfermarkt-api.fly.dev /players/search/Yu Nagaoka (endpoint returned 500)",
+   "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Yu Nagaoka\")"
+  ]
+ },
  "biomech_strips": null,
  "pose_windows": [],
+ "biomech_source": null,
+ "biomech_compare": null,
+ "ground_plane": null,
  "confidence": {
   "level": "medium",
   "minutes": 45.05,

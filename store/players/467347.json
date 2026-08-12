@@ -17,7 +17,15 @@
   "method": "Bepro team sheet shipped with the dataset",
   "name_source": "team sheet",
   "note": null,
-  "verification": null
+  "verification": null,
+  "shirt_check": null,
+  "kit_audit": null
+ },
+ "photo": {
+  "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/22187/14623603642ea99ea8732.jpg",
+  "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+  "matched_by": "kanji name 宮林 優壮 next to photo",
+  "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
  },
  "observed_minutes": 28.9,
  "minutes_by_half": {
@@ -2675,8 +2683,21 @@
   "note": "Identity confirmed via the club's official note blog essay signed 社会国際学群社会学類4年 宮林優壮.",
   "method": "name+club web search; identity from the dataset team sheet, never from images"
  },
+ "analytics_api": {
+  "not_found": true,
+  "queried": [
+   "wikidata-sparql: ja label \"宮林優壮\" / \"宮林 優壮\" (occupation footballer)",
+   "ja.wikipedia REST summary: 宮林優壮",
+   "thesportsdb searchplayers: Yuso Miyabayashi",
+   "transfermarkt-api.fly.dev /players/search/Yuso Miyabayashi (endpoint returned 500)",
+   "transfermarkt.com Tsukuba Univ. squad pages 2020-2026 (64 listed players, no name match for \"Yuso Miyabayashi\")"
+  ]
+ },
  "biomech_strips": null,
  "pose_windows": [],
+ "biomech_source": null,
+ "biomech_compare": null,
+ "ground_plane": null,
  "confidence": {
   "level": "low",
   "minutes": 28.9,

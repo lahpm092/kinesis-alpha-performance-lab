@@ -31,8 +31,11 @@ export async function renderMethod(_, { core }) {
   const ident = panel("identity", null,
     el("div", "kv", el("span", "", "names"), el("span", "why", "only from the dataset team sheet or a cited public source — never read by a model, never guessed")),
     el("div", "kv", el("span", "", "bodies"), el("span", "why", "a camera window counts only when the detected person follows the projected tracker trajectory (median error and agreement shown per profile)")),
-    el("div", "kv", el("span", "", "faces"), el("span", "why", "no face recognition anywhere; portraits are segmentation cutouts of the match footage itself")),
+    el("div", "kv", el("span", "", "shirt numbers"), el("span", "why", "OCR reads the number off the back in every verified frame and checks it against the team sheet — it confirms or flags, it never renames; one tracker identity swap was caught exactly this way and its windows quarantined")),
+    el("div", "kv", el("span", "", "kit audit"), el("span", "why", "every biomech/portrait window's boxes are audited against the side's kit colour (fixed by six legible '15' reads on one verified back); windows showing the other side's kit have their media withheld with the reason")),
+    el("div", "kv", el("span", "", "faces"), el("span", "why", "no face recognition anywhere; portraits are segmentation cutouts of the match footage itself, and roster photos are matched by the name text printed beside them")),
     el("div", "kv", el("span", "", "public record"), el("span", "why", "web lookups by name + club only; every fact carries its URL; found-nothing is stored as found-nothing")),
+    el("div", "kv", el("span", "", "open APIs"), el("span", "why", "Transfermarkt, Wikidata, Wikipedia and the J.League site queried by name + club; a record is accepted only on exact-kanji match with consistent club context")),
   );
 
   const align1 = match.align?.["1st"];
@@ -43,7 +46,11 @@ export async function renderMethod(_, { core }) {
       ["events", "pass log → per-player technical counts (store/build/events)"],
       ["scenes", "near-side panorama crops streamed from the source; detector + trajectory verification (store/build/windows)"],
       ["portraits", "SAM 3 cutouts of verified windows (store/media/portraits)"],
-      ["biomech", "RTMPose-x on verified windows → joint angles and angular velocities (store/build/biomech)"],
+      ["numbers", "EasyOCR digit reads of every verified torso crop vs the team sheet (store/build/numbers)"],
+      ["biomech 3d", "SAM 3D Body regresses the full MHR rig per frame → 3D joint angles, angular velocities, ground-plane fit (store/build/biomech3d)"],
+      ["biomech 2d", "RTMPose-x on the same windows, kept as the cross-model check (store/build/biomech)"],
+      ["photos", "archived official-roster photos matched by printed name, hotlinked with citation (store/build/photos)"],
+      ["open APIs", "Transfermarkt / Wikidata / Wikipedia records for the players who have them (store/build/public)"],
       ["profiles", "merge everything; absences keep their reasons (store/players)"],
       ["finance", "measured index × stated assumptions → the book (store/valuation.json)"],
       ["training", "measured gaps × cited protocols × owned equipment → the blocks (store/training.json)"],

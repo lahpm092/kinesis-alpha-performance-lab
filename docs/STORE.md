@@ -51,6 +51,39 @@ From RTMPose-x halpe26 on trajectory-verified native crop windows:
 - absent players: file exists with `windows: []` and every metric null with
   the reason (`not on camera in a processed window`).
 
+### `store/build/biomech3d/<pid>.json`
+From SAM 3D Body (Meta MHR rig) on the same trajectory-verified windows —
+the preferred skeleton source; the RTMPose pass above is kept as the
+cross-model check:
+- `windows`: `[{half, t0, t1, n_poses, clip, v_peak}]`
+- `metrics`: same catalogue keys, measured on the 3D skeleton; on 12.5 fps
+  proxy windows the angular-velocity metrics stay null with the reason
+- `strips`: same shape as the 2D pass (the UI is source-agnostic)
+- `ground_plane`: `{n, p0, inlier_frac, tilt_vs_camera_deg}` RANSAC fit
+  through the heel/toe cloud, or null — trunk lean and plant-shin angle are
+  referenced to it when credible
+- `compare_2d`: `{metric: {sam3d, rtmpose_2d}}` where both models measured
+  the same window
+
+### `store/build/numbers/<pid>.json`
+EasyOCR digit reads of the torso crop of every verified box, checked against
+the team sheet: `{team_sheet, verdict: confirmed|illegible|inconclusive|
+mismatch, frames_checked, n_digit_reads, sheet_reads, rival?, window_flags:
+[{clip, rival, n}], reads: [...]}`. A `window_flags` entry quarantines that
+window from portraits and biomech — reads are evidence, never a rename.
+
+### `store/build/photos/roster_photos.json`
+Archived official-roster photos, matched by the printed name beside the
+photo (never by face): `{pid: {photo_url (web.archive.org), page_url,
+matched_by, content_type} | {not_found, why}}`. The UI hotlinks the archive;
+the repo does not redistribute the images.
+
+### `store/build/public/api_enrichment.json`
+Free-API sweep (Transfermarkt ceapi, Wikidata SPARQL, Wikipedia REST,
+J.League site): `{apis_tested: [...], players: {pid: {api, matched_name,
+confidence_reason, source_urls, facts} | {not_found, queried}}}`. Acceptance
+requires exact-kanji name + consistent club context.
+
 ### `store/build/public/<pid>.json`
 Public-record lookup by name + team (never by face):
 `{query, found, sources: [{kind, url, title}], summary, image?: {url,
