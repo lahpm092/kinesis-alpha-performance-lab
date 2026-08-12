@@ -1,78 +1,8 @@
 {
- "467239": {
-  "ok": true,
-  "clip": "scene_2nd_Lm2nd_4.mp4",
-  "frame": 202,
-  "h_px": 560
- },
- "467244": {
-  "ok": true,
-  "clip": "scene_2nd_Lm2nd_7.mp4",
-  "frame": 34,
-  "h_px": 560
- },
- "467247": {
-  "ok": false,
-  "why": "sam found no clean person mask in the candidate frames"
- },
- "467249": {
+ "467258": {
   "ok": true,
   "clip": "scene_1st_Lalt1_0.mp4",
-  "frame": 316,
-  "h_px": 560
- },
- "467257": {
-  "ok": true,
-  "clip": "scene_2nd_Lm2nd_4.mp4",
-  "frame": 170,
-  "h_px": 560
- },
- "467260": {
-  "ok": true,
-  "clip": "scene_2nd_Lm2nd_4.mp4",
-  "frame": 162,
-  "h_px": 560
- },
- "467324": {
-  "ok": false,
-  "why": "sam found no clean person mask in the candidate frames"
- },
- "467331": {
-  "ok": true,
-  "clip": "scene_2nd_Lm2nd_7.mp4",
-  "frame": 190,
-  "h_px": 560
- },
- "467335": {
-  "ok": false,
-  "why": "sam found no clean person mask in the candidate frames"
- },
- "467337": {
-  "ok": true,
-  "clip": "scene_2nd_Lm2nd_4.mp4",
-  "frame": 250,
-  "h_px": 560
- },
- "467349": {
-  "ok": false,
-  "why": "sam found no clean person mask in the candidate frames"
- },
- "467351": {
-  "ok": true,
-  "clip": "scene_2nd_Lm2nd_6.mp4",
-  "frame": 268,
-  "h_px": 560
- },
- "467367": {
-  "ok": true,
-  "clip": "scene_2nd_Lm2nd_4.mp4",
-  "frame": 186,
-  "h_px": 560
- },
- "467469": {
-  "ok": true,
-  "clip": "scene_2nd_Lm2nd_4.mp4",
-  "frame": 32,
+  "frame": 438,
   "h_px": 560
  }
 }

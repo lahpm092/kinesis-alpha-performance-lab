@@ -14,12 +14,12 @@
   },
   "n_players": 45,
   "n_priced": 45,
-  "book_eur": 5978037,
+  "book_eur": 6053219,
   "unpriced": [],
   "players": [
     {
       "player": "467350",
-      "value_eur": 263289,
+      "value_eur": 253345,
       "provenance": "modelled",
       "index": {
         "index": 64.1,
@@ -65,13 +65,13 @@
         }
       },
       "risk": {
-        "risk": 50.5,
+        "risk": 63.7,
         "coverage": 0.7,
         "parts": {
           "gait_asymmetry": {
-            "score": 36.6,
+            "score": 10.3,
             "weight": 0.35,
-            "value": 9.867
+            "value": 13.2425
           },
           "cod_asymmetry": {
             "score": 62.4,
@@ -98,12 +98,12 @@
           "note": "index 64.1 against an average of 50, elasticity 1.6"
         },
         "risk": {
-          "factor": 0.874,
+          "factor": 0.841,
           "note": "up to a 25 percent discount at maximum modelled risk"
         }
       },
-      "dcf_eur": 74206,
-      "wage_eur_pa": 57924,
+      "dcf_eur": 71404,
+      "wage_eur_pa": 55736,
       "coverage": 0.6,
       "confidence": "medium",
       "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
@@ -227,8 +227,18 @@
         "injury_cost_per_match_eur": 0.0
       },
       "display": "Yuso Miyabayashi",
-      "photo": null,
-      "portrait": null,
+      "photo": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/22187/14623603642ea99ea8732.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 宮林 優壮 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
+      "portrait": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/22187/14623603642ea99ea8732.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 宮林 優壮 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
       "minutes": 28.9
     },
     {
@@ -284,7 +294,7 @@
         "parts": {
           "gait_asymmetry": {
             "score": null,
-            "why": "no trajectory-verified pose window for this player yet"
+            "why": "withheld by the kit audit: the window's boxes show white-kitted bodies where the sheet says blue (#10 home); OCR also read a neighbouring #8"
           },
           "cod_asymmetry": {
             "score": 0.0,
@@ -334,8 +344,18 @@
         "injury_cost_per_match_eur": 0.0
       },
       "display": "Kohei Matsumura",
-      "photo": "media/portraits/467337.png",
-      "portrait": "media/portraits/467337.png",
+      "photo": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/19075/545159575643130d3a36c0.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 松村 耕平 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
+      "portrait": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/19075/545159575643130d3a36c0.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 松村 耕平 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
       "minutes": 45.05
     },
     {
@@ -441,13 +461,23 @@
         "injury_cost_per_match_eur": 0.0
       },
       "display": "Yuto Yanagisawa",
-      "photo": null,
-      "portrait": null,
+      "photo": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/28227/17616176964a64ab20969f.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 柳澤 優斗 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
+      "portrait": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/28227/17616176964a64ab20969f.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 柳澤 優斗 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
       "minutes": 44.92
     },
     {
       "player": "467238",
-      "value_eur": 221753,
+      "value_eur": 221315,
       "provenance": "modelled",
       "index": {
         "index": 62.9,
@@ -493,13 +523,13 @@
         }
       },
       "risk": {
-        "risk": 96.6,
+        "risk": 97.2,
         "coverage": 0.7,
         "parts": {
           "gait_asymmetry": {
-            "score": 6.8,
+            "score": 5.6,
             "weight": 0.35,
-            "value": 13.6943
+            "value": 13.8559
           },
           "cod_asymmetry": {
             "score": 0.0,
@@ -526,12 +556,12 @@
           "note": "index 62.9 against an average of 50, elasticity 1.6"
         },
         "risk": {
-          "factor": 0.758,
+          "factor": 0.757,
           "note": "up to a 25 percent discount at maximum modelled risk"
         }
       },
-      "dcf_eur": 62500,
-      "wage_eur_pa": 48786,
+      "dcf_eur": 62376,
+      "wage_eur_pa": 48689,
       "coverage": 0.6,
       "confidence": "medium",
       "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
@@ -656,8 +686,18 @@
         "injury_cost_per_match_eur": 0.0
       },
       "display": "Ryosei Kobayashi",
-      "photo": null,
-      "portrait": null,
+      "photo": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/user/19591/355079025624a914d78a06.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 小林 遼生 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
+      "portrait": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/user/19591/355079025624a914d78a06.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 小林 遼生 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
       "minutes": 28.92
     },
     {
@@ -763,22 +803,32 @@
         "injury_cost_per_match_eur": 0.0
       },
       "display": "Shunsuke Matsumura",
-      "photo": null,
-      "portrait": null,
+      "photo": {
+        "url": "https://web.archive.org/web/20250427055346im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/user/25322/232580411680196b259c0f.jpg",
+        "page_url": "https://web.archive.org/web/20250427055346/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 松村 駿佑 next to photo (photo from 2025-04-27 roster snapshot; the image file on the 2023 snapshot was never archived)",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
+      "portrait": {
+        "url": "https://web.archive.org/web/20250427055346im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/user/25322/232580411680196b259c0f.jpg",
+        "page_url": "https://web.archive.org/web/20250427055346/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 松村 駿佑 next to photo (photo from 2025-04-27 roster snapshot; the image file on the 2023 snapshot was never archived)",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
       "minutes": 44.92
     },
     {
-      "player": "467327",
-      "value_eur": 162081,
+      "player": "467262",
+      "value_eur": 172295,
       "provenance": "modelled",
       "index": {
-        "index": 51.5,
+        "index": 51.0,
         "coverage": 0.6,
         "parts": {
           "v_max": {
             "score": 0.0,
             "weight": 0.2,
-            "value": 6.637
+            "value": 6.539
           },
           "a_max": {
             "score": null,
@@ -795,37 +845,38 @@
           "cod_deficit": {
             "score": 100.0,
             "weight": 0.15,
-            "value": 0.1329
+            "value": 0.1023
           },
           "cod_speed_loss": {
             "score": 100.0,
             "weight": 0.1,
-            "value": 19.6976
+            "value": 25.0781
           },
           "hsr_p90": {
-            "score": 55.7,
+            "score": 55.2,
             "weight": 0.1,
-            "value": 959.5941
+            "value": 952.105
           },
           "sprint_p90": {
-            "score": 6.3,
+            "score": 2.0,
             "weight": 0.05,
-            "value": 77.6323
+            "value": 54.943
           }
         }
       },
       "risk": {
-        "risk": 70.2,
-        "coverage": 0.35,
+        "risk": 43.9,
+        "coverage": 0.7,
         "parts": {
           "gait_asymmetry": {
-            "score": null,
-            "why": "only 19 usable skeletons in the best window; 40 needed"
+            "score": 99.0,
+            "weight": 0.35,
+            "value": 1.8473
           },
           "cod_asymmetry": {
-            "score": 29.8,
+            "score": 13.2,
             "weight": 0.35,
-            "value": 16.0393
+            "value": 19.3657
           },
           "d_deficit": {
             "score": null,
@@ -840,21 +891,21 @@
         },
         "position": {
           "factor": 1.25,
-          "note": "LW (winger)"
+          "note": "RW (winger)"
         },
         "physical": {
-          "factor": 1.048,
-          "note": "index 51.5 against an average of 50, elasticity 1.6"
+          "factor": 1.032,
+          "note": "index 51.0 against an average of 50, elasticity 1.6"
         },
         "risk": {
-          "factor": 0.825,
+          "factor": 0.89,
           "note": "up to a 25 percent discount at maximum modelled risk"
         }
       },
-      "dcf_eur": 45681,
-      "wage_eur_pa": 35658,
+      "dcf_eur": 48560,
+      "wage_eur_pa": 37905,
       "coverage": 0.6,
-      "confidence": "high",
+      "confidence": "medium",
       "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
       "assumptions": {
         "league_base_eur": 150000.0,
@@ -869,10 +920,118 @@
         "physical_elasticity": 1.6,
         "injury_cost_per_match_eur": 0.0
       },
-      "display": "Yuta Komatsu",
-      "photo": "media/portraits/467327.png",
-      "portrait": "media/portraits/467327.png",
-      "minutes": 61.0
+      "display": "Sota Tsuda",
+      "photo": "media/portraits/467262.png",
+      "portrait": "media/portraits/467262.png",
+      "minutes": 44.92
+    },
+    {
+      "player": "467257",
+      "value_eur": 163654,
+      "provenance": "modelled",
+      "index": {
+        "index": 47.8,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.3944
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0868
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 24.0663
+          },
+          "hsr_p90": {
+            "score": 33.2,
+            "weight": 0.1,
+            "value": 670.1055
+          },
+          "sprint_p90": {
+            "score": 7.1,
+            "weight": 0.05,
+            "value": 81.7243
+          }
+        }
+      },
+      "risk": {
+        "risk": 52.6,
+        "coverage": 0.7,
+        "parts": {
+          "gait_asymmetry": {
+            "score": 66.9,
+            "weight": 0.35,
+            "value": 5.9755
+          },
+          "cod_asymmetry": {
+            "score": 28.0,
+            "weight": 0.35,
+            "value": 16.404
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 1.35,
+          "note": "CF (forward)"
+        },
+        "physical": {
+          "factor": 0.931,
+          "note": "index 47.8 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.869,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 46125,
+      "wage_eur_pa": 36004,
+      "coverage": 0.6,
+      "confidence": "medium",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Takaki Nagano",
+      "photo": "media/portraits/467257.png",
+      "portrait": "media/portraits/467257.png",
+      "minutes": 45.05
     },
     {
       "player": "467246",
@@ -977,9 +1136,127 @@
         "injury_cost_per_match_eur": 0.0
       },
       "display": "Yu Nagaoka",
-      "photo": null,
-      "portrait": null,
+      "photo": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/28242/177405293564ab97457fcbe.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 長岡 優 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
+      "portrait": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/28242/177405293564ab97457fcbe.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 長岡 優 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
       "minutes": 45.05
+    },
+    {
+      "player": "467327",
+      "value_eur": 159132,
+      "provenance": "modelled",
+      "index": {
+        "index": 51.5,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.637
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.1329
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 19.6976
+          },
+          "hsr_p90": {
+            "score": 55.7,
+            "weight": 0.1,
+            "value": 959.5941
+          },
+          "sprint_p90": {
+            "score": 6.3,
+            "weight": 0.05,
+            "value": 77.6323
+          }
+        }
+      },
+      "risk": {
+        "risk": 76.2,
+        "coverage": 0.7,
+        "parts": {
+          "gait_asymmetry": {
+            "score": 17.8,
+            "weight": 0.35,
+            "value": 12.2878
+          },
+          "cod_asymmetry": {
+            "score": 29.8,
+            "weight": 0.35,
+            "value": 16.0393
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 1.25,
+          "note": "LW (winger)"
+        },
+        "physical": {
+          "factor": 1.048,
+          "note": "index 51.5 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.809,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 44850,
+      "wage_eur_pa": 35009,
+      "coverage": 0.6,
+      "confidence": "high",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Yuta Komatsu",
+      "photo": "media/portraits/467327.png",
+      "portrait": "media/portraits/467327.png",
+      "minutes": 61.0
     },
     {
       "player": "467331",
@@ -1034,7 +1311,7 @@
         "parts": {
           "gait_asymmetry": {
             "score": null,
-            "why": "no trajectory-verified pose window for this player yet"
+            "why": "withheld by the kit audit: the window's boxes show white-kitted bodies where the sheet says blue (#6 home)"
           },
           "cod_asymmetry": {
             "score": 0.0,
@@ -1084,8 +1361,18 @@
         "injury_cost_per_match_eur": 0.0
       },
       "display": "Gakuto Tsumura",
-      "photo": "media/portraits/467331.png",
-      "portrait": "media/portraits/467331.png",
+      "photo": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/22145/1573973492642f7a4299c10.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 津村 岳杜 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
+      "portrait": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/22145/1573973492642f7a4299c10.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 津村 岳杜 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
       "minutes": 45.05
     },
     {
@@ -1190,116 +1477,19 @@
         "injury_cost_per_match_eur": 0.0
       },
       "display": "Toshiaki Baba",
-      "photo": null,
-      "portrait": null,
+      "photo": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/19042/115383197064313684efa99.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 馬場 理彰 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
+      "portrait": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/19042/115383197064313684efa99.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 馬場 理彰 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
       "minutes": 20.95
-    },
-    {
-      "player": "467257",
-      "value_eur": 154515,
-      "provenance": "modelled",
-      "index": {
-        "index": 47.8,
-        "coverage": 0.6,
-        "parts": {
-          "v_max": {
-            "score": 0.0,
-            "weight": 0.2,
-            "value": 6.3944
-          },
-          "a_max": {
-            "score": null,
-            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
-          },
-          "f0": {
-            "score": null,
-            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
-          },
-          "d_capacity": {
-            "score": null,
-            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
-          },
-          "cod_deficit": {
-            "score": 100.0,
-            "weight": 0.15,
-            "value": 0.0868
-          },
-          "cod_speed_loss": {
-            "score": 100.0,
-            "weight": 0.1,
-            "value": 24.0663
-          },
-          "hsr_p90": {
-            "score": 33.2,
-            "weight": 0.1,
-            "value": 670.1055
-          },
-          "sprint_p90": {
-            "score": 7.1,
-            "weight": 0.05,
-            "value": 81.7243
-          }
-        }
-      },
-      "risk": {
-        "risk": 72.0,
-        "coverage": 0.35,
-        "parts": {
-          "gait_asymmetry": {
-            "score": null,
-            "why": "no trajectory-verified pose window for this player yet"
-          },
-          "cod_asymmetry": {
-            "score": 28.0,
-            "weight": 0.35,
-            "value": 16.404
-          },
-          "d_deficit": {
-            "score": null,
-            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
-          }
-        }
-      },
-      "factors": {
-        "age": {
-          "factor": 1.0,
-          "note": "age unknown: the largest single driver of value is missing"
-        },
-        "position": {
-          "factor": 1.35,
-          "note": "CF (forward)"
-        },
-        "physical": {
-          "factor": 0.931,
-          "note": "index 47.8 against an average of 50, elasticity 1.6"
-        },
-        "risk": {
-          "factor": 0.82,
-          "note": "up to a 25 percent discount at maximum modelled risk"
-        }
-      },
-      "dcf_eur": 43549,
-      "wage_eur_pa": 33993,
-      "coverage": 0.6,
-      "confidence": "medium",
-      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
-      "assumptions": {
-        "league_base_eur": 150000.0,
-        "peak_age": 26.5,
-        "age_spread": 5.0,
-        "youth_premium": 1.35,
-        "contract_years": 3.0,
-        "discount_rate": 0.1,
-        "wage_ratio": 0.22,
-        "squad_size": 25,
-        "capex_life_years": 5.0,
-        "physical_elasticity": 1.6,
-        "injury_cost_per_match_eur": 0.0
-      },
-      "display": "Takaki Nagano",
-      "photo": "media/portraits/467257.png",
-      "portrait": "media/portraits/467257.png",
-      "minutes": 45.05
     },
     {
       "player": "467255",
@@ -1403,13 +1593,23 @@
         "injury_cost_per_match_eur": 0.0
       },
       "display": "Reo Munemasa",
-      "photo": null,
-      "portrait": null,
+      "photo": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/28309/69665816164af5e0b12eb6.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 宗政 玲桜 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
+      "portrait": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/28309/69665816164af5e0b12eb6.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 宗政 玲桜 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
       "minutes": 20.95
     },
     {
-      "player": "467262",
-      "value_eur": 151539,
+      "player": "467351",
+      "value_eur": 153002,
       "provenance": "modelled",
       "index": {
         "index": 51.0,
@@ -1418,7 +1618,7 @@
           "v_max": {
             "score": 0.0,
             "weight": 0.2,
-            "value": 6.539
+            "value": 6.5015
           },
           "a_max": {
             "score": null,
@@ -1435,37 +1635,38 @@
           "cod_deficit": {
             "score": 100.0,
             "weight": 0.15,
-            "value": 0.1023
+            "value": 0.0766
           },
           "cod_speed_loss": {
             "score": 100.0,
             "weight": 0.1,
-            "value": 25.0781
+            "value": 19.5736
           },
           "hsr_p90": {
-            "score": 55.2,
+            "score": 53.0,
             "weight": 0.1,
-            "value": 952.105
+            "value": 923.8679
           },
           "sprint_p90": {
-            "score": 2.0,
+            "score": 5.7,
             "weight": 0.05,
-            "value": 54.943
+            "value": 74.407
           }
         }
       },
       "risk": {
-        "risk": 86.8,
-        "coverage": 0.35,
+        "risk": 70.6,
+        "coverage": 0.7,
         "parts": {
           "gait_asymmetry": {
-            "score": null,
-            "why": "only 28 usable skeletons in the best window; 40 needed"
+            "score": 58.9,
+            "weight": 0.35,
+            "value": 7.0048
           },
           "cod_asymmetry": {
-            "score": 13.2,
+            "score": 0.0,
             "weight": 0.35,
-            "value": 19.3657
+            "value": 47.3569
           },
           "d_deficit": {
             "score": null,
@@ -1479,22 +1680,22 @@
           "note": "age unknown: the largest single driver of value is missing"
         },
         "position": {
-          "factor": 1.25,
-          "note": "RW (winger)"
+          "factor": 1.2,
+          "note": "CAM (attacking midfielder)"
         },
         "physical": {
           "factor": 1.032,
           "note": "index 51.0 against an average of 50, elasticity 1.6"
         },
         "risk": {
-          "factor": 0.783,
+          "factor": 0.824,
           "note": "up to a 25 percent discount at maximum modelled risk"
         }
       },
-      "dcf_eur": 42710,
-      "wage_eur_pa": 33338,
+      "dcf_eur": 43123,
+      "wage_eur_pa": 33660,
       "coverage": 0.6,
-      "confidence": "medium",
+      "confidence": "high",
       "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
       "assumptions": {
         "league_base_eur": 150000.0,
@@ -1509,10 +1710,10 @@
         "physical_elasticity": 1.6,
         "injury_cost_per_match_eur": 0.0
       },
-      "display": "Sota Tsuda",
-      "photo": "media/portraits/467262.png",
-      "portrait": "media/portraits/467262.png",
-      "minutes": 44.92
+      "display": "Yudai Yamada",
+      "photo": "media/portraits/467351.png",
+      "portrait": "media/portraits/467351.png",
+      "minutes": 60.99
     },
     {
       "player": "467468",
@@ -1724,116 +1925,19 @@
         "injury_cost_per_match_eur": 0.0
       },
       "display": "Haruka Suzuki",
-      "photo": null,
-      "portrait": null,
+      "photo": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/user/22341/959463536642ea1419a1b8.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 鈴木 遼 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
+      "portrait": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/user/22341/959463536642ea1419a1b8.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 鈴木 遼 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
       "minutes": 37.37
-    },
-    {
-      "player": "467351",
-      "value_eur": 139346,
-      "provenance": "modelled",
-      "index": {
-        "index": 51.0,
-        "coverage": 0.6,
-        "parts": {
-          "v_max": {
-            "score": 0.0,
-            "weight": 0.2,
-            "value": 6.5015
-          },
-          "a_max": {
-            "score": null,
-            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
-          },
-          "f0": {
-            "score": null,
-            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
-          },
-          "d_capacity": {
-            "score": null,
-            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
-          },
-          "cod_deficit": {
-            "score": 100.0,
-            "weight": 0.15,
-            "value": 0.0766
-          },
-          "cod_speed_loss": {
-            "score": 100.0,
-            "weight": 0.1,
-            "value": 19.5736
-          },
-          "hsr_p90": {
-            "score": 53.0,
-            "weight": 0.1,
-            "value": 923.8679
-          },
-          "sprint_p90": {
-            "score": 5.7,
-            "weight": 0.05,
-            "value": 74.407
-          }
-        }
-      },
-      "risk": {
-        "risk": 100.0,
-        "coverage": 0.35,
-        "parts": {
-          "gait_asymmetry": {
-            "score": null,
-            "why": "no trajectory-verified pose window for this player yet"
-          },
-          "cod_asymmetry": {
-            "score": 0.0,
-            "weight": 0.35,
-            "value": 47.3569
-          },
-          "d_deficit": {
-            "score": null,
-            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
-          }
-        }
-      },
-      "factors": {
-        "age": {
-          "factor": 1.0,
-          "note": "age unknown: the largest single driver of value is missing"
-        },
-        "position": {
-          "factor": 1.2,
-          "note": "CAM (attacking midfielder)"
-        },
-        "physical": {
-          "factor": 1.032,
-          "note": "index 51.0 against an average of 50, elasticity 1.6"
-        },
-        "risk": {
-          "factor": 0.75,
-          "note": "up to a 25 percent discount at maximum modelled risk"
-        }
-      },
-      "dcf_eur": 39274,
-      "wage_eur_pa": 30656,
-      "coverage": 0.6,
-      "confidence": "high",
-      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
-      "assumptions": {
-        "league_base_eur": 150000.0,
-        "peak_age": 26.5,
-        "age_spread": 5.0,
-        "youth_premium": 1.35,
-        "contract_years": 3.0,
-        "discount_rate": 0.1,
-        "wage_ratio": 0.22,
-        "squad_size": 25,
-        "capex_life_years": 5.0,
-        "physical_elasticity": 1.6,
-        "injury_cost_per_match_eur": 0.0
-      },
-      "display": "Yudai Yamada",
-      "photo": "media/portraits/467351.png",
-      "portrait": "media/portraits/467351.png",
-      "minutes": 60.99
     },
     {
       "player": "467241",
@@ -1938,8 +2042,18 @@
         "injury_cost_per_match_eur": 0.0
       },
       "display": "Kazuma Matsumoto",
-      "photo": null,
-      "portrait": null,
+      "photo": {
+        "url": "https://web.archive.org/web/20250427055346im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/user/25346/158679577168019453dc557.jpg",
+        "page_url": "https://web.archive.org/web/20250427055346/https://www.tsukubashukyu.com/player",
+        "matched_by": "phonetic マツモト カズマ next to photo (roster prints kanji 松本 知真; handoff had 松本 和真) (photo from 2025-04-27 roster snapshot; the image file on the 2023 snapshot was never archived)",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
+      "portrait": {
+        "url": "https://web.archive.org/web/20250427055346im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/user/25346/158679577168019453dc557.jpg",
+        "page_url": "https://web.archive.org/web/20250427055346/https://www.tsukubashukyu.com/player",
+        "matched_by": "phonetic マツモト カズマ next to photo (roster prints kanji 松本 知真; handoff had 松本 和真) (photo from 2025-04-27 roster snapshot; the image file on the 2023 snapshot was never archived)",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
       "minutes": 44.92
     },
     {
@@ -2045,8 +2159,18 @@
         "injury_cost_per_match_eur": 0.0
       },
       "display": "Taiki Nishimura",
-      "photo": null,
-      "portrait": null,
+      "photo": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/user/22352/1096529028642e9edfc7afc.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 西村 大希 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
+      "portrait": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/user/22352/1096529028642e9edfc7afc.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 西村 大希 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
       "minutes": 44.92
     },
     {
@@ -2102,7 +2226,7 @@
         "parts": {
           "gait_asymmetry": {
             "score": null,
-            "why": "no trajectory-verified pose window for this player yet"
+            "why": "only 37 usable 3D reconstructions in the best window; 40 needed"
           },
           "cod_asymmetry": {
             "score": 0.0,
@@ -2152,13 +2276,23 @@
         "injury_cost_per_match_eur": 0.0
       },
       "display": "Yuto Ajiki",
-      "photo": null,
-      "portrait": null,
+      "photo": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/28230/119663104864a65f22bc417.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 安食 優斗 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
+      "portrait": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/28230/119663104864a65f22bc417.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 安食 優斗 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
       "minutes": 61.0
     },
     {
       "player": "467244",
-      "value_eur": 132737,
+      "value_eur": 132341,
       "provenance": "modelled",
       "index": {
         "index": 49.3,
@@ -2204,12 +2338,13 @@
         }
       },
       "risk": {
-        "risk": 98.3,
-        "coverage": 0.35,
+        "risk": 99.2,
+        "coverage": 0.7,
         "parts": {
           "gait_asymmetry": {
-            "score": null,
-            "why": "no trajectory-verified pose window for this player yet"
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 26.1537
           },
           "cod_asymmetry": {
             "score": 1.7,
@@ -2236,12 +2371,12 @@
           "note": "index 49.3 against an average of 50, elasticity 1.6"
         },
         "risk": {
-          "factor": 0.754,
+          "factor": 0.752,
           "note": "up to a 25 percent discount at maximum modelled risk"
         }
       },
-      "dcf_eur": 37411,
-      "wage_eur_pa": 29202,
+      "dcf_eur": 37299,
+      "wage_eur_pa": 29115,
       "coverage": 0.6,
       "confidence": "medium",
       "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
@@ -2262,6 +2397,114 @@
       "photo": "media/portraits/467244.png",
       "portrait": "media/portraits/467244.png",
       "minutes": 45.05
+    },
+    {
+      "player": "467249",
+      "value_eur": 131757,
+      "provenance": "modelled",
+      "index": {
+        "index": 51.9,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.5769
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.1124
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 22.9641
+          },
+          "hsr_p90": {
+            "score": 58.2,
+            "weight": 0.1,
+            "value": 991.6171
+          },
+          "sprint_p90": {
+            "score": 5.9,
+            "weight": 0.05,
+            "value": 75.4417
+          }
+        }
+      },
+      "risk": {
+        "risk": 69.0,
+        "coverage": 0.7,
+        "parts": {
+          "gait_asymmetry": {
+            "score": 62.0,
+            "weight": 0.35,
+            "value": 6.6032
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 33.4202
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 1.0,
+          "note": "CM (midfielder)"
+        },
+        "physical": {
+          "factor": 1.061,
+          "note": "index 51.9 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.828,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 37135,
+      "wage_eur_pa": 28987,
+      "coverage": 0.6,
+      "confidence": "high",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Ryoto Ashimura",
+      "photo": "media/portraits/467249.png",
+      "portrait": "media/portraits/467249.png",
+      "minutes": 68.95
     },
     {
       "player": "467239",
@@ -2316,7 +2559,7 @@
         "parts": {
           "gait_asymmetry": {
             "score": null,
-            "why": "no trajectory-verified pose window for this player yet"
+            "why": "withheld by the kit audit: the window's boxes show a blue-kitted body where the sheet says white (#48 away)"
           },
           "cod_asymmetry": {
             "score": 0.0,
@@ -2366,8 +2609,18 @@
         "injury_cost_per_match_eur": 0.0
       },
       "display": "Yuta Inagaki",
-      "photo": "media/portraits/467239.png",
-      "portrait": "media/portraits/467239.png",
+      "photo": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/22114/2111158083642f81d60483e.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 稲垣 勇太 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
+      "portrait": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/22114/2111158083642f81d60483e.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 稲垣 勇太 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
       "minutes": 45.05
     },
     {
@@ -2473,8 +2726,18 @@
         "injury_cost_per_match_eur": 0.0
       },
       "display": "Morito Miura",
-      "photo": null,
-      "portrait": null,
+      "photo": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/user/19647/1642488405623e7f1fe42a4.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 三浦 護人 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
+      "portrait": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/user/19647/1642488405623e7f1fe42a4.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 三浦 護人 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
       "minutes": 45.05
     },
     {
@@ -2580,121 +2843,23 @@
         "injury_cost_per_match_eur": 0.0
       },
       "display": "Jumpei Onishi",
-      "photo": null,
-      "portrait": null,
+      "photo": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/22117/1360073503642f7f97928b1.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 大西 純平 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
+      "portrait": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/22117/1360073503642f7f97928b1.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 大西 純平 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
       "minutes": 28.86
     },
     {
-      "player": "467249",
-      "value_eur": 119418,
-      "provenance": "modelled",
-      "index": {
-        "index": 51.9,
-        "coverage": 0.6,
-        "parts": {
-          "v_max": {
-            "score": 0.0,
-            "weight": 0.2,
-            "value": 6.5769
-          },
-          "a_max": {
-            "score": null,
-            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
-          },
-          "f0": {
-            "score": null,
-            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
-          },
-          "d_capacity": {
-            "score": null,
-            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
-          },
-          "cod_deficit": {
-            "score": 100.0,
-            "weight": 0.15,
-            "value": 0.1124
-          },
-          "cod_speed_loss": {
-            "score": 100.0,
-            "weight": 0.1,
-            "value": 22.9641
-          },
-          "hsr_p90": {
-            "score": 58.2,
-            "weight": 0.1,
-            "value": 991.6171
-          },
-          "sprint_p90": {
-            "score": 5.9,
-            "weight": 0.05,
-            "value": 75.4417
-          }
-        }
-      },
-      "risk": {
-        "risk": 100.0,
-        "coverage": 0.7,
-        "parts": {
-          "gait_asymmetry": {
-            "score": 0.0,
-            "weight": 0.35,
-            "value": 19.7174
-          },
-          "cod_asymmetry": {
-            "score": 0.0,
-            "weight": 0.35,
-            "value": 33.4202
-          },
-          "d_deficit": {
-            "score": null,
-            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
-          }
-        }
-      },
-      "factors": {
-        "age": {
-          "factor": 1.0,
-          "note": "age unknown: the largest single driver of value is missing"
-        },
-        "position": {
-          "factor": 1.0,
-          "note": "CM (midfielder)"
-        },
-        "physical": {
-          "factor": 1.061,
-          "note": "index 51.9 against an average of 50, elasticity 1.6"
-        },
-        "risk": {
-          "factor": 0.75,
-          "note": "up to a 25 percent discount at maximum modelled risk"
-        }
-      },
-      "dcf_eur": 33657,
-      "wage_eur_pa": 26272,
-      "coverage": 0.6,
-      "confidence": "high",
-      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
-      "assumptions": {
-        "league_base_eur": 150000.0,
-        "peak_age": 26.5,
-        "age_spread": 5.0,
-        "youth_premium": 1.35,
-        "contract_years": 3.0,
-        "discount_rate": 0.1,
-        "wage_ratio": 0.22,
-        "squad_size": 25,
-        "capex_life_years": 5.0,
-        "physical_elasticity": 1.6,
-        "injury_cost_per_match_eur": 0.0
-      },
-      "display": "Ryoto Ashimura",
-      "photo": "media/portraits/467249.png",
-      "portrait": "media/portraits/467249.png",
-      "minutes": 68.95
-    },
-    {
-      "player": "467260",
-      "value_eur": 109731,
+      "player": "467369",
+      "value_eur": 115751,
       "provenance": "modelled",
       "index": {
         "index": 47.5,
@@ -2703,7 +2868,7 @@
           "v_max": {
             "score": 0.0,
             "weight": 0.2,
-            "value": 6.4379
+            "value": 6.6594
           },
           "a_max": {
             "score": null,
@@ -2720,37 +2885,38 @@
           "cod_deficit": {
             "score": 100.0,
             "weight": 0.15,
-            "value": 0.1045
+            "value": 0.1353
           },
           "cod_speed_loss": {
             "score": 100.0,
             "weight": 0.1,
-            "value": 16.3147
+            "value": 19.2457
           },
           "hsr_p90": {
-            "score": 32.8,
+            "score": 30.4,
             "weight": 0.1,
-            "value": 665.2105
+            "value": 633.3564
           },
           "sprint_p90": {
-            "score": 4.2,
+            "score": 8.8,
             "weight": 0.05,
-            "value": 66.746
+            "value": 90.7214
           }
         }
       },
       "risk": {
-        "risk": 26.3,
-        "coverage": 0.35,
+        "risk": 5.8,
+        "coverage": 0.7,
         "parts": {
           "gait_asymmetry": {
-            "score": null,
-            "why": "no trajectory-verified pose window for this player yet"
+            "score": 88.5,
+            "weight": 0.35,
+            "value": 3.1955
           },
           "cod_asymmetry": {
-            "score": 73.7,
+            "score": 100.0,
             "weight": 0.35,
-            "value": 7.2649
+            "value": 1.6232
           },
           "d_deficit": {
             "score": null,
@@ -2772,12 +2938,12 @@
           "note": "index 47.5 against an average of 50, elasticity 1.6"
         },
         "risk": {
-          "factor": 0.934,
+          "factor": 0.986,
           "note": "up to a 25 percent discount at maximum modelled risk"
         }
       },
-      "dcf_eur": 30927,
-      "wage_eur_pa": 24141,
+      "dcf_eur": 32624,
+      "wage_eur_pa": 25465,
       "coverage": 0.6,
       "confidence": "medium",
       "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
@@ -2794,10 +2960,226 @@
         "physical_elasticity": 1.6,
         "injury_cost_per_match_eur": 0.0
       },
-      "display": "Sota Miyazawa",
-      "photo": "media/portraits/467260.png",
-      "portrait": "media/portraits/467260.png",
-      "minutes": 45.05
+      "display": "Ryoya Ogawa",
+      "photo": "media/portraits/467369.png",
+      "portrait": "media/portraits/467369.png",
+      "minutes": 36.4
+    },
+    {
+      "player": "467372",
+      "value_eur": 114310,
+      "provenance": "modelled",
+      "index": {
+        "index": 47.5,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.3978
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0903
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 17.4554
+          },
+          "hsr_p90": {
+            "score": 33.8,
+            "weight": 0.1,
+            "value": 677.9502
+          },
+          "sprint_p90": {
+            "score": 2.6,
+            "weight": 0.05,
+            "value": 58.1279
+          }
+        }
+      },
+      "risk": {
+        "risk": 69.1,
+        "coverage": 0.7,
+        "parts": {
+          "gait_asymmetry": {
+            "score": 61.8,
+            "weight": 0.35,
+            "value": 6.6256
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 52.62
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 1.0,
+          "note": "CM (midfielder)"
+        },
+        "physical": {
+          "factor": 0.921,
+          "note": "index 47.5 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.827,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 32218,
+      "wage_eur_pa": 25148,
+      "coverage": 0.6,
+      "confidence": "high",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Kensuke Sano",
+      "photo": "media/portraits/467372.png",
+      "portrait": "media/portraits/467372.png",
+      "minutes": 60.88
+    },
+    {
+      "player": "467353",
+      "value_eur": 109972,
+      "provenance": "modelled",
+      "index": {
+        "index": 50.9,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.6764
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0787
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 16.2574
+          },
+          "hsr_p90": {
+            "score": 48.2,
+            "weight": 0.1,
+            "value": 862.0493
+          },
+          "sprint_p90": {
+            "score": 14.4,
+            "weight": 0.05,
+            "value": 120.6249
+          }
+        }
+      },
+      "risk": {
+        "risk": 64.7,
+        "coverage": 0.7,
+        "parts": {
+          "gait_asymmetry": {
+            "score": 70.6,
+            "weight": 0.35,
+            "value": 5.4927
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 59.9177
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 0.85,
+          "note": "CB (centre-back)"
+        },
+        "physical": {
+          "factor": 1.029,
+          "note": "index 50.9 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.838,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 30995,
+      "wage_eur_pa": 24194,
+      "coverage": 0.6,
+      "confidence": "medium",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Shota Mitsui",
+      "photo": "media/portraits/467353.png",
+      "portrait": "media/portraits/467353.png",
+      "minutes": 46.92
     },
     {
       "player": "467330",
@@ -2901,8 +3283,18 @@
         "injury_cost_per_match_eur": 0.0
       },
       "display": "Ryoma Goto",
-      "photo": null,
-      "portrait": null,
+      "photo": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/22128/598431007642f7d7c1ac9b.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 後藤 良磨 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
+      "portrait": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/22128/598431007642f7d7c1ac9b.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 後藤 良磨 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
       "minutes": 28.88
     },
     {
@@ -2959,7 +3351,7 @@
           "gait_asymmetry": {
             "score": 0.0,
             "weight": 0.35,
-            "value": 35.034
+            "value": 16.5514
           },
           "cod_asymmetry": {
             "score": 100.0,
@@ -3012,6 +3404,114 @@
       "photo": "media/portraits/467251.png",
       "portrait": "media/portraits/467251.png",
       "minutes": 44.92
+    },
+    {
+      "player": "467258",
+      "value_eur": 107243,
+      "provenance": "modelled",
+      "index": {
+        "index": 47.6,
+        "coverage": 0.6,
+        "parts": {
+          "v_max": {
+            "score": 0.0,
+            "weight": 0.2,
+            "value": 6.2981
+          },
+          "a_max": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "f0": {
+            "score": null,
+            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
+          },
+          "d_capacity": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          },
+          "cod_deficit": {
+            "score": 100.0,
+            "weight": 0.15,
+            "value": 0.0834
+          },
+          "cod_speed_loss": {
+            "score": 100.0,
+            "weight": 0.1,
+            "value": 18.3862
+          },
+          "hsr_p90": {
+            "score": 34.9,
+            "weight": 0.1,
+            "value": 690.9507
+          },
+          "sprint_p90": {
+            "score": 2.1,
+            "weight": 0.05,
+            "value": 55.3252
+          }
+        }
+      },
+      "risk": {
+        "risk": 90.6,
+        "coverage": 0.7,
+        "parts": {
+          "gait_asymmetry": {
+            "score": 18.9,
+            "weight": 0.35,
+            "value": 12.1439
+          },
+          "cod_asymmetry": {
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 48.9249
+          },
+          "d_deficit": {
+            "score": null,
+            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
+          }
+        }
+      },
+      "factors": {
+        "age": {
+          "factor": 1.0,
+          "note": "age unknown: the largest single driver of value is missing"
+        },
+        "position": {
+          "factor": 1.0,
+          "note": "CM (midfielder)"
+        },
+        "physical": {
+          "factor": 0.924,
+          "note": "index 47.6 against an average of 50, elasticity 1.6"
+        },
+        "risk": {
+          "factor": 0.774,
+          "note": "up to a 25 percent discount at maximum modelled risk"
+        }
+      },
+      "dcf_eur": 30226,
+      "wage_eur_pa": 23594,
+      "coverage": 0.6,
+      "confidence": "high",
+      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
+      "assumptions": {
+        "league_base_eur": 150000.0,
+        "peak_age": 26.5,
+        "age_spread": 5.0,
+        "youth_premium": 1.35,
+        "contract_years": 3.0,
+        "discount_rate": 0.1,
+        "wage_ratio": 0.22,
+        "squad_size": 25,
+        "capex_life_years": 5.0,
+        "physical_elasticity": 1.6,
+        "injury_cost_per_match_eur": 0.0
+      },
+      "display": "Ren Sasaki",
+      "photo": "media/portraits/467258.png",
+      "portrait": "media/portraits/467258.png",
+      "minutes": 68.95
     },
     {
       "player": "467357",
@@ -3116,333 +3616,19 @@
         "injury_cost_per_match_eur": 0.0
       },
       "display": "Yudai Morita",
-      "photo": null,
-      "portrait": null,
+      "photo": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/22189/137922190642ea91ba9d61.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 森田 雄大 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
+      "portrait": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/22189/137922190642ea91ba9d61.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 森田 雄大 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
       "minutes": 28.86
-    },
-    {
-      "player": "467369",
-      "value_eur": 104740,
-      "provenance": "modelled",
-      "index": {
-        "index": 47.5,
-        "coverage": 0.6,
-        "parts": {
-          "v_max": {
-            "score": 0.0,
-            "weight": 0.2,
-            "value": 6.6594
-          },
-          "a_max": {
-            "score": null,
-            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
-          },
-          "f0": {
-            "score": null,
-            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
-          },
-          "d_capacity": {
-            "score": null,
-            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
-          },
-          "cod_deficit": {
-            "score": 100.0,
-            "weight": 0.15,
-            "value": 0.1353
-          },
-          "cod_speed_loss": {
-            "score": 100.0,
-            "weight": 0.1,
-            "value": 19.2457
-          },
-          "hsr_p90": {
-            "score": 30.4,
-            "weight": 0.1,
-            "value": 633.3564
-          },
-          "sprint_p90": {
-            "score": 8.8,
-            "weight": 0.05,
-            "value": 90.7214
-          }
-        }
-      },
-      "risk": {
-        "risk": 43.3,
-        "coverage": 0.7,
-        "parts": {
-          "gait_asymmetry": {
-            "score": 13.5,
-            "weight": 0.35,
-            "value": 12.8363
-          },
-          "cod_asymmetry": {
-            "score": 100.0,
-            "weight": 0.35,
-            "value": 1.6232
-          },
-          "d_deficit": {
-            "score": null,
-            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
-          }
-        }
-      },
-      "factors": {
-        "age": {
-          "factor": 1.0,
-          "note": "age unknown: the largest single driver of value is missing"
-        },
-        "position": {
-          "factor": 0.85,
-          "note": "CB (centre-back)"
-        },
-        "physical": {
-          "factor": 0.921,
-          "note": "index 47.5 against an average of 50, elasticity 1.6"
-        },
-        "risk": {
-          "factor": 0.892,
-          "note": "up to a 25 percent discount at maximum modelled risk"
-        }
-      },
-      "dcf_eur": 29520,
-      "wage_eur_pa": 23043,
-      "coverage": 0.6,
-      "confidence": "medium",
-      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
-      "assumptions": {
-        "league_base_eur": 150000.0,
-        "peak_age": 26.5,
-        "age_spread": 5.0,
-        "youth_premium": 1.35,
-        "contract_years": 3.0,
-        "discount_rate": 0.1,
-        "wage_ratio": 0.22,
-        "squad_size": 25,
-        "capex_life_years": 5.0,
-        "physical_elasticity": 1.6,
-        "injury_cost_per_match_eur": 0.0
-      },
-      "display": "Ryoya Ogawa",
-      "photo": "media/portraits/467369.png",
-      "portrait": "media/portraits/467369.png",
-      "minutes": 36.4
-    },
-    {
-      "player": "467258",
-      "value_eur": 103985,
-      "provenance": "modelled",
-      "index": {
-        "index": 47.6,
-        "coverage": 0.6,
-        "parts": {
-          "v_max": {
-            "score": 0.0,
-            "weight": 0.2,
-            "value": 6.2981
-          },
-          "a_max": {
-            "score": null,
-            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
-          },
-          "f0": {
-            "score": null,
-            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
-          },
-          "d_capacity": {
-            "score": null,
-            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
-          },
-          "cod_deficit": {
-            "score": 100.0,
-            "weight": 0.15,
-            "value": 0.0834
-          },
-          "cod_speed_loss": {
-            "score": 100.0,
-            "weight": 0.1,
-            "value": 18.3862
-          },
-          "hsr_p90": {
-            "score": 34.9,
-            "weight": 0.1,
-            "value": 690.9507
-          },
-          "sprint_p90": {
-            "score": 2.1,
-            "weight": 0.05,
-            "value": 55.3252
-          }
-        }
-      },
-      "risk": {
-        "risk": 100.0,
-        "coverage": 0.7,
-        "parts": {
-          "gait_asymmetry": {
-            "score": 0.0,
-            "weight": 0.35,
-            "value": 24.1959
-          },
-          "cod_asymmetry": {
-            "score": 0.0,
-            "weight": 0.35,
-            "value": 48.9249
-          },
-          "d_deficit": {
-            "score": null,
-            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
-          }
-        }
-      },
-      "factors": {
-        "age": {
-          "factor": 1.0,
-          "note": "age unknown: the largest single driver of value is missing"
-        },
-        "position": {
-          "factor": 1.0,
-          "note": "CM (midfielder)"
-        },
-        "physical": {
-          "factor": 0.924,
-          "note": "index 47.6 against an average of 50, elasticity 1.6"
-        },
-        "risk": {
-          "factor": 0.75,
-          "note": "up to a 25 percent discount at maximum modelled risk"
-        }
-      },
-      "dcf_eur": 29308,
-      "wage_eur_pa": 22877,
-      "coverage": 0.6,
-      "confidence": "high",
-      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
-      "assumptions": {
-        "league_base_eur": 150000.0,
-        "peak_age": 26.5,
-        "age_spread": 5.0,
-        "youth_premium": 1.35,
-        "contract_years": 3.0,
-        "discount_rate": 0.1,
-        "wage_ratio": 0.22,
-        "squad_size": 25,
-        "capex_life_years": 5.0,
-        "physical_elasticity": 1.6,
-        "injury_cost_per_match_eur": 0.0
-      },
-      "display": "Ren Sasaki",
-      "photo": "media/portraits/467258.png",
-      "portrait": "media/portraits/467258.png",
-      "minutes": 68.95
-    },
-    {
-      "player": "467372",
-      "value_eur": 103636,
-      "provenance": "modelled",
-      "index": {
-        "index": 47.5,
-        "coverage": 0.6,
-        "parts": {
-          "v_max": {
-            "score": 0.0,
-            "weight": 0.2,
-            "value": 6.3978
-          },
-          "a_max": {
-            "score": null,
-            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
-          },
-          "f0": {
-            "score": null,
-            "why": "match play offered no standing sprint to fit, and the tracker's quantisation rules out the in-situ acceleration-speed profile; a force-velocity profile needs dedicated sprint testing"
-          },
-          "d_capacity": {
-            "score": null,
-            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
-          },
-          "cod_deficit": {
-            "score": 100.0,
-            "weight": 0.15,
-            "value": 0.0903
-          },
-          "cod_speed_loss": {
-            "score": 100.0,
-            "weight": 0.1,
-            "value": 17.4554
-          },
-          "hsr_p90": {
-            "score": 33.8,
-            "weight": 0.1,
-            "value": 677.9502
-          },
-          "sprint_p90": {
-            "score": 2.6,
-            "weight": 0.05,
-            "value": 58.1279
-          }
-        }
-      },
-      "risk": {
-        "risk": 100.0,
-        "coverage": 0.7,
-        "parts": {
-          "gait_asymmetry": {
-            "score": 0.0,
-            "weight": 0.35,
-            "value": 27.7347
-          },
-          "cod_asymmetry": {
-            "score": 0.0,
-            "weight": 0.35,
-            "value": 52.62
-          },
-          "d_deficit": {
-            "score": null,
-            "why": "withheld: the acceleration channel's noise floor (3.7 m/s^2 RMS, measured while players stand near-still) sits above the effort threshold; effort detection needs LPS/GPS athlete tracking or higher-resolution video"
-          }
-        }
-      },
-      "factors": {
-        "age": {
-          "factor": 1.0,
-          "note": "age unknown: the largest single driver of value is missing"
-        },
-        "position": {
-          "factor": 1.0,
-          "note": "CM (midfielder)"
-        },
-        "physical": {
-          "factor": 0.921,
-          "note": "index 47.5 against an average of 50, elasticity 1.6"
-        },
-        "risk": {
-          "factor": 0.75,
-          "note": "up to a 25 percent discount at maximum modelled risk"
-        }
-      },
-      "dcf_eur": 29209,
-      "wage_eur_pa": 22800,
-      "coverage": 0.6,
-      "confidence": "high",
-      "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
-      "assumptions": {
-        "league_base_eur": 150000.0,
-        "peak_age": 26.5,
-        "age_spread": 5.0,
-        "youth_premium": 1.35,
-        "contract_years": 3.0,
-        "discount_rate": 0.1,
-        "wage_ratio": 0.22,
-        "squad_size": 25,
-        "capex_life_years": 5.0,
-        "physical_elasticity": 1.6,
-        "injury_cost_per_match_eur": 0.0
-      },
-      "display": "Kensuke Sano",
-      "photo": "media/portraits/467372.png",
-      "portrait": "media/portraits/467372.png",
-      "minutes": 60.88
     },
     {
       "player": "467470",
@@ -3654,8 +3840,18 @@
         "injury_cost_per_match_eur": 0.0
       },
       "display": "Takuya Kumaki",
-      "photo": null,
-      "portrait": null,
+      "photo": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/22126/1300788927642f7da2a7f37.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 熊木 拓也 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
+      "portrait": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/22126/1300788927642f7da2a7f37.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 熊木 拓也 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
       "minutes": 20.97
     },
     {
@@ -3761,22 +3957,32 @@
         "injury_cost_per_match_eur": 0.0
       },
       "display": "Shun Urabe",
-      "photo": null,
-      "portrait": null,
+      "photo": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/24474/1623021070642ea3bbdb887.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 浦部 舜 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
+      "portrait": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/24474/1623021070642ea3bbdb887.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 浦部 舜 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
       "minutes": 44.92
     },
     {
-      "player": "467353",
-      "value_eur": 98394,
+      "player": "467260",
+      "value_eur": 99601,
       "provenance": "modelled",
       "index": {
-        "index": 50.9,
+        "index": 47.5,
         "coverage": 0.6,
         "parts": {
           "v_max": {
             "score": 0.0,
             "weight": 0.2,
-            "value": 6.6764
+            "value": 6.4379
           },
           "a_max": {
             "score": null,
@@ -3793,38 +3999,38 @@
           "cod_deficit": {
             "score": 100.0,
             "weight": 0.15,
-            "value": 0.0787
+            "value": 0.1045
           },
           "cod_speed_loss": {
             "score": 100.0,
             "weight": 0.1,
-            "value": 16.2574
+            "value": 16.3147
           },
           "hsr_p90": {
-            "score": 48.2,
+            "score": 32.8,
             "weight": 0.1,
-            "value": 862.0493
+            "value": 665.2105
           },
           "sprint_p90": {
-            "score": 14.4,
+            "score": 4.2,
             "weight": 0.05,
-            "value": 120.6249
+            "value": 66.746
           }
         }
       },
       "risk": {
-        "risk": 100.0,
+        "risk": 60.8,
         "coverage": 0.7,
         "parts": {
           "gait_asymmetry": {
-            "score": 0.0,
+            "score": 4.8,
             "weight": 0.35,
-            "value": 21.6843
+            "value": 13.9581
           },
           "cod_asymmetry": {
-            "score": 0.0,
+            "score": 73.7,
             "weight": 0.35,
-            "value": 59.9177
+            "value": 7.2649
           },
           "d_deficit": {
             "score": null,
@@ -3842,16 +4048,16 @@
           "note": "CB (centre-back)"
         },
         "physical": {
-          "factor": 1.029,
-          "note": "index 50.9 against an average of 50, elasticity 1.6"
+          "factor": 0.921,
+          "note": "index 47.5 against an average of 50, elasticity 1.6"
         },
         "risk": {
-          "factor": 0.75,
+          "factor": 0.848,
           "note": "up to a 25 percent discount at maximum modelled risk"
         }
       },
-      "dcf_eur": 27732,
-      "wage_eur_pa": 21647,
+      "dcf_eur": 28072,
+      "wage_eur_pa": 21912,
       "coverage": 0.6,
       "confidence": "medium",
       "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
@@ -3868,10 +4074,10 @@
         "physical_elasticity": 1.6,
         "injury_cost_per_match_eur": 0.0
       },
-      "display": "Shota Mitsui",
-      "photo": "media/portraits/467353.png",
-      "portrait": "media/portraits/467353.png",
-      "minutes": 46.92
+      "display": "Sota Miyazawa",
+      "photo": "media/portraits/467260.png",
+      "portrait": "media/portraits/467260.png",
+      "minutes": 45.05
     },
     {
       "player": "467367",
@@ -3922,11 +4128,12 @@
       },
       "risk": {
         "risk": 100.0,
-        "coverage": 0.35,
+        "coverage": 0.7,
         "parts": {
           "gait_asymmetry": {
-            "score": null,
-            "why": "no trajectory-verified pose window for this player yet"
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 16.4376
           },
           "cod_asymmetry": {
             "score": 0.0,
@@ -4083,13 +4290,23 @@
         "injury_cost_per_match_eur": 0.0
       },
       "display": "Ryusei Fukuda",
-      "photo": null,
-      "portrait": null,
+      "photo": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/19055/8648953506431342347acc.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 福田 龍星 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
+      "portrait": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/19055/8648953506431342347acc.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 福田 龍星 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
       "minutes": 20.99
     },
     {
       "player": "467256",
-      "value_eur": 87637,
+      "value_eur": 92753,
       "provenance": "modelled",
       "index": {
         "index": 45.6,
@@ -4135,13 +4352,12 @@
         }
       },
       "risk": {
-        "risk": 81.4,
-        "coverage": 0.7,
+        "risk": 62.8,
+        "coverage": 0.35,
         "parts": {
           "gait_asymmetry": {
-            "score": 0.0,
-            "weight": 0.35,
-            "value": 17.8093
+            "score": null,
+            "why": "withheld by the kit audit: the window's boxes centre a blue-kitted body where the sheet says white (#44 away)"
           },
           "cod_asymmetry": {
             "score": 37.2,
@@ -4168,12 +4384,12 @@
           "note": "index 45.6 against an average of 50, elasticity 1.6"
         },
         "risk": {
-          "factor": 0.796,
+          "factor": 0.843,
           "note": "up to a 25 percent discount at maximum modelled risk"
         }
       },
-      "dcf_eur": 24700,
-      "wage_eur_pa": 19280,
+      "dcf_eur": 26142,
+      "wage_eur_pa": 20406,
       "coverage": 0.6,
       "confidence": "high",
       "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
@@ -4191,8 +4407,18 @@
         "injury_cost_per_match_eur": 0.0
       },
       "display": "Tsubasa Tanaka",
-      "photo": "media/portraits/467256.png",
-      "portrait": "media/portraits/467256.png",
+      "photo": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/22140/649555707642f7b681c256.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 田中 翼 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
+      "portrait": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/22140/649555707642f7b681c256.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 田中 翼 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
       "minutes": 68.95
     },
     {
@@ -4248,7 +4474,7 @@
         "parts": {
           "gait_asymmetry": {
             "score": null,
-            "why": "no trajectory-verified pose window for this player yet"
+            "why": "withheld by the kit audit: the window's boxes show white-kitted bodies where the sheet says blue (#46 home)"
           },
           "cod_asymmetry": {
             "score": 40.9,
@@ -4298,8 +4524,8 @@
         "injury_cost_per_match_eur": 0.0
       },
       "display": "B #46",
-      "photo": "media/portraits/467469.png",
-      "portrait": "media/portraits/467469.png",
+      "photo": null,
+      "portrait": null,
       "minutes": 45.05
     },
     {
@@ -4405,8 +4631,18 @@
         "injury_cost_per_match_eur": 0.0
       },
       "display": "Kaisei Ueda",
-      "photo": null,
-      "portrait": null,
+      "photo": {
+        "url": "https://web.archive.org/web/20250427055346im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/user/25342/778709747680194ddbfc29.jpg",
+        "page_url": "https://web.archive.org/web/20250427055346/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 上多 快生 next to photo (photo from 2025-04-27 roster snapshot; the image file on the 2023 snapshot was never archived)",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
+      "portrait": {
+        "url": "https://web.archive.org/web/20250427055346im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/user/25342/778709747680194ddbfc29.jpg",
+        "page_url": "https://web.archive.org/web/20250427055346/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 上多 快生 next to photo (photo from 2025-04-27 roster snapshot; the image file on the 2023 snapshot was never archived)",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
       "minutes": 68.95
     },
     {
@@ -4461,7 +4697,7 @@
         "parts": {
           "gait_asymmetry": {
             "score": null,
-            "why": "no trajectory-verified pose window for this player yet"
+            "why": "only 35 usable 3D reconstructions in the best window; 40 needed"
           },
           "cod_asymmetry": {
             "score": null,
@@ -4511,13 +4747,23 @@
         "injury_cost_per_match_eur": 0.0
       },
       "display": "Takumi Uneyama",
-      "photo": null,
-      "portrait": null,
+      "photo": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/19014/67412997764363aa3b3e6e.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 釆山 匠 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
+      "portrait": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/19014/67412997764363aa3b3e6e.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 釆山 匠 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
       "minutes": 45.05
     },
     {
       "player": "467247",
-      "value_eur": 69168,
+      "value_eur": 70680,
       "provenance": "modelled",
       "index": {
         "index": 41.7,
@@ -4563,12 +4809,13 @@
         }
       },
       "risk": {
-        "risk": 47.7,
-        "coverage": 0.35,
+        "risk": 40.0,
+        "coverage": 0.7,
         "parts": {
           "gait_asymmetry": {
-            "score": null,
-            "why": "only 8 usable skeletons in the best window; 40 needed"
+            "score": 67.6,
+            "weight": 0.35,
+            "value": 5.8757
           },
           "cod_asymmetry": {
             "score": 52.3,
@@ -4595,12 +4842,12 @@
           "note": "index 41.7 against an average of 50, elasticity 1.6"
         },
         "risk": {
-          "factor": 0.881,
+          "factor": 0.9,
           "note": "up to a 25 percent discount at maximum modelled risk"
         }
       },
-      "dcf_eur": 19495,
-      "wage_eur_pa": 15217,
+      "dcf_eur": 19921,
+      "wage_eur_pa": 15550,
       "coverage": 0.6,
       "confidence": "high",
       "caveat": "every term here is modelled. The footage contributes the physical index and the risk terms and nothing else.",
@@ -4618,8 +4865,18 @@
         "injury_cost_per_match_eur": 0.0
       },
       "display": "Ryusei Sato",
-      "photo": null,
-      "portrait": null,
+      "photo": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/user/22331/1352607258642ea28045006.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 佐藤 瑠星 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
+      "portrait": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/user/22331/1352607258642ea28045006.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 佐藤 瑠星 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
       "minutes": 68.89
     },
     {
@@ -4778,11 +5035,12 @@
       },
       "risk": {
         "risk": 100.0,
-        "coverage": 0.35,
+        "coverage": 0.7,
         "parts": {
           "gait_asymmetry": {
-            "score": null,
-            "why": "only 14 usable skeletons in the best window; 40 needed"
+            "score": 0.0,
+            "weight": 0.35,
+            "value": 21.984
           },
           "cod_asymmetry": {
             "score": 0.0,
@@ -4832,8 +5090,18 @@
         "injury_cost_per_match_eur": 0.0
       },
       "display": "Masaki Yuasa",
-      "photo": null,
-      "portrait": null,
+      "photo": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/28224/82540105164a6469628a98.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 湯浅 雅紀 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
+      "portrait": {
+        "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/28224/82540105164a6469628a98.jpg",
+        "page_url": "https://web.archive.org/web/20231207191459/https://www.tsukubashukyu.com/player",
+        "matched_by": "kanji name 湯浅 雅紀 next to photo",
+        "source": "official club roster (tsukubashukyu.com), Wayback snapshot"
+      },
       "minutes": 44.92
     }
   ],

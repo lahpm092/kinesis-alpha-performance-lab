@@ -29,7 +29,8 @@
    "digit_reads": 0,
    "frames_checked": 80,
    "rival": null
-  }
+  },
+  "kit_audit": null
  },
  "photo": {
   "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/28230/119663104864a65f22bc417.jpg",
@@ -201,77 +202,77 @@
    "u": "m^2",
    "p": "derived"
   },
-  "stride_freq": {
-   "v": null,
-   "u": "Hz",
-   "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
-  },
-  "stride_len": {
-   "v": null,
-   "u": "m",
-   "p": "derived",
-   "n": "no trajectory-verified pose window for this player yet"
-  },
   "contact_ratio": {
    "v": null,
    "u": "%",
    "p": "derived",
-   "n": "no trajectory-verified pose window for this player yet"
-  },
-  "trunk_lean_accel": {
-   "v": null,
-   "u": "deg",
-   "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
-  },
-  "trunk_lean_max": {
-   "v": null,
-   "u": "deg",
-   "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
-  },
-  "knee_flex_swing": {
-   "v": null,
-   "u": "deg",
-   "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
-  },
-  "knee_ext_vel": {
-   "v": null,
-   "u": "deg/s",
-   "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
-  },
-  "hip_ext_vel": {
-   "v": null,
-   "u": "deg/s",
-   "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
-  },
-  "hip_rom": {
-   "v": null,
-   "u": "deg",
-   "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "25 fps cannot resolve ground contact"
   },
   "knee_valgus_cod": {
    "v": null,
    "u": "deg",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "needs a change-of-direction plant inside a verified window; the biomech window is a linear run"
   },
-  "plant_shin_angle": {
+  "stride_freq": {
+   "v": null,
+   "u": "Hz",
+   "p": "measured",
+   "n": "only 37 usable 3D reconstructions in the best window; 40 needed"
+  },
+  "stride_len": {
+   "v": null,
+   "u": "m",
+   "p": "derived",
+   "n": "only 37 usable 3D reconstructions in the best window; 40 needed"
+  },
+  "trunk_lean_accel": {
    "v": null,
    "u": "deg",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "only 37 usable 3D reconstructions in the best window; 40 needed"
+  },
+  "trunk_lean_max": {
+   "v": null,
+   "u": "deg",
+   "p": "measured",
+   "n": "only 37 usable 3D reconstructions in the best window; 40 needed"
+  },
+  "knee_flex_swing": {
+   "v": null,
+   "u": "deg",
+   "p": "measured",
+   "n": "only 37 usable 3D reconstructions in the best window; 40 needed"
+  },
+  "knee_ext_vel": {
+   "v": null,
+   "u": "deg/s",
+   "p": "measured",
+   "n": "only 37 usable 3D reconstructions in the best window; 40 needed"
+  },
+  "hip_ext_vel": {
+   "v": null,
+   "u": "deg/s",
+   "p": "measured",
+   "n": "only 37 usable 3D reconstructions in the best window; 40 needed"
+  },
+  "hip_rom": {
+   "v": null,
+   "u": "deg",
+   "p": "measured",
+   "n": "only 37 usable 3D reconstructions in the best window; 40 needed"
   },
   "gait_asymmetry": {
    "v": null,
    "u": "%",
    "p": "derived",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "only 37 usable 3D reconstructions in the best window; 40 needed"
+  },
+  "plant_shin_angle": {
+   "v": null,
+   "u": "deg",
+   "p": "measured",
+   "n": "only 37 usable 3D reconstructions in the best window; 40 needed"
   }
  },
  "bands": {

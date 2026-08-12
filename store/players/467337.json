@@ -11,8 +11,8 @@
   "label": "Tsukuba B"
  },
  "side": "home",
- "portrait": "media/portraits/467337.png",
- "portrait_why": null,
+ "portrait": null,
+ "portrait_why": "withheld by the kit audit: the window's boxes show white-kitted bodies where the sheet says blue (#10 home); OCR also read a neighbouring #8",
  "identity": {
   "method": "Bepro team sheet shipped with the dataset",
   "name_source": "team sheet",
@@ -33,7 +33,8 @@
     "n": 2,
     "w": 1.66
    }
-  }
+  },
+  "kit_audit": "failed: the window's boxes show white-kitted bodies where the sheet says blue (#10 home); OCR also read a neighbouring #8"
  },
  "photo": {
   "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/19075/545159575643130d3a36c0.jpg",
@@ -207,73 +208,73 @@
    "v": null,
    "u": "Hz",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show white-kitted bodies where the sheet says blue (#10 home); OCR also read a neighbouring #8"
   },
   "stride_len": {
    "v": null,
    "u": "m",
    "p": "derived",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show white-kitted bodies where the sheet says blue (#10 home); OCR also read a neighbouring #8"
   },
   "contact_ratio": {
    "v": null,
    "u": "%",
    "p": "derived",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show white-kitted bodies where the sheet says blue (#10 home); OCR also read a neighbouring #8"
   },
   "trunk_lean_accel": {
    "v": null,
    "u": "deg",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show white-kitted bodies where the sheet says blue (#10 home); OCR also read a neighbouring #8"
   },
   "trunk_lean_max": {
    "v": null,
    "u": "deg",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show white-kitted bodies where the sheet says blue (#10 home); OCR also read a neighbouring #8"
   },
   "knee_flex_swing": {
    "v": null,
    "u": "deg",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show white-kitted bodies where the sheet says blue (#10 home); OCR also read a neighbouring #8"
   },
   "knee_ext_vel": {
    "v": null,
    "u": "deg/s",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show white-kitted bodies where the sheet says blue (#10 home); OCR also read a neighbouring #8"
   },
   "hip_ext_vel": {
    "v": null,
    "u": "deg/s",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show white-kitted bodies where the sheet says blue (#10 home); OCR also read a neighbouring #8"
   },
   "hip_rom": {
    "v": null,
    "u": "deg",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show white-kitted bodies where the sheet says blue (#10 home); OCR also read a neighbouring #8"
   },
   "knee_valgus_cod": {
    "v": null,
    "u": "deg",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show white-kitted bodies where the sheet says blue (#10 home); OCR also read a neighbouring #8"
   },
   "plant_shin_angle": {
    "v": null,
    "u": "deg",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show white-kitted bodies where the sheet says blue (#10 home); OCR also read a neighbouring #8"
   },
   "gait_asymmetry": {
    "v": null,
    "u": "%",
    "p": "derived",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show white-kitted bodies where the sheet says blue (#10 home); OCR also read a neighbouring #8"
   }
  },
  "bands": {

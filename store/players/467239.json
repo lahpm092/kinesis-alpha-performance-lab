@@ -11,8 +11,8 @@
   "label": "Tsukuba C1"
  },
  "side": "away",
- "portrait": "media/portraits/467239.png",
- "portrait_why": null,
+ "portrait": null,
+ "portrait_why": "withheld by the kit audit: the window's boxes show a blue-kitted body where the sheet says white (#48 away)",
  "identity": {
   "method": "Bepro team sheet shipped with the dataset",
   "name_source": "team sheet",
@@ -29,7 +29,8 @@
    "digit_reads": 0,
    "frames_checked": 51,
    "rival": null
-  }
+  },
+  "kit_audit": "failed: the window's boxes show a blue-kitted body where the sheet says white (#48 away)"
  },
  "photo": {
   "url": "https://web.archive.org/web/20231207191459im_/https://d2a0v1x7qvxl6c.cloudfront.net/files/spohp/u_user/22114/2111158083642f81d60483e.jpg",
@@ -203,73 +204,73 @@
    "v": null,
    "u": "Hz",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show a blue-kitted body where the sheet says white (#48 away)"
   },
   "stride_len": {
    "v": null,
    "u": "m",
    "p": "derived",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show a blue-kitted body where the sheet says white (#48 away)"
   },
   "contact_ratio": {
    "v": null,
    "u": "%",
    "p": "derived",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show a blue-kitted body where the sheet says white (#48 away)"
   },
   "trunk_lean_accel": {
    "v": null,
    "u": "deg",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show a blue-kitted body where the sheet says white (#48 away)"
   },
   "trunk_lean_max": {
    "v": null,
    "u": "deg",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show a blue-kitted body where the sheet says white (#48 away)"
   },
   "knee_flex_swing": {
    "v": null,
    "u": "deg",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show a blue-kitted body where the sheet says white (#48 away)"
   },
   "knee_ext_vel": {
    "v": null,
    "u": "deg/s",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show a blue-kitted body where the sheet says white (#48 away)"
   },
   "hip_ext_vel": {
    "v": null,
    "u": "deg/s",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show a blue-kitted body where the sheet says white (#48 away)"
   },
   "hip_rom": {
    "v": null,
    "u": "deg",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show a blue-kitted body where the sheet says white (#48 away)"
   },
   "knee_valgus_cod": {
    "v": null,
    "u": "deg",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show a blue-kitted body where the sheet says white (#48 away)"
   },
   "plant_shin_angle": {
    "v": null,
    "u": "deg",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show a blue-kitted body where the sheet says white (#48 away)"
   },
   "gait_asymmetry": {
    "v": null,
    "u": "%",
    "p": "derived",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show a blue-kitted body where the sheet says white (#48 away)"
   }
  },
  "bands": {

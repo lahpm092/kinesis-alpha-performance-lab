@@ -44,12 +44,15 @@ Angular velocities remain floor estimates at 25 fps and are withheld
 entirely on 12.5 fps proxy windows; monocular depth is model-inferred and
 every metric's note says so.
 
-Identity has a third leg besides the team sheet and trajectory verification:
+Identity has more legs than the team sheet and trajectory verification:
 **the shirt number is OCR-read off the player's back** in every verified
-frame and checked against the sheet. Reads are evidence, never a rename —
-one Bepro tracker identity swap (a body tracked as #13 wearing a legible
-#40 through an aerial duel) was caught exactly this way, and its windows are
-quarantined from portraits and biomechanics.
+frame and checked against the sheet, and every biomech/portrait window is
+**kit-audited** against the side's colours. Reads are evidence, never a
+rename — one Bepro tracker identity swap (a body tracked as #13 wearing a
+legible #40 through an aerial duel) was caught exactly this way, five more
+windows failed the kit audit, and all of that media is withheld with its
+reason on the profile rather than shipped wrong. `docs/RESULTS.md` tells
+the full story.
 
 ![A profile](docs/img/profile.png)
 ![The book](docs/img/book.png)

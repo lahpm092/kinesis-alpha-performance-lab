@@ -91,7 +91,8 @@ export async function renderLab(pid, { data, core }) {
         const r = el("div", "tr");
         r.style.gridTemplateColumns = tCols;
         r.append(el("span", "name", tg.label || tg.metric),
-          el("b", "", fmt(tg.from, 2)), el("b", "", fmt(tg.to, 2), el("span", "u", tg.unit || "")),
+          el("b", "", fmt(tg.current_value ?? tg.from, 2)),
+          el("b", "", fmt(tg.target_value ?? tg.to, 2), el("span", "u", tg.unit || "")),
           el("span", "", `${plan.horizon_weeks} wk`));
         targets.append(r);
       }

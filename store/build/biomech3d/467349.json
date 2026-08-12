@@ -1,0 +1,80 @@
+{
+ "pid": "467349",
+ "windows": [],
+ "metrics": {
+  "contact_ratio": {
+   "v": null,
+   "u": "%",
+   "p": "derived",
+   "n": "25 fps cannot resolve ground contact"
+  },
+  "knee_valgus_cod": {
+   "v": null,
+   "u": "deg",
+   "p": "measured",
+   "n": "needs a change-of-direction plant inside a verified window; the biomech window is a linear run"
+  },
+  "stride_freq": {
+   "v": null,
+   "u": "Hz",
+   "p": "measured",
+   "n": "only 35 usable 3D reconstructions in the best window; 40 needed"
+  },
+  "stride_len": {
+   "v": null,
+   "u": "m",
+   "p": "derived",
+   "n": "only 35 usable 3D reconstructions in the best window; 40 needed"
+  },
+  "trunk_lean_accel": {
+   "v": null,
+   "u": "deg",
+   "p": "measured",
+   "n": "only 35 usable 3D reconstructions in the best window; 40 needed"
+  },
+  "trunk_lean_max": {
+   "v": null,
+   "u": "deg",
+   "p": "measured",
+   "n": "only 35 usable 3D reconstructions in the best window; 40 needed"
+  },
+  "knee_flex_swing": {
+   "v": null,
+   "u": "deg",
+   "p": "measured",
+   "n": "only 35 usable 3D reconstructions in the best window; 40 needed"
+  },
+  "knee_ext_vel": {
+   "v": null,
+   "u": "deg/s",
+   "p": "measured",
+   "n": "only 35 usable 3D reconstructions in the best window; 40 needed"
+  },
+  "hip_ext_vel": {
+   "v": null,
+   "u": "deg/s",
+   "p": "measured",
+   "n": "only 35 usable 3D reconstructions in the best window; 40 needed"
+  },
+  "hip_rom": {
+   "v": null,
+   "u": "deg",
+   "p": "measured",
+   "n": "only 35 usable 3D reconstructions in the best window; 40 needed"
+  },
+  "gait_asymmetry": {
+   "v": null,
+   "u": "%",
+   "p": "derived",
+   "n": "only 35 usable 3D reconstructions in the best window; 40 needed"
+  },
+  "plant_shin_angle": {
+   "v": null,
+   "u": "deg",
+   "p": "measured",
+   "n": "only 35 usable 3D reconstructions in the best window; 40 needed"
+  }
+ },
+ "strips": null,
+ "note": "sam-3d-body attempted and refused: only 35 usable 3D reconstructions in the best window; 40 needed"
+}

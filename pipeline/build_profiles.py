@@ -27,6 +27,8 @@ def maybe(path):
 
 def main():
     roster = json.load(open(STORE / "roster.json"))
+    kit_audit = maybe(BUILD / "audit" / "kit_audit.json") or {}
+    kit_failed = kit_audit.get("failed", {})
     (STORE / "players").mkdir(exist_ok=True)
     index = []
     for kf in sorted((BUILD / "kinematics").glob("4*.json")):
@@ -58,7 +60,17 @@ def main():
         biomech_source = bio.get("source") if bio else None
         biomech_compare = bio3.get("compare_2d") if bio3 else None
         ground_plane = bio3.get("ground_plane") if bio3 else None
-        if bio and bio.get("metrics"):
+        if pid in kit_failed:
+            why = "withheld by the kit audit: " + kit_failed[pid]
+            for k in BIOMECH_KEYS:
+                M[k] = schema.value(k, None, note=why)
+            strips = None
+            windows = []
+            bio = None
+            biomech_source = None
+            biomech_compare = None
+            ground_plane = None
+        elif bio and bio.get("metrics"):
             M.update(bio["metrics"])
             strips = bio.get("strips")
             windows = bio.get("windows", [])
@@ -77,6 +89,8 @@ def main():
             portrait_why = ("the trajectory-verified window failed the shirt-number "
                             "identity check (a different number is legible on the back) "
                             "and is quarantined")
+        if pid in kit_failed:
+            portrait_why = "withheld by the kit audit: " + kit_failed[pid]
         pfile = STORE / "media" / "portraits" / f"{pid}.png"
         if pfile.exists():
             portrait = f"media/portraits/{pid}.png"
@@ -135,6 +149,7 @@ def main():
                 "note": None if name else "this substitute is not on the published team sheet; known only by shirt number",
                 "verification": verification,
                 "shirt_check": shirt_check,
+                "kit_audit": ("failed: " + kit_failed[pid]) if pid in kit_failed else None,
             },
             "photo": photo,
             "observed_minutes": minutes,

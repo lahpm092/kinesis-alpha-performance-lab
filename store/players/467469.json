@@ -11,8 +11,8 @@
   "label": "Tsukuba B"
  },
  "side": "home",
- "portrait": "media/portraits/467469.png",
- "portrait_why": null,
+ "portrait": null,
+ "portrait_why": "withheld by the kit audit: the window's boxes show white-kitted bodies where the sheet says blue (#46 home)",
  "identity": {
   "method": "Bepro team sheet shipped with the dataset",
   "name_source": null,
@@ -29,7 +29,8 @@
    "digit_reads": 0,
    "frames_checked": 130,
    "rival": null
-  }
+  },
+  "kit_audit": "failed: the window's boxes show white-kitted bodies where the sheet says blue (#46 home)"
  },
  "photo": null,
  "observed_minutes": 45.05,
@@ -198,73 +199,73 @@
    "v": null,
    "u": "Hz",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show white-kitted bodies where the sheet says blue (#46 home)"
   },
   "stride_len": {
    "v": null,
    "u": "m",
    "p": "derived",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show white-kitted bodies where the sheet says blue (#46 home)"
   },
   "contact_ratio": {
    "v": null,
    "u": "%",
    "p": "derived",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show white-kitted bodies where the sheet says blue (#46 home)"
   },
   "trunk_lean_accel": {
    "v": null,
    "u": "deg",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show white-kitted bodies where the sheet says blue (#46 home)"
   },
   "trunk_lean_max": {
    "v": null,
    "u": "deg",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show white-kitted bodies where the sheet says blue (#46 home)"
   },
   "knee_flex_swing": {
    "v": null,
    "u": "deg",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show white-kitted bodies where the sheet says blue (#46 home)"
   },
   "knee_ext_vel": {
    "v": null,
    "u": "deg/s",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show white-kitted bodies where the sheet says blue (#46 home)"
   },
   "hip_ext_vel": {
    "v": null,
    "u": "deg/s",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show white-kitted bodies where the sheet says blue (#46 home)"
   },
   "hip_rom": {
    "v": null,
    "u": "deg",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show white-kitted bodies where the sheet says blue (#46 home)"
   },
   "knee_valgus_cod": {
    "v": null,
    "u": "deg",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show white-kitted bodies where the sheet says blue (#46 home)"
   },
   "plant_shin_angle": {
    "v": null,
    "u": "deg",
    "p": "measured",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show white-kitted bodies where the sheet says blue (#46 home)"
   },
   "gait_asymmetry": {
    "v": null,
    "u": "%",
    "p": "derived",
-   "n": "no trajectory-verified pose window for this player yet"
+   "n": "withheld by the kit audit: the window's boxes show white-kitted bodies where the sheet says blue (#46 home)"
   }
  },
  "bands": {

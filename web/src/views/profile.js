@@ -43,6 +43,9 @@ export async function renderProfile(pid, { data, core }) {
   if (p.identity.shirt_check?.verdict === "confirmed") {
     chips.append(chip("shirt № read off the back · matches", "sage"));
   }
+  if (p.identity.kit_audit) {
+    chips.append(chip("camera windows failed the kit audit", "fail"));
+  }
   if (!p.name) chips.append(chip("name not on the published sheet", "fail"));
 
   put(out,
@@ -87,6 +90,10 @@ export async function renderProfile(pid, { data, core }) {
         el("div", "kv", el("span", "", "detector agreement"), el("b", "", fmt(p.identity.verification.hit_rate * 100, 0), el("span", "u", "%"))))
       : el("div", "kv", el("span", "", "camera check"), el("span", "why", "no verified window yet — identity rests on the team sheet alone")),
     shirtRow,
+    p.identity.kit_audit
+      ? el("div", "kv", el("span", "", "kit audit"), el("span", "why", p.identity.kit_audit
+          + " — media from those windows is withheld; the tracker metrics stand on the vendor data"))
+      : null,
     p.identity.note ? el("div", "kv", el("span", "", "note"), el("span", "why", p.identity.note)) : null,
   );
 
@@ -133,7 +140,7 @@ export async function renderProfile(pid, { data, core }) {
   if (api && !api.not_found) {
     const kids = [];
     if (api.matched_name) kids.push(el("div", "kv", el("span", "", "matched as"),
-      el("span", "why", String(api.matched_name).trim())));
+      el("span", "why", String(api.matched_name).trim().replace(/^\/\s*/, ""))));
     const facts = api.facts || {};
     for (const [k, v] of Object.entries(facts)) {
       if (v == null) continue;

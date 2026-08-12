@@ -42,17 +42,22 @@ reference band.
 
 SAM 3D Body (dinov3 checkpoint) regresses the full MHR rig per frame on the
 trajectory-verified windows, on Apple Silicon MPS at **~1.0 s/frame** with
-the rig's float64 torchscript running on CPU. Angles are measured in 3D and
-cross-checked against the RTMPose 2D pass on the same windows — the profile
-shows both where both exist. The first cross-check told the expected story:
-2D knee flexion read 124.5° where 3D reads 92.3° (projection inflates
-flexion when the limb points at the camera); trunk lean agreed within 2°.
-The ground plane is RANSAC-fitted through each window's heel/toe cloud
-(inlier fractions 0.4–0.7, camera tilt ~12° — consistent with an elevated
-panorama rig) and unlocks two metrics 2D could not honestly measure:
-gravity-referenced trunk lean and shin angle at foot plant. Angular
-velocities stay floor estimates at 25 fps and are withheld outright on
-12.5 fps proxy windows.
+the rig's float64 torchscript running on CPU. Coverage: 22 of 24 window
+players reconstructed (2 refused with fewer than 40 usable frames), of which
+**17 survive the kit audit below and publish**; most carry a credible RANSAC
+ground plane through the heel/toe cloud (camera tilt ~12°, consistent with
+an elevated panorama rig). On 12.5 fps proxy windows the angular-velocity
+metrics are withheld outright.
+
+The RTMPose 2D pass runs on the same windows as the cross-model check, and
+the aggregate comparison tells exactly the story 3D reconstruction should:
+**stride cadence agrees to a median 0.2 Hz** (the two models see the same
+legs move), while **2D knee flexion reads a median 32° higher than 3D**
+across 7 players — the systematic projection inflation you get measuring a
+3D joint on the image plane, now measured instead of suspected. Hip ROM
+differs by +8°, trunk lean by +6°. The ground plane unlocks two metrics 2D
+could not honestly measure: gravity-referenced trunk lean and shin angle at
+foot plant.
 
 ## The shirt-number cross-check
 
@@ -67,10 +72,25 @@ windows: 1 confirmed outright (#15, six exact reads), 4 inconclusive,
 windows), and **1 mismatch that caught a real Bepro tracker identity swap**
 — the body tracked as #13 wears a high-confidence legible #40 through an
 aerial-duel window. Those windows are quarantined from portraits and
-biomechanics, the profile carries the flag, and two portraits whose frames
-coincided with rival reads were deleted and re-cut under the new rule
-(portrait frames that OCR-read a different rostered number are rejected;
-frames that read the sheet number are preferred).
+biomechanics, and the profile carries the flag. Portrait frames now obey
+OCR evidence: frames that read a different rostered number (±12 frames)
+are rejected, frames that read the sheet number outrank everything —
+which is how #15's portrait became his own legible back.
+
+## The kit audit
+
+The six exact "#15" reads fixed the kit ground truth (away C1 white, home
+B blue, GKs distinct), which made a second audit possible: the boxes each
+biomech/portrait window actually analysed, checked against the expected kit
+in normally-exposed frames. **Five players failed** — their tracked boxes
+show the other side's kit — and every derived artifact from those windows
+(3D and 2D biomech, portraits) is withheld with the audit's reason on the
+profile; the vendor tracker metrics stand on their own provenance. The
+lesson is now part of the method: trajectory verification at 70 px licenses
+a body, not an identity — the number on the back and the kit on the body
+are the second and third factors, and absence of any factor is published,
+not papered over. Coverage after the audit: 17 players with 3D biomech,
+15 with footage portraits.
 
 ## Identity enrichment without faces
 
