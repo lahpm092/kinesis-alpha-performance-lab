@@ -113,7 +113,9 @@ export async function renderLab(pid, { data, core }) {
     );
 
     swap(detail,
-      panel(`${plan.display} · ${plan.horizon_weeks}-week block`, chip(plan.confidence?.level || "low", "dim"), prio),
+      panel(`${plan.display} · ${plan.horizon_weeks}-week block`, chip(plan.confidence?.level || "low", "dim"), prio,
+        el("div", "kv", el("span", "", "read the scores as"),
+          el("span", "why", "gaps against a senior professional reference — a university squad sits low by construction, and the gap IS the development case"))),
       panel("the week · relative to match day", null, week),
       el("div", "section-head", el("span", "t", "Prescribed"), el("span", "m", `${plan.protocols.length} protocols the lab can run today`)),
       ...plan.protocols.map((p) => protoCard(p, false)),

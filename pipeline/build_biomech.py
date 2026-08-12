@@ -90,7 +90,10 @@ def omega(x, w=9):
 
 
 def best_window(wins):
-    ver = [w for w in wins if w.get("verified") and len(w.get("boxes", [])) >= 40]
+    # 12.5 fps sources are portrait-grade only: half the temporal resolution
+    # would halve every angular velocity's ceiling
+    ver = [w for w in wins if w.get("verified") and len(w.get("boxes", [])) >= 40
+           and w.get("fps", 25) == 25]
     if not ver:
         return None
     return max(ver, key=lambda w: (w["run"].get("v_peak", 0), len(w["boxes"])))

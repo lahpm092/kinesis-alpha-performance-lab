@@ -83,8 +83,8 @@ export async function renderSquad(_, { data, core }) {
   );
 
   out.append(el("div", "section-head", el("span", "t", "45 tracked players"),
-    el("span", "m", "portraits: SAM 3 cutouts from the panorama · sepia is the house grade")), filters,
-    el("div", { }.x, ""), grid);
+    el("span", "m", "portraits: SAM 3 cutouts from the panorama · sepia is the house grade")),
+    filters, el("div", "", ""), grid);
   paint();
   return out;
 }
