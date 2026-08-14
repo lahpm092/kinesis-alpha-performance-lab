@@ -23,7 +23,7 @@ cd kinesis-alpha-performance-lab
 ./klab serve          # opens http://127.0.0.1:8340
 ```
 
-Five views:
+Six views:
 
 | view | what it is |
 |---|---|
@@ -32,6 +32,7 @@ Five views:
 | a profile | speed / volume / COD / space / technical panels, heatmap, sparkline, **3D skeleton strips (SAM 3D Body)**, shirt-number verification, archived roster photo, open-API record, public record with source URLs, price, priorities — and the ledger of absences |
 | **The book** | every player priced as a developable asset; the assumptions are sliders and the book reprices live |
 | **The lab** | a 12-week block per player from cited protocols; instruments the lab lacks show **blocked, with the price** — the plan doubles as the capital case |
+| **The pipeline** | bring your own match, and watch the shipped one end to end: full-pitch tracker replay, SAM 3 masks + pose on the footage, interactive 3D skeletons |
 
 ## The skeleton stack
 
@@ -85,9 +86,16 @@ the tracker/event files come with the dataset).
 
 ```bash
 ./klab build     # roster → events → kinematics → profiles → finance → training
-./klab media     # scenes → windows → shirt OCR → SAM 3 portraits → RTMPose + SAM 3D Body biomech
+./klab media     # scenes → windows → shirt OCR → SAM 3 portraits → RTMPose + SAM 3D Body biomech → showcase
 ./klab selftest
 ```
+
+The pipeline view's showcase artifacts — the 1 Hz tracker replay, the
+mask/skeleton scene overlays, and the cleaned 3D skeleton windows — are
+precomputed by `pipeline/build_showcase.py` in the media stage and committed
+under `store/media/showcase/`.
+
+![The pipeline](docs/img/pipeline.png)
 
 The SAM 3D Body checkpoint (`model.ckpt` + `assets/mhr_model.pt`,
 [facebook/sam-3d-body-dinov3](https://huggingface.co/facebook/sam-3d-body-dinov3),
@@ -99,6 +107,28 @@ the MHR rig on CPU (the rig's torchscript needs float64).
 `docs/STORE.md` is the artifact contract; `pipeline/*.py` are one stage each
 and restartable.
 
+## Bring your own match
+
+The pipeline view accepts a video (mp4 / mov / mkv) by drag-and-drop. It
+lands in `work/uploads/` and stays on this machine; the store is written
+only by pipeline stages. Processing needs the same ML env and checkpoints
+as the media stage:
+
+```bash
+./klab process work/uploads/<id>/<file>   # the exact command is printed by the upload
+```
+
+The lane runs person detection and tracking, per-frame box-prompted SAM 3
+segmentation, a per-player crop, SAM 3D Body per frame, and the shared
+skeleton cleaner
+(`pipeline/skelclean.py`: confidence gate, bone-length gate, jump gate,
+gaps ≤ 3 frames interpolated — longer stays absent, never invented). It
+writes `store/uploads/<id>/`: a `result.json`, one cleaned 3D skeleton
+file per track in the same schema the showcase viewer reads, and a
+mask-and-skeleton `overlay.mp4`. Its notes say what your footage cannot
+support: no identities, no tracker ground truth, and monocular depth is
+model-inferred.
+
 ## Data & attribution
 
 - **SoccerTrack v2** (Bepro), match 117092 — panoramas, tracker positions,
@@ -109,13 +139,15 @@ and restartable.
   than guessed.
 - Training protocols and equipment: the HPX Performance Lab menu
   (`lab/knowledge/`), every protocol with its citation.
-- No raw video ships in this repo. Portraits and skeleton strips are derived
-  artifacts of the CC BY footage, attributed above.
+- No raw unprocessed video ships in this repo. Portraits, skeleton strips
+  and the short mask/skeleton overlay clips under `store/media/` are derived
+  artifacts of the CC BY 4.0 footage (SoccerTrack v2 / Bepro), attributed
+  above.
 
 ## Repo layout
 
 ```
-klab                 entry point: serve / build / media / selftest
+klab                 entry point: serve / build / media / process / selftest
 web/                 the UI — no build step, vanilla ES modules
 lab/                 schema (the metric catalogue), finance, training, server
 lab/knowledge/       HPX equipment menu + cited protocol library

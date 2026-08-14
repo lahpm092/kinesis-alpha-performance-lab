@@ -371,6 +371,35 @@ canvas.heat, canvas.spark { width: 100%; display: block; }
 /* strips chart */
 .strip-lab { font-family: var(--mono); font-size: 8.5px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--fg-3); }
 
+/* ---------------------------------------------------------------- pipeline view */
+.dropzone {
+  border: 1px solid var(--rule); background: var(--bg-2);
+  font-family: var(--mono); font-size: 9.5px; letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--fg-3); text-align: center; padding: clamp(26px, 5vh, 54px) 18px;
+  cursor: pointer; transition: border-color 320ms var(--ease), color 320ms var(--ease);
+}
+.dropzone.is-drag, .dropzone:hover { border-color: var(--amber-2); color: var(--fg-2); }
+.dropzone.is-drag { border-color: var(--amber); color: var(--accent); }
+.upbar { height: 1px; background: var(--rule); position: relative; overflow: hidden; }
+.upbar i { position: absolute; inset: 0 auto 0 0; width: 0%; background: var(--amber);
+  transition: width 320ms var(--ease); }
+
+.timerow { display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  font-family: var(--mono); font-size: 9px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--fg-3); }
+.scenerail { position: relative; flex: 1; min-width: 160px; display: flex; align-items: center; }
+.scenerail input[type="range"] { width: 100%; accent-color: var(--amber-2); height: 14px; background: transparent; }
+.scenerail .tick { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--amber-2); cursor: pointer; }
+.scenerail .tick--fail { background: var(--fail); opacity: 0.55; pointer-events: none; }
+
+canvas.pitchanim { width: 100%; height: auto; display: block; border: 1px solid var(--rule); }
+.viewer3d { position: relative; aspect-ratio: 16 / 10; background: var(--bg-2); border: 1px solid var(--rule); overflow: hidden; }
+.viewer3d canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; touch-action: none; }
+.viewer3d canvas:active { cursor: grabbing; }
+.scenevid { width: 100%; display: block; border: 1px solid var(--rule); background: var(--coal); }
+.tr.is-sel { background: rgba(255, 180, 84, 0.06); }
+.grid-side { grid-template-columns: minmax(240px, 1fr) minmax(0, 1.6fr); align-items: start; }
+@media (max-width: 900px) { .grid-side { grid-template-columns: minmax(0, 1fr); } }
+
 /* footer colophon */
 .colophon {
   max-width: var(--maxw); margin: 40px auto 0; padding: 16px var(--side) 26px;

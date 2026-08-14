@@ -6,6 +6,7 @@ import { renderSquad } from "./views/squad.js";
 import { renderProfile } from "./views/profile.js";
 import { renderBook } from "./views/book.js";
 import { renderLab } from "./views/lab.js";
+import { renderProcess } from "./views/process.js";
 import { renderMethod } from "./views/method.js";
 
 const cache = new Map();
@@ -36,6 +37,7 @@ const routes = {
   player: renderProfile,
   book: renderBook,
   lab: renderLab,
+  process: renderProcess,
   method: renderMethod,
 };
 

@@ -77,11 +77,28 @@ export async function renderMethod(_, { core }) {
   const cat = el("details", "withheld", el("summary", "", `the metric catalogue · ${catalogue.metrics.length} entries`));
   cat.append(...catRows);
 
+  const upload = panel("the upload lane · skeleton cleaning", chip("design law", "accent"),
+    el("div", "kv", el("span", "", "bring your own match"),
+      el("span", "why", "POST /api/upload stages the file under work/uploads; ./klab process runs SAM 3 segmentation, per-body crops and SAM 3D Body in the ML env — the store is written only by pipeline stages")),
+    el("div", "kv", el("span", "", "conf gate"),
+      el("span", "why", "a 2D joint below 0.35 detector confidence is absent that frame")),
+    el("div", "kv", el("span", "", "bone gate"),
+      el("span", "why", "a bone stretched past 1.75× its window-median length drops the child joint — a keypoint caught on the wrong body")),
+    el("div", "kv", el("span", "", "jump gate"),
+      el("span", "why", "a joint moving more than 0.35× torso length per frame gap is dropped — joints do not teleport")),
+    el("div", "kv", el("span", "", "gap fill"),
+      el("span", "why", "gaps ≤ 3 frames interpolate linearly; longer gaps stay absent")),
+    el("div", "kv", el("span", "", "the rule"),
+      el("span", "why", "removed joints are absent, not interpolated beyond 3 frames; every clean run publishes its drop counts")),
+  );
+
   out.append(
     el("div", "section-head", el("span", "t", "The law"), el("span", "m", "shared with the KINESIS deck")),
     el("div", "grid grid-2", prov, gates),
     el("div", "section-head", el("span", "t", "Identity & pipeline"), el("span", "m", "")),
     el("div", "grid grid-2", ident, pipe),
+    el("div", "section-head", el("span", "t", "Bring your own match"), el("span", "m", "SAM 3 → SAM 3D Body · cleaned by rule")),
+    upload,
     el("div", "section-head", el("span", "t", "Source"), el("span", "m", "")),
     src,
     el("div", "panel", cat),

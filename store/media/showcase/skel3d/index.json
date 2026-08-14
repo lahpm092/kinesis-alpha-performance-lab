@@ -1,0 +1,189 @@
+[
+ {
+  "pid": "467238",
+  "k": "Lalt1_0",
+  "name": "Kenshin Tozuka",
+  "shirt": "23",
+  "side": "away",
+  "half": "1st",
+  "seconds": 10.0,
+  "v_peak": 7.57,
+  "file": "media/showcase/skel3d/467238_Lalt1_0.json"
+ },
+ {
+  "pid": "467244",
+  "k": "Lm2nd_6",
+  "name": "Yuki Oishi",
+  "shirt": "27",
+  "side": "away",
+  "half": "2nd",
+  "seconds": 10.0,
+  "v_peak": 6.67,
+  "file": "media/showcase/skel3d/467244_Lm2nd_6.json"
+ },
+ {
+  "pid": "467247",
+  "k": "Lalt1_0",
+  "name": "Ryusei Sato",
+  "shirt": "1",
+  "side": "away",
+  "half": "1st",
+  "seconds": 10.0,
+  "v_peak": 5.01,
+  "file": "media/showcase/skel3d/467247_Lalt1_0.json"
+ },
+ {
+  "pid": "467249",
+  "k": "Lm2nd_6",
+  "name": "Ryoto Ashimura",
+  "shirt": "13",
+  "side": "away",
+  "half": "2nd",
+  "seconds": 10.0,
+  "v_peak": 7.28,
+  "file": "media/showcase/skel3d/467249_Lm2nd_6.json"
+ },
+ {
+  "pid": "467251",
+  "k": "Lalt1_0",
+  "name": "Ryo Ito",
+  "shirt": "7",
+  "side": "away",
+  "half": "1st",
+  "seconds": 10.0,
+  "v_peak": 6.93,
+  "file": "media/showcase/skel3d/467251_Lalt1_0.json"
+ },
+ {
+  "pid": "467257",
+  "k": "Lm2nd_6",
+  "name": "Takaki Nagano",
+  "shirt": "35",
+  "side": "away",
+  "half": "2nd",
+  "seconds": 10.0,
+  "v_peak": 7.32,
+  "file": "media/showcase/skel3d/467257_Lm2nd_6.json"
+ },
+ {
+  "pid": "467258",
+  "k": "Lalt1_0",
+  "name": "Ren Sasaki",
+  "shirt": "15",
+  "side": "away",
+  "half": "1st",
+  "seconds": 10.0,
+  "v_peak": 5.61,
+  "file": "media/showcase/skel3d/467258_Lalt1_0.json"
+ },
+ {
+  "pid": "467260",
+  "k": "Lm2nd_4",
+  "name": "Sota Miyazawa",
+  "shirt": "56",
+  "side": "away",
+  "half": "2nd",
+  "seconds": 10.0,
+  "v_peak": 4.22,
+  "file": "media/showcase/skel3d/467260_Lm2nd_4.json"
+ },
+ {
+  "pid": "467262",
+  "k": "Lalt1_0",
+  "name": "Sota Tsuda",
+  "shirt": "46",
+  "side": "away",
+  "half": "1st",
+  "seconds": 10.0,
+  "v_peak": 6.66,
+  "file": "media/showcase/skel3d/467262_Lalt1_0.json"
+ },
+ {
+  "pid": "467327",
+  "k": "Lalt1_0",
+  "name": "Yuta Komatsu",
+  "shirt": "32",
+  "side": "home",
+  "half": "1st",
+  "seconds": 10.0,
+  "v_peak": 5.87,
+  "file": "media/showcase/skel3d/467327_Lalt1_0.json"
+ },
+ {
+  "pid": "467335",
+  "k": "Lalt1_0",
+  "name": "Masaki Yuasa",
+  "shirt": "30",
+  "side": "home",
+  "half": "1st",
+  "seconds": 10.0,
+  "v_peak": 6.57,
+  "file": "media/showcase/skel3d/467335_Lalt1_0.json"
+ },
+ {
+  "pid": "467350",
+  "k": "Lalt1_0",
+  "name": "Shunei Kobayashi",
+  "shirt": "41",
+  "side": "home",
+  "half": "1st",
+  "seconds": 10.0,
+  "v_peak": 7.46,
+  "file": "media/showcase/skel3d/467350_Lalt1_0.json"
+ },
+ {
+  "pid": "467351",
+  "k": "Lm2nd_6",
+  "name": "Yudai Yamada",
+  "shirt": "11",
+  "side": "home",
+  "half": "2nd",
+  "seconds": 10.0,
+  "v_peak": 6.96,
+  "file": "media/showcase/skel3d/467351_Lm2nd_6.json"
+ },
+ {
+  "pid": "467353",
+  "k": "Lalt1_0",
+  "name": "Shota Mitsui",
+  "shirt": "5",
+  "side": "home",
+  "half": "1st",
+  "seconds": 10.0,
+  "v_peak": 6.77,
+  "file": "media/showcase/skel3d/467353_Lalt1_0.json"
+ },
+ {
+  "pid": "467367",
+  "k": "Lm2nd_6",
+  "name": "Kyosuke Kimoto",
+  "shirt": "8",
+  "side": "home",
+  "half": "2nd",
+  "seconds": 10.0,
+  "v_peak": 6.19,
+  "file": "media/showcase/skel3d/467367_Lm2nd_6.json"
+ },
+ {
+  "pid": "467369",
+  "k": "Lalt1_0",
+  "name": "Ryoya Ogawa",
+  "shirt": "48",
+  "side": "home",
+  "half": "1st",
+  "seconds": 10.0,
+  "v_peak": 8.48,
+  "file": "media/showcase/skel3d/467369_Lalt1_0.json"
+ },
+ {
+  "pid": "467372",
+  "k": "Lalt1_0",
+  "name": "Kensuke Sano",
+  "shirt": "18",
+  "side": "home",
+  "half": "1st",
+  "seconds": 10.0,
+  "v_peak": 7.49,
+  "file": "media/showcase/skel3d/467372_Lalt1_0.json"
+ }
+]

@@ -1,0 +1,514 @@
+{
+ "scenes": [
+  {
+   "name": "scene_1st_Lalt1_0",
+   "half": "1st",
+   "fps": 12.5,
+   "t0": 2626.1,
+   "dur_s": 28.0,
+   "video": "media/showcase/scene_1st_Lalt1_0.mp4",
+   "wh": [
+    1600,
+    774
+   ],
+   "players": [
+    {
+     "pid": "467238",
+     "name": "Kenshin Tozuka",
+     "shirt": "23",
+     "side": "away",
+     "n_boxes": 319,
+     "median_err_px": 41.3,
+     "hit_rate": 0.794
+    },
+    {
+     "pid": "467247",
+     "name": "Ryusei Sato",
+     "shirt": "1",
+     "side": "away",
+     "n_boxes": 350,
+     "median_err_px": 9.0,
+     "hit_rate": 0.946
+    },
+    {
+     "pid": "467249",
+     "name": "Ryoto Ashimura",
+     "shirt": "13",
+     "side": "away",
+     "n_boxes": 336,
+     "median_err_px": 29.1,
+     "hit_rate": 0.743
+    },
+    {
+     "pid": "467251",
+     "name": "Ryo Ito",
+     "shirt": "7",
+     "side": "away",
+     "n_boxes": 343,
+     "median_err_px": 16.9,
+     "hit_rate": 0.883
+    },
+    {
+     "pid": "467258",
+     "name": "Ren Sasaki",
+     "shirt": "15",
+     "side": "away",
+     "n_boxes": 260,
+     "median_err_px": 49.6,
+     "hit_rate": 0.603
+    },
+    {
+     "pid": "467262",
+     "name": "Sota Tsuda",
+     "shirt": "46",
+     "side": "away",
+     "n_boxes": 335,
+     "median_err_px": 10.9,
+     "hit_rate": 0.926
+    },
+    {
+     "pid": "467327",
+     "name": "Yuta Komatsu",
+     "shirt": "32",
+     "side": "home",
+     "n_boxes": 348,
+     "median_err_px": 11.1,
+     "hit_rate": 0.974
+    },
+    {
+     "pid": "467335",
+     "name": "Masaki Yuasa",
+     "shirt": "30",
+     "side": "home",
+     "n_boxes": 261,
+     "median_err_px": 50.9,
+     "hit_rate": 0.617
+    },
+    {
+     "pid": "467350",
+     "name": "Shunei Kobayashi",
+     "shirt": "41",
+     "side": "home",
+     "n_boxes": 334,
+     "median_err_px": 29.7,
+     "hit_rate": 0.674
+    },
+    {
+     "pid": "467353",
+     "name": "Shota Mitsui",
+     "shirt": "5",
+     "side": "home",
+     "n_boxes": 346,
+     "median_err_px": 10.0,
+     "hit_rate": 0.911
+    },
+    {
+     "pid": "467369",
+     "name": "Ryoya Ogawa",
+     "shirt": "48",
+     "side": "home",
+     "n_boxes": 337,
+     "median_err_px": 30.3,
+     "hit_rate": 0.943
+    },
+    {
+     "pid": "467372",
+     "name": "Kensuke Sano",
+     "shirt": "18",
+     "side": "home",
+     "n_boxes": 347,
+     "median_err_px": 17.7,
+     "hit_rate": 0.98
+    }
+   ],
+   "clean": {
+    "n_frames": 350,
+    "n_players": 12,
+    "n_obs": 109200,
+    "dropped_conf": 28399,
+    "dropped_bone": 2157,
+    "dropped_jump": 33918,
+    "dropped_total": 64474,
+    "gaps_filled": 8553,
+    "pct_joints_dropped": 59.04,
+    "pct_gaps_filled": 13.27
+   },
+   "n_frames": 350
+  },
+  {
+   "name": "scene_2nd_Lm2nd_4",
+   "half": "2nd",
+   "fps": 12.5,
+   "t0": -2.6,
+   "dur_s": 22.0,
+   "video": "media/showcase/scene_2nd_Lm2nd_4.mp4",
+   "wh": [
+    1600,
+    470
+   ],
+   "players": [
+    {
+     "pid": "467244",
+     "name": "Yuki Oishi",
+     "shirt": "27",
+     "side": "away",
+     "n_boxes": 49,
+     "median_err_px": 44.1,
+     "hit_rate": 0.642
+    },
+    {
+     "pid": "467249",
+     "name": "Ryoto Ashimura",
+     "shirt": "13",
+     "side": "away",
+     "n_boxes": 57,
+     "median_err_px": 26.7,
+     "hit_rate": 0.9
+    },
+    {
+     "pid": "467257",
+     "name": "Takaki Nagano",
+     "shirt": "35",
+     "side": "away",
+     "n_boxes": 77,
+     "median_err_px": 28.0,
+     "hit_rate": 0.825
+    },
+    {
+     "pid": "467260",
+     "name": "Sota Miyazawa",
+     "shirt": "56",
+     "side": "away",
+     "n_boxes": 66,
+     "median_err_px": 37.7,
+     "hit_rate": 0.725
+    },
+    {
+     "pid": "467324",
+     "name": "Yuto Ajiki",
+     "shirt": "25",
+     "side": "home",
+     "n_boxes": 55,
+     "median_err_px": 24.0,
+     "hit_rate": 0.873
+    },
+    {
+     "pid": "467349",
+     "name": "Takumi Uneyama",
+     "shirt": "31",
+     "side": "home",
+     "n_boxes": 53,
+     "median_err_px": 22.8,
+     "hit_rate": 0.845
+    },
+    {
+     "pid": "467351",
+     "name": "Yudai Yamada",
+     "shirt": "11",
+     "side": "home",
+     "n_boxes": 52,
+     "median_err_px": 31.6,
+     "hit_rate": 0.885
+    },
+    {
+     "pid": "467353",
+     "name": "Shota Mitsui",
+     "shirt": "5",
+     "side": "home",
+     "n_boxes": 120,
+     "median_err_px": 50.7,
+     "hit_rate": 0.705
+    },
+    {
+     "pid": "467367",
+     "name": "Kyosuke Kimoto",
+     "shirt": "8",
+     "side": "home",
+     "n_boxes": 50,
+     "median_err_px": 33.8,
+     "hit_rate": 0.84
+    }
+   ],
+   "clean": {
+    "n_frames": 275,
+    "n_players": 9,
+    "n_obs": 64350,
+    "dropped_conf": 43379,
+    "dropped_bone": 465,
+    "dropped_jump": 11816,
+    "dropped_total": 55660,
+    "gaps_filled": 1711,
+    "pct_joints_dropped": 86.5,
+    "pct_gaps_filled": 3.07
+   },
+   "n_frames": 275
+  },
+  {
+   "name": "scene_2nd_Lm2nd_5",
+   "half": "2nd",
+   "fps": 12.5,
+   "t0": 34.0,
+   "dur_s": 22.0,
+   "video": "media/showcase/scene_2nd_Lm2nd_5.mp4",
+   "wh": [
+    1376,
+    502
+   ],
+   "players": [
+    {
+     "pid": "467249",
+     "name": "Ryoto Ashimura",
+     "shirt": "13",
+     "side": "away",
+     "n_boxes": 97,
+     "median_err_px": 46.5,
+     "hit_rate": 0.667
+    },
+    {
+     "pid": "467367",
+     "name": "Kyosuke Kimoto",
+     "shirt": "8",
+     "side": "home",
+     "n_boxes": 109,
+     "median_err_px": 43.5,
+     "hit_rate": 0.659
+    }
+   ],
+   "clean": {
+    "n_frames": 275,
+    "n_players": 2,
+    "n_obs": 14300,
+    "dropped_conf": 6735,
+    "dropped_bone": 213,
+    "dropped_jump": 5633,
+    "dropped_total": 12581,
+    "gaps_filled": 376,
+    "pct_joints_dropped": 87.98,
+    "pct_gaps_filled": 2.99
+   },
+   "n_frames": 275
+  },
+  {
+   "name": "scene_2nd_Lm2nd_6",
+   "half": "2nd",
+   "fps": 12.5,
+   "t0": 43.0,
+   "dur_s": 22.0,
+   "video": "media/showcase/scene_2nd_Lm2nd_6.mp4",
+   "wh": [
+    1384,
+    448
+   ],
+   "players": [
+    {
+     "pid": "467244",
+     "name": "Yuki Oishi",
+     "shirt": "27",
+     "side": "away",
+     "n_boxes": 127,
+     "median_err_px": 46.5,
+     "hit_rate": 0.688
+    },
+    {
+     "pid": "467249",
+     "name": "Ryoto Ashimura",
+     "shirt": "13",
+     "side": "away",
+     "n_boxes": 120,
+     "median_err_px": 40.3,
+     "hit_rate": 0.775
+    },
+    {
+     "pid": "467257",
+     "name": "Takaki Nagano",
+     "shirt": "35",
+     "side": "away",
+     "n_boxes": 121,
+     "median_err_px": 41.0,
+     "hit_rate": 0.819
+    },
+    {
+     "pid": "467349",
+     "name": "Takumi Uneyama",
+     "shirt": "31",
+     "side": "home",
+     "n_boxes": 117,
+     "median_err_px": 27.8,
+     "hit_rate": 0.79
+    },
+    {
+     "pid": "467351",
+     "name": "Yudai Yamada",
+     "shirt": "11",
+     "side": "home",
+     "n_boxes": 135,
+     "median_err_px": 34.1,
+     "hit_rate": 0.935
+    },
+    {
+     "pid": "467353",
+     "name": "Shota Mitsui",
+     "shirt": "5",
+     "side": "home",
+     "n_boxes": 134,
+     "median_err_px": 40.8,
+     "hit_rate": 0.855
+    },
+    {
+     "pid": "467367",
+     "name": "Kyosuke Kimoto",
+     "shirt": "8",
+     "side": "home",
+     "n_boxes": 129,
+     "median_err_px": 35.0,
+     "hit_rate": 0.696
+    },
+    {
+     "pid": "467372",
+     "name": "Kensuke Sano",
+     "shirt": "18",
+     "side": "home",
+     "n_boxes": 101,
+     "median_err_px": 45.8,
+     "hit_rate": 0.63
+    }
+   ],
+   "clean": {
+    "n_frames": 275,
+    "n_players": 8,
+    "n_obs": 57200,
+    "dropped_conf": 26463,
+    "dropped_bone": 882,
+    "dropped_jump": 17309,
+    "dropped_total": 44654,
+    "gaps_filled": 2849,
+    "pct_joints_dropped": 78.07,
+    "pct_gaps_filled": 6.38
+   },
+   "n_frames": 275
+  },
+  {
+   "name": "scene_2nd_Lm2nd_7",
+   "half": "2nd",
+   "fps": 12.5,
+   "t0": 77.9,
+   "dur_s": 22.0,
+   "video": "media/showcase/scene_2nd_Lm2nd_7.mp4",
+   "wh": [
+    1036,
+    368
+   ],
+   "players": [
+    {
+     "pid": "467244",
+     "name": "Yuki Oishi",
+     "shirt": "27",
+     "side": "away",
+     "n_boxes": 112,
+     "median_err_px": 52.1,
+     "hit_rate": 0.601
+    },
+    {
+     "pid": "467324",
+     "name": "Yuto Ajiki",
+     "shirt": "25",
+     "side": "home",
+     "n_boxes": 94,
+     "median_err_px": 51.5,
+     "hit_rate": 0.601
+    },
+    {
+     "pid": "467349",
+     "name": "Takumi Uneyama",
+     "shirt": "31",
+     "side": "home",
+     "n_boxes": 121,
+     "median_err_px": 23.8,
+     "hit_rate": 0.768
+    },
+    {
+     "pid": "467353",
+     "name": "Shota Mitsui",
+     "shirt": "5",
+     "side": "home",
+     "n_boxes": 129,
+     "median_err_px": 39.5,
+     "hit_rate": 0.754
+    },
+    {
+     "pid": "467367",
+     "name": "Kyosuke Kimoto",
+     "shirt": "8",
+     "side": "home",
+     "n_boxes": 119,
+     "median_err_px": 47.6,
+     "hit_rate": 0.623
+    },
+    {
+     "pid": "467372",
+     "name": "Kensuke Sano",
+     "shirt": "18",
+     "side": "home",
+     "n_boxes": 120,
+     "median_err_px": 48.7,
+     "hit_rate": 0.732
+    }
+   ],
+   "clean": {
+    "n_frames": 275,
+    "n_players": 6,
+    "n_obs": 42900,
+    "dropped_conf": 25898,
+    "dropped_bone": 398,
+    "dropped_jump": 6517,
+    "dropped_total": 32813,
+    "gaps_filled": 2525,
+    "pct_joints_dropped": 76.49,
+    "pct_gaps_filled": 7.7
+   },
+   "n_frames": 275
+  },
+  {
+   "name": "scene_2nd_Lm2nd_8",
+   "half": "2nd",
+   "fps": 12.5,
+   "t0": 86.3,
+   "dur_s": 22.0,
+   "video": "media/showcase/scene_2nd_Lm2nd_8.mp4",
+   "wh": [
+    322,
+    356
+   ],
+   "players": [
+    {
+     "pid": "467247",
+     "name": "Ryusei Sato",
+     "shirt": "1",
+     "side": "away",
+     "n_boxes": 129,
+     "median_err_px": 30.9,
+     "hit_rate": 0.848
+    }
+   ],
+   "clean": {
+    "n_frames": 275,
+    "n_players": 1,
+    "n_obs": 7150,
+    "dropped_conf": 5533,
+    "dropped_bone": 22,
+    "dropped_jump": 327,
+    "dropped_total": 5882,
+    "gaps_filled": 401,
+    "pct_joints_dropped": 82.27,
+    "pct_gaps_filled": 6.82
+   },
+   "n_frames": 275
+  }
+ ],
+ "notes": {
+  "masks": "per-frame box-prompted SAM 3 segmentation; mask k belongs to prompted box k, so identity needs no matching heuristic",
+  "identity": "overlays only on trajectory-verified identities; kit-audit-withheld identities and unverified bodies are left untouched",
+  "gaps": "verified-box holes up to 12 frames are bridged linearly (identity verified on both sides); longer holes get no overlay - absent, not guessed",
+  "skeletons": "RTMPose halpe26 gated by skelclean.clean2d; a removed joint is absent, not guessed"
+ }
+}
