@@ -14,6 +14,7 @@ from lab import schema  # noqa: E402
 STORE = ROOT / "store"
 FAILS = []
 CHECKS = [0]
+NOTES = []
 
 
 def check(name, ok, detail=""):
@@ -21,6 +22,11 @@ def check(name, ok, detail=""):
     if not ok:
         FAILS.append(f"{name}: {detail}")
         print(f"  FAIL {name} {detail}")
+
+
+def note(msg):
+    NOTES.append(msg)
+    print(f"  SKIP {msg}")
 
 
 def no_nan(obj, path="$"):
@@ -152,8 +158,164 @@ def main():
                   len(n.get("window_flags", [])) > 0 or n.get("rival") is not None,
                   "mismatch without evidence")
 
+    # showcase artifacts (store/media/showcase, written by pipeline/build_showcase.py).
+    # A fresh clone before `./klab media` has none of them — skip with a note, never fail.
+    show = STORE / "media" / "showcase"
+    windir = STORE / "build" / "windows"
+    kit = json.load(open(STORE / "build" / "audit" / "kit_audit.json")) \
+        if (STORE / "build" / "audit" / "kit_audit.json").exists() else {}
+    kit_failed = set(kit.get("failed", {}))
+    if not show.exists():
+        note("showcase: store/media/showcase absent — ./klab media builds it")
+    else:
+        scf = show / "scenes.json"
+        if not scf.exists():
+            note("showcase: scenes.json absent")
+        else:
+            sc = json.load(open(scf))
+            bad = no_nan(sc)
+            check("showcase.scenes.nonan", bad is None, bad or "")
+            check("showcase.scenes.nonempty", len(sc.get("scenes", [])) > 0)
+            for s in sc.get("scenes", []):
+                nm = s.get("name", "?")
+                check(f"showcase.scene.fields.{nm}",
+                      all(k in s for k in ("name", "half", "fps", "t0", "dur_s",
+                                           "video", "wh", "players", "n_frames")),
+                      str([k for k in ("name", "half", "fps", "t0", "dur_s", "video",
+                                       "wh", "players", "n_frames") if k not in s]))
+                check(f"showcase.scene.video.{nm}", (STORE / s.get("video", "")).exists(),
+                      str(s.get("video")))
+                for pl in s.get("players", []):
+                    pid = pl.get("pid")
+                    wf = windir / f"{pid}.json"
+                    ok = False
+                    if wf.exists():
+                        w = json.load(open(wf))
+                        ok = any(win.get("clip") == f"{nm}.mp4" and win.get("verified")
+                                 for win in w.get("windows", []))
+                    check(f"showcase.scene.verified.{nm}.{pid}", ok,
+                          "pid not verified:true on this clip in store/build/windows")
+
+        kindir = STORE / "build" / "kinematics"
+        pos_sum = {}  # pid -> [sum_x_dm, sum_y_dm, n_samples] pooled over halves
+        for half in ("1st", "2nd"):
+            pf = show / f"positions_{half}.json"
+            if not pf.exists():
+                note(f"showcase: positions_{half}.json absent")
+                continue
+            pos = json.load(open(pf))
+            bad = no_nan(pos)
+            check(f"showcase.pos.{half}.nonan", bad is None, bad or "")
+            n = pos.get("n", 0)
+            check(f"showcase.pos.{half}.pitch", pos.get("pitch") == [105, 68],
+                  str(pos.get("pitch")))
+            check(f"showcase.pos.{half}.ball.len", len(pos.get("ball", [])) == n,
+                  f"{len(pos.get('ball', []))} != {n}")
+            for pid, arr in pos.get("players", {}).items():
+                check(f"showcase.pos.{half}.len.{pid}", len(arr) == n,
+                      f"{len(arr)} != {n}")
+                xy = [s for s in arr if s is not None]
+                check(f"showcase.pos.{half}.bounds.{pid}",
+                      all(-60 <= s[0] <= 1110 and -60 <= s[1] <= 740 for s in xy),
+                      "sample outside the pitch (dm, 60 dm tracker-overshoot margin)")
+                acc = pos_sum.setdefault(pid, [0.0, 0.0, 0])
+                for s in xy:
+                    acc[0] += s[0]
+                    acc[1] += s[1]
+                    acc[2] += 1
+        if pos_sum:
+            near = tot = 0
+            for pid, (sx, sy, m) in pos_sum.items():
+                kf = kindir / f"{pid}.json"
+                if not m or not kf.exists():
+                    continue
+                ap = json.load(open(kf)).get("avg_pos")
+                if not ap:
+                    continue
+                ax, ay = ap
+                tot += 1
+                if math.hypot(sx / m / 10 - ax, sy / m / 10 - ay) <= 2.0:
+                    near += 1
+            check("showcase.pos.avgpos", tot > 0 and near >= 0.9 * tot,
+                  f"only {near}/{tot} players within 2 m of kinematics avg_pos")
+
+        skdir = show / "skel3d"
+        skidx = skdir / "index.json"
+        if not skidx.exists():
+            note("showcase: skel3d/index.json absent")
+        else:
+            for e in json.load(open(skidx)):
+                tag = f"{e.get('pid')}_{e.get('k')}"
+                check(f"showcase.skel3d.index.{tag}",
+                      all(k in e for k in ("pid", "k", "name", "shirt", "side",
+                                           "half", "seconds", "v_peak", "file")))
+                check(f"showcase.skel3d.audit.{tag}", e.get("pid") not in kit_failed,
+                      "pid failed the kit audit yet ships in the showcase")
+                cands = [skdir / str(e.get("file", "")), show / str(e.get("file", "")),
+                         STORE / str(e.get("file", ""))]
+                ff = next((c for c in cands if c.is_file()), None)
+                check(f"showcase.skel3d.file.{tag}", ff is not None, str(e.get("file")))
+                if ff is None:
+                    continue
+                d = json.load(open(ff))
+                bad = no_nan(d)
+                check(f"showcase.skel3d.nonan.{tag}", bad is None, bad or "")
+                names, bones, frames = d.get("names", []), d.get("bones", []), d.get("frames", [])
+                check(f"showcase.skel3d.bones.{tag}",
+                      all(0 <= a < len(names) and 0 <= b < len(names) for a, b in bones),
+                      "bone index outside names")
+                check(f"showcase.skel3d.n.{tag}", len(frames) == d.get("n"),
+                      f"{len(frames)} != {d.get('n')}")
+                for fr in frames:
+                    if fr is None:
+                        continue
+                    check(f"showcase.skel3d.frame.{tag}",
+                          len(fr) == len(names)
+                          and all(j is None or (len(j) == 3
+                                  and all(isinstance(c, int) for c in j)) for j in fr),
+                          "frame not J joints of int-mm triples (or null)")
+                    break  # shape is uniform by construction; one frame per file
+                gp = d.get("ground")
+                if gp is not None:
+                    check(f"showcase.skel3d.ground.{tag}",
+                          0.0 <= gp.get("inlier_frac", -1) <= 1.0,
+                          str(gp.get("inlier_frac")))
+                check(f"showcase.skel3d.clean.{tag}",
+                      isinstance(d.get("clean"), dict) and len(d["clean"]) > 0,
+                      "no cleaning report")
+
+    up = STORE / "uploads"
+    if not up.exists():
+        note("uploads: store/uploads absent — nothing processed yet")
+    else:
+        upidx = up / "index.json"
+        check("uploads.index.exists", upidx.exists())
+        for e in (json.load(open(upidx)) if upidx.exists() else []):
+            uid = e.get("id", "?")
+            check(f"uploads.index.fields.{uid}",
+                  all(k in e for k in ("id", "processed_at", "n_tracks")))
+            rf = up / uid / "result.json"
+            check(f"uploads.result.exists.{uid}", rf.exists())
+            if not rf.exists():
+                continue
+            r = json.load(open(rf))
+            check(f"uploads.result.fields.{uid}",
+                  all(k in r for k in ("id", "source", "n_tracks", "tracks", "notes")))
+            check(f"uploads.source.fields.{uid}",
+                  all(k in r.get("source", {}) for k in ("name", "bytes", "duration_s",
+                                                         "wh", "fps")))
+            check(f"uploads.ntracks.{uid}", r.get("n_tracks") == len(r.get("tracks", [])),
+                  f"{r.get('n_tracks')} != {len(r.get('tracks', []))}")
+            for t in r.get("tracks", []):
+                k = t.get("k", "?")
+                check(f"uploads.track.fields.{uid}.{k}",
+                      all(x in t for x in ("k", "frames", "seconds", "skel3d", "clean")))
+                check(f"uploads.track.skel3d.{uid}.{k}",
+                      (STORE / str(t.get("skel3d", ""))).is_file(), str(t.get("skel3d")))
+
     print(f"\n{CHECKS[0]} checks, {len(FAILS)} failures "
-          f"({n_published} published, {n_null} withheld-with-reason, {n_rejected} rejected)")
+          f"({n_published} published, {n_null} withheld-with-reason, {n_rejected} rejected)"
+          + (f", {len(NOTES)} sections skipped" if NOTES else ""))
     if FAILS:
         sys.exit(1)
 

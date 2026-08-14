@@ -1,0 +1,87 @@
+{
+ "id": "20260813-220453-zyd4",
+ "source": {
+  "name": "biomech_alt.mkv",
+  "bytes": 84016903,
+  "duration_s": 28.0,
+  "wh": [
+   3840,
+   1906
+  ],
+  "fps": 25.0
+ },
+ "n_tracks": 3,
+ "tracks": [
+  {
+   "k": 0,
+   "frames": 125,
+   "seconds": 4.96,
+   "mask_px_mean": 340.1,
+   "skel3d": "uploads/20260813-220453-zyd4/skel3d/track0.json",
+   "crop": "work/process/20260813-220453-zyd4/crops/track0.mp4",
+   "clean": {
+    "n_frames": 125,
+    "n_joints": 70,
+    "n_ok_in": 125,
+    "frames_dropped": 0,
+    "joints_dropped_jump": 0,
+    "gaps_filled": 0,
+    "smoothed_runs": 70,
+    "n_ok_out": 125,
+    "body_scale_m": 0.522,
+    "pct_joints_dropped": 0.0,
+    "pct_gaps_filled": 0.0
+   }
+  },
+  {
+   "k": 1,
+   "frames": 103,
+   "seconds": 4.08,
+   "mask_px_mean": 238.0,
+   "skel3d": "uploads/20260813-220453-zyd4/skel3d/track1.json",
+   "crop": "work/process/20260813-220453-zyd4/crops/track1.mp4",
+   "clean": {
+    "n_frames": 103,
+    "n_joints": 70,
+    "n_ok_in": 103,
+    "frames_dropped": 20,
+    "joints_dropped_jump": 155,
+    "gaps_filled": 1532,
+    "smoothed_runs": 75,
+    "n_ok_out": 103,
+    "body_scale_m": 0.545,
+    "pct_joints_dropped": 21.57,
+    "pct_gaps_filled": 98.52
+   }
+  },
+  {
+   "k": 2,
+   "frames": 86,
+   "seconds": 3.4,
+   "mask_px_mean": 261.7,
+   "skel3d": "uploads/20260813-220453-zyd4/skel3d/track2.json",
+   "crop": "work/process/20260813-220453-zyd4/crops/track2.mp4",
+   "clean": {
+    "n_frames": 86,
+    "n_joints": 70,
+    "n_ok_in": 86,
+    "frames_dropped": 34,
+    "joints_dropped_jump": 401,
+    "gaps_filled": 2069,
+    "smoothed_runs": 145,
+    "n_ok_out": 82,
+    "body_scale_m": 0.54,
+    "pct_joints_dropped": 46.2,
+    "pct_gaps_filled": 74.4
+   }
+  }
+ ],
+ "notes": [
+  "no identity: a track is detector + IoU continuity, numbered in order of appearance; nobody is named and nothing verifies who is who",
+  "no tracker ground truth: unlike the shipped match there is no trajectory to verify boxes against",
+  "monocular depth is model-inferred (SAM 3D Body); 3D positions are model output, not measurement",
+  "masks are per-frame box-prompted SAM 3; a box hole longer than 12 processed frames gets no mask or skeleton - absent, not guessed",
+  "3D poses are subsampled to <= 150 frames per track; overlay frames without a reconstruction show masks only",
+  "mask_px_mean is measured at the overlay render size (960 px wide)"
+ ]
+}

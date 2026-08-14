@@ -2,6 +2,7 @@
 # KINESIS Alpha Performance Lab entry point.
 #   ./klab serve            open the UI (read-only, needs only python3)
 #   ./klab build            re-run the artifact pipeline (needs the ML venv)
+#   ./klab process <video>  run an uploaded video through the pipeline (ML venv)
 #   ./klab selftest         run the no-network self checks
 cd "$(dirname "$0")"
 
@@ -21,9 +22,11 @@ case "${1:-serve}" in
     done ;;
   media) shift
     for s in build_scenes build_windows_full build_numbers build_portraits \
-             build_biomech build_biomech3d build_profiles build_finance build_training; do
+             build_biomech build_biomech3d build_profiles build_finance build_training \
+             build_showcase; do
       echo "== $s"; "$PY" "pipeline/$s.py" $@ || exit 1
     done ;;
+  process) shift; exec "$PY" pipeline/process_upload.py "$@" ;;
   selftest) shift; exec "$PY" tests/selftest.py "$@" ;;
-  *) echo "usage: ./klab [serve|build|media|selftest]"; exit 2 ;;
+  *) echo "usage: ./klab [serve|build|media|process|selftest]"; exit 2 ;;
 esac
